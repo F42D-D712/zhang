@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI for Science | AI 与科学</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="future.html" class="active" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">FUTURE · DEEP DIVE</span>
+    <h1 data-zh="AI 与科学">AI for Science</h1>
+    <p data-zh="利用人工智能加速科学发现、解决基础科学难题、重塑科研范式的交叉领域，被称为继实验、理论、计算之后的“第四科研范式”。">
+        An interdisciplinary field that uses AI to accelerate scientific discovery, solve fundamental problems and reshape research paradigms—regarded as the "fourth paradigm" after experiment, theory and computation.
+    </p>
+</section>
+
+<main>
+    <!-- 一、定义与核心转变 -->
+    <section>
+        <h2 data-zh="什么是 AI for Science？">What is AI for Science?</h2>
+        <p data-zh="AI for Science（科学智能，简称 AI4S）是指利用人工智能技术（尤其是机器学习、深度学习、多模态大模型等）加速科学发现、解决基础科学难题、重塑科研范式的交叉领域。它被认为是继实验科学、理论科学、计算科学之后的“第四科研范式”。">
+            AI for Science (AI4S) uses artificial intelligence—especially machine learning, deep learning and multimodal foundation models—to accelerate scientific discovery, solve fundamental scientific problems and reshape research paradigms. It is regarded as the "fourth paradigm" after experimental, theoretical and computational science.
+        </p>
+
+        <div class="callout">
+            <strong data-zh="核心转变">Core Shift</strong>
+            <p data-zh="从“人驱动假设 → 实验验证”到“AI 驱动发现 → 人验证”，科研效率实现数量级跃升。">
+                From "human-driven hypothesis → experimental validation" to "AI-driven discovery → human validation," research efficiency can improve by orders of magnitude.
+            </p>
+        </div>
+
+        <h3 class="sub-title" data-zh="四大科研范式">Four Research Paradigms</h3>
+        <div class="paradigm-stack">
+            <div class="paradigm-item">
+                <strong data-zh="第一范式：实验科学（伽利略）">First Paradigm: Experimental Science (Galileo)</strong>
+                <p data-zh="观察自然、记录现象。">Observe nature and record phenomena.</p>
+            </div>
+            <div class="paradigm-item">
+                <strong data-zh="第二范式：理论科学（牛顿）">Second Paradigm: Theoretical Science (Newton)</strong>
+                <p data-zh="用数学方程描述自然规律。">Describe natural laws with mathematical equations.</p>
+            </div>
+            <div class="paradigm-item">
+                <strong data-zh="第三范式：计算科学（冯·诺依曼）">Third Paradigm: Computational Science (von Neumann)</strong>
+                <p data-zh="通过数值模拟求解方程。">Solve equations through numerical simulation.</p>
+            </div>
+            <div class="paradigm-item fourth">
+                <strong data-zh="第四范式：数据密集型科学（AI4S）★">Fourth Paradigm: Data-Intensive Science (AI4S) ★</strong>
+                <p data-zh="从海量数据中自动发现规律，AI 成为科研协作者。">Automatically discover patterns from massive data, with AI as a research collaborator.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 二、为什么 AI 能变革科学 -->
+    <section>
+        <h2 data-zh="为什么 AI 能变革科学？">Why Can AI Transform Science?</h2>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="传统科研痛点">Traditional Pain Point</th>
+                        <th data-zh="AI 的突破">AI Breakthrough</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="海量文献 / 数据，人无法穷尽">Massive literature and data beyond human capacity</td>
+                        <td data-zh="AI 快速检索、归纳、发现隐藏规律">AI quickly retrieves, summarizes and finds hidden patterns</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="实验周期长、成本高（如新药研发 10 年 + 10 亿美元）">Long, expensive experiments (e.g. drug R&amp;D: 10+ years, $1B+)</td>
+                        <td data-zh="AI 虚拟筛选、预测结果，大幅缩减试错成本">AI virtual screening and prediction greatly reduce trial-and-error cost</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="复杂系统难以建模（蛋白质折叠、气候系统、量子多体问题）">Complex systems hard to model (protein folding, climate, quantum many-body)</td>
+                        <td data-zh="深度学习直接从数据中学习复杂映射">Deep learning learns complex mappings directly from data</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="理论推导受限于人类认知边界">Theoretical derivation limited by human cognition</td>
+                        <td data-zh="AI 发现人未发现的方程、对称性、材料结构">AI discovers equations, symmetries and material structures not yet found by humans</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 三、交互式领域探索 -->
+    <section>
+        <h2 data-zh="核心应用领域全景">Application Landscape</h2>
+        <p data-zh="选择一个科学领域，查看代表性进展、工具与影响。">
+            Choose a scientific field to see representative progress, tools and impact.
+        </p>
+
+        <div class="lab-box">
+            <div class="lab-controls">
+                <label>
+                    <span data-zh="选择领域">Field</span>
+                    <select id="sci-domain">
+                        <option value="bio" data-zh="生命科学与医药">Life Science &amp; Medicine</option>
+                        <option value="chem" data-zh="化学与材料">Chemistry &amp; Materials</option>
+                        <option value="physics" data-zh="物理学">Physics</option>
+                        <option value="earth" data-zh="地球科学与气候">Earth Science &amp; Climate</option>
+                        <option value="math" data-zh="数学">Mathematics</option>
+                    </select>
+                </label>
+            </div>
+            <div class="lab-result" id="sci-result"></div>
+        </div>
+    </section>
+
+    <!-- 四、五大领域详细内容 -->
+    <section>
+        <h2 data-zh="五大领域详细进展">Detailed Progress by Field</h2>
+
+        <h3 class="sub-title" data-zh="🧬 1. 生命科学 & 医药">🧬 1. Life Science &amp; Medicine</h3>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="方向">Direction</th>
+                        <th data-zh="代表进展">Representative Progress</th>
+                        <th data-zh="影响">Impact</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="蛋白质结构预测">Protein Structure Prediction</td>
+                        <td>AlphaFold 2 (2020) → AlphaFold 3 (2024)</td>
+                        <td data-zh="预测 2 亿+ 蛋白质结构，从原子级别建模蛋白质、DNA、RNA、配体等所有生命分子。">Predicted 200M+ protein structures; atom-level modeling of proteins, DNA, RNA and ligands.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="蛋白质设计">Protein Design</td>
+                        <td>RFdiffusion, Chroma, Protenix</td>
+                        <td data-zh="从头设计自然界不存在的新型蛋白质（酶、疫苗、纳米材料）。">De novo design of novel proteins such as enzymes, vaccines and nanomaterials.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="药物发现">Drug Discovery</td>
+                        <td>Insilico Medicine, Isomorphic Labs</td>
+                        <td data-zh="AI 设计候选药物分子，从靶点发现到临床前候选缩短至数月。">AI designs candidate molecules, shortening target-to-preclinical time to months.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="基因编辑">Gene Editing</td>
+                        <td data-zh="预测 CRISPR 脱靶效应、优化 gRNA 设计">Predict CRISPR off-target effects and optimize gRNA design</td>
+                        <td data-zh="提高基因治疗精准度。">Improves precision of gene therapy.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="疾病诊断">Disease Diagnosis</td>
+                        <td data-zh="多模态医疗 AI（影像 + 病理 + 基因 + 病历）">Multimodal medical AI (imaging + pathology + genomics + records)</td>
+                        <td data-zh="早期癌症筛查、罕见病识别。">Early cancer screening and rare disease identification.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3 class="sub-title" data-zh="⚛️ 2. 化学 & 材料科学">⚛️ 2. Chemistry &amp; Materials Science</h3>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="方向">Direction</th>
+                        <th data-zh="代表进展">Representative Progress</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="分子性质预测">Molecular Property Prediction</td>
+                        <td data-zh="GNN（图神经网络）预测分子毒性、溶解度、反应活性。">GNN predicts molecular toxicity, solubility and reactivity.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="逆合成分析">Retrosynthesis</td>
+                        <td data-zh="AI 规划化学反应路线（如 IBM RXN、Retrosynthesis）。">AI plans chemical synthesis routes (e.g. IBM RXN, Retrosynthesis).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="新材料发现">New Materials Discovery</td>
+                        <td data-zh="GNoME（DeepMind）预测 220 万种新晶体结构，38 万种稳定材料。">GNoME (DeepMind) predicted 2.2M new crystal structures and 380K stable materials.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="电池 / 催化剂设计">Battery / Catalyst Design</td>
+                        <td data-zh="AI 加速固态电解质、高效催化剂的筛选。">AI accelerates screening of solid electrolytes and efficient catalysts.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="自驱动实验室">Self-driving Lab</td>
+                        <td data-zh="AI + 机器人实验台，7×24 小时自主设计 → 合成 → 测试循环。">AI + robotic bench runs 24/7 design → synthesis → testing loops.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3 class="sub-title" data-zh="🔭 3. 物理学">🔭 3. Physics</h3>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="方向">Direction</th>
+                        <th data-zh="代表进展">Representative Progress</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="粒子物理">Particle Physics</td>
+                        <td data-zh="AI 在大型强子对撞机（LHC）中实时筛选稀有事件。">AI filters rare events in real time at the LHC.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="天体物理">Astrophysics</td>
+                        <td data-zh="自动分类星系、发现系外行星、识别引力波信号。">Classifies galaxies, discovers exoplanets and identifies gravitational-wave signals.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="凝聚态物理">Condensed Matter</td>
+                        <td data-zh="神经网络求解量子多体问题（如费米子哈伯德模型）。">Neural networks solve quantum many-body problems (e.g. Fermi-Hubbard model).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="核聚变">Nuclear Fusion</td>
+                        <td data-zh="DeepMind 与瑞士等离子体中心合作，AI 实时控制托卡马克等离子体。">DeepMind and EPFL use AI to control tokamak plasma in real time.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="符号回归">Symbolic Regression</td>
+                        <td data-zh="AI 从数据中重新发现物理定律（如运动方程、守恒量）。">AI rediscovers physical laws from data (e.g. equations of motion, conservation laws).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3 class="sub-title" data-zh="🌍 4. 地球科学 & 气候">🌍 4. Earth Science &amp; Climate</h3>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="方向">Direction</th>
+                        <th data-zh="代表进展">Representative Progress</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="天气预报">Weather Forecasting</td>
+                        <td data-zh="GraphCast（DeepMind）、Pangu-Weather——比传统数值模型更快更准。">GraphCast (DeepMind), Pangu-Weather—faster and more accurate than traditional numerical models.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="气候建模">Climate Modeling</td>
+                        <td data-zh="NeuralGCM——神经网络 + 物理方程混合气候模型。">NeuralGCM—hybrid model combining neural networks and physical equations.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="自然灾害">Natural Disasters</td>
+                        <td data-zh="AI 预测地震余震、台风路径、洪水范围。">AI predicts aftershocks, typhoon tracks and flood extent.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="碳捕集">Carbon Capture</td>
+                        <td data-zh="AI 设计高效 CO₂ 吸附材料。">AI designs high-efficiency CO₂ adsorbent materials.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3 class="sub-title" data-zh="🧮 5. 数学">🧮 5. Mathematics</h3>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="方向">Direction</th>
+                        <th data-zh="代表进展">Representative Progress</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="定理证明">Theorem Proving</td>
+                        <td data-zh="AlphaProof、Lean + AI 辅助形式化证明。">AlphaProof, Lean + AI-assisted formal proofs.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="猜想发现">Conjecture Discovery</td>
+                        <td data-zh="AI 发现新的数学猜想和模式（如纽结理论、表示论）。">AI discovers new conjectures and patterns (e.g. knot theory, representation theory).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="符号计算">Symbolic Computation</td>
+                        <td data-zh="自动化简复杂表达式、发现积分恒等式。">Automatically simplifies expressions and discovers integral identities.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 五、核心技术方法 -->
+    <section>
+        <h2 data-zh="AI4S 的核心技术方法">Core Technical Methods</h2>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="方法">Method</th>
+                        <th data-zh="说明">Description</th>
+                        <th data-zh="典型应用">Typical Use</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="监督学习">Supervised Learning</td>
+                        <td data-zh="从标注数据中学习映射。">Learns mappings from labeled data.</td>
+                        <td data-zh="分子性质预测、蛋白质结构预测。">Molecular property and protein structure prediction.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="生成模型">Generative Models</td>
+                        <td data-zh="生成新样本（扩散模型、GAN、VAE、Flow）。">Generates new samples (diffusion, GAN, VAE, Flow).</td>
+                        <td data-zh="分子设计、蛋白质设计、材料生成。">Molecule, protein and material generation.</td>
+                    </tr>
+                    <tr>
+                        <td>GNN</td>
+                        <td data-zh="处理分子 / 晶体等图结构数据。">Processes graph-structured data such as molecules and crystals.</td>
+                        <td data-zh="化学、材料、药物。">Chemistry, materials and drugs.</td>
+                    </tr>
+                    <tr>
+                        <td>PINN</td>
+                        <td data-zh="将物理方程作为约束嵌入网络。">Embeds physical equations as constraints in networks.</td>
+                        <td data-zh="流体力学、偏微分方程求解。">Fluid dynamics and PDE solving.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="神经算子">Neural Operator</td>
+                        <td data-zh="学习函数空间到函数空间的映射。">Learns mappings from function space to function space.</td>
+                        <td data-zh="偏微分方程求解、气候模拟。">PDE solving and climate simulation.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="强化学习">Reinforcement Learning</td>
+                        <td data-zh="通过试错优化策略。">Optimizes strategies through trial and error.</td>
+                        <td data-zh="核聚变控制、实验设计、分子优化。">Fusion control, experiment design and molecular optimization.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="基础模型">Foundation Model</td>
+                        <td data-zh="大规模预训练 + 微调。">Large-scale pretraining + fine-tuning.</td>
+                        <td data-zh="ESM（蛋白质）、ChemBERTa（分子）、ClimaX（气候）。">ESM (protein), ChemBERTa (molecule), ClimaX (climate).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="科学 AI Agent">AI Agent for Science</td>
+                        <td data-zh="自主规划实验、调用工具、分析数据。">Autonomously plans experiments, calls tools and analyzes data.</td>
+                        <td data-zh="自驱动实验室、自动化科研助手。">Self-driving labs and automated research assistants.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 六、与前两个话题的关系 -->
+    <section>
+        <h2 data-zh="与多模态 AI、AI 代理的关系">Relation to Multimodal AI &amp; AI Agents</h2>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="话题">Topic</th>
+                        <th data-zh="在 AI4S 中的角色">Role in AI4S</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="multimodal.html" data-zh="多模态 AI">Multimodal AI</a></td>
+                        <td data-zh="科学家需要同时处理论文 PDF、实验图像、光谱数据、基因序列、实验日志——多模态 AI 统一理解这些异构数据。">Scientists handle paper PDFs, experimental images, spectra, gene sequences and lab logs—multimodal AI unifies these heterogeneous data.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="agents.html" data-zh="AI Agent">AI Agent</a></td>
+                        <td data-zh="科学 Agent 是 AI4S 的终极形态：自主提出假设 → 设计实验 → 调用模拟 / 机器人执行 → 分析结果 → 迭代优化。">Scientific Agents are the ultimate form of AI4S: hypothesize → design experiments → run simulations/robots → analyze → iterate.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3 class="sub-title" data-zh="示例：药物发现 Agent 闭环">Example: Drug Discovery Agent Loop</h3>
+        <div class="agent-flow">
+            <div class="agent-node goal"><span data-zh="文献调研">Literature Survey</span></div>
+            <div class="agent-arrow">▼</div>
+            <div class="agent-node"><span data-zh="靶点验证">Target Validation</span></div>
+            <div class="agent-arrow">▼</div>
+            <div class="agent-node"><span data-zh="分子生成">Molecule Generation</span></div>
+            <div class="agent-arrow">▼</div>
+            <div class="agent-node"><span data-zh="ADMET 预测">ADMET Prediction</span></div>
+            <div class="agent-arrow">▼</div>
+            <div class="agent-node"><span data-zh="合成路线规划">Synthesis Route Planning</span></div>
+            <div class="agent-arrow">▼</div>
+            <div class="agent-node"><span data-zh="对接实验机器人合成">Robotic Synthesis</span></div>
+            <div class="agent-arrow">▼</div>
+            <div class="agent-node reflect"><span data-zh="测试结果分析 → 优化下一轮设计">Analyze Results → Optimize Next Round</span></div>
+        </div>
+    </section>
+
+    <!-- 七、当前挑战 -->
+    <section>
+        <h2 data-zh="当前挑战">Current Challenges</h2>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="挑战">Challenge</th>
+                        <th data-zh="说明">Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="数据稀缺与质量">Data Scarcity &amp; Quality</td>
+                        <td data-zh="很多科学领域标注数据极少，且噪声大、标准不统一。">Many scientific fields have very little labeled data, high noise and inconsistent standards.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="可解释性">Explainability</td>
+                        <td data-zh="科学需要“为什么”，而深度学习常是黑盒——需要 AI 给出可理解的物理 / 化学机制。">Science asks "why," while deep learning is often a black box—AI must provide understandable physical or chemical mechanisms.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="分布外泛化">Out-of-distribution Generalization</td>
+                        <td data-zh="训练数据之外的分子 / 材料 / 物理条件，AI 预测可能完全失效。">For molecules, materials or physical conditions outside training data, AI predictions may fail completely.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="物理一致性">Physical Consistency</td>
+                        <td data-zh="AI 预测可能违反守恒定律、对称性等基本物理约束。">AI predictions may violate conservation laws, symmetries and other basic physical constraints.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="验证闭环">Validation Loop</td>
+                        <td data-zh="AI 的“发现”最终仍需湿实验 / 真实观测验证，成本高。">AI "discoveries" still require wet-lab or real-world validation, which is costly.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="科研评价体系">Research Evaluation</td>
+                        <td data-zh="传统论文导向的科研文化对 AI 辅助发现的认可度仍在建立中。">Traditional paper-oriented research culture is still building recognition for AI-assisted discovery.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 八、前沿趋势 -->
+    <section>
+        <h2 data-zh="前沿趋势（2025–2026）">Frontier Trends (2025–2026)</h2>
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🧠</span>
+                <h3 data-zh="科学基础模型">Scientific Foundation Models</h3>
+                <p data-zh="类似 GPT 的通用科学大模型，预训练于海量论文 + 数据，能跨领域推理。">
+                    General scientific foundation models pretrained on massive papers and data, capable of cross-domain reasoning.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🔁</span>
+                <h3 data-zh="自主科学发现系统">Autonomous Discovery Systems</h3>
+                <p data-zh="AI 全程自主完成“假设 → 实验 → 结论”闭环（如 Carnegie Mellon 的 AI Chemist）。">
+                    AI completes the full hypothesis → experiment → conclusion loop (e.g. Carnegie Mellon's AI Chemist).
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="AI + 机器人实验室">AI + Robotic Labs</h3>
+                <p data-zh="无人化实验室 7×24 小时运转（如 Berkeley 的 A-Lab）。">
+                    Unmanned labs running 24/7 (e.g. Berkeley's A-Lab).
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">📝</span>
+                <h3 data-zh="AI 辅助同行评审">AI-assisted Peer Review</h3>
+                <p data-zh="自动检查论文数据一致性、复现实验、发现潜在错误。">
+                    Automatically checks data consistency, reproduces experiments and spots potential errors.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">⚛️</span>
+                <h3 data-zh="量子 + AI">Quantum + AI</h3>
+                <p data-zh="量子计算加速 AI 训练，AI 优化量子线路设计，双向赋能。">
+                    Quantum computing accelerates AI training while AI optimizes quantum circuits—a two-way boost.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🧑‍🔬</span>
+                <h3 data-zh="科学大模型 + Agent">Science Models + Agents</h3>
+                <p data-zh="科学家用自然语言描述目标，Agent 自动完成全部分析流程。">
+                    Scientists describe goals in natural language and the Agent completes the entire analysis workflow.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 九、代表性项目 / 机构 -->
+    <section>
+        <h2 data-zh="代表性项目与机构">Representative Projects &amp; Institutions</h2>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="机构">Institution</th>
+                        <th data-zh="项目">Projects</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>DeepMind</td>
+                        <td>AlphaFold, GraphCast, GNoME, AlphaProof</td>
+                    </tr>
+                    <tr>
+                        <td>Microsoft</td>
+                        <td data-zh="MatterGen（材料设计）、AI4Science Lab">MatterGen (materials design), AI4Science Lab</td>
+                    </tr>
+                    <tr>
+                        <td>IBM</td>
+                        <td>RXN for Chemistry, MolFormer</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="清华大学">Tsinghua University</td>
+                        <td>Uni-Mol, OpenComplex</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="北京大学">Peking University</td>
+                        <td data-zh="化学大模型 ChemLLM">ChemLLM</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="中科院">Chinese Academy of Sciences</td>
+                        <td data-zh="紫东太初（多模态科学大模型）">Zidong Taichu (multimodal science model)</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="斯坦福大学">Stanford University</td>
+                        <td data-zh="CRFM、AI 辅助科学发现中心">CRFM, Center for AI-assisted Scientific Discovery</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="麻省理工学院">MIT</td>
+                        <td data-zh="CSAIL 多个 AI4S 项目">Multiple AI4S projects at CSAIL</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="future.html">
+                <span class="emoji">🔮</span>
+                <h3 data-zh="未来展望">Future</h3>
+                <p data-zh="回到未来展望，查看其他趋势。">Return to Future and explore other trends.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="multimodal.html">
+                <span class="emoji">🖼️</span>
+                <h3 data-zh="多模态 AI">Multimodal AI</h3>
+                <p data-zh="科学数据是多模态的：论文、图像、光谱、序列。">Scientific data is multimodal: papers, images, spectra and sequences.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="agents.html">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="AI 代理">AI Agents</h3>
+                <p data-zh="科学 Agent 如何自主完成实验闭环。">How scientific Agents autonomously close the research loop.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="quiz.html">
+                <span class="emoji">🎯</span>
+                <h3 data-zh="知识测试">Quiz</h3>
+                <p data-zh="用测验检验你对 AI4S 的理解。">Test your understanding of AI4S.</p>
+                <span class="more" data-zh="测试 →">Test →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+
+<script>
+(function () {
+    const select = document.getElementById("sci-domain");
+    const result = document.getElementById("sci-result");
+    if (!select || !result) return;
+
+    const data = {
+        bio: {
+            zh: {
+                title: "生命科学与医药",
+                summary: "AI 正在把蛋白质结构预测、蛋白质设计和新药发现从“多年试错”推进到“数月迭代”。",
+                items: [
+                    "蛋白质结构预测：AlphaFold 2（2020）→ AlphaFold 3（2024），预测 2 亿+ 结构",
+                    "蛋白质设计：RFdiffusion、Chroma、Protenix 从头设计新蛋白",
+                    "药物发现：Insilico Medicine、Isomorphic Labs 将临床前候选缩短至数月",
+                    "基因编辑与多模态诊断：预测 CRISPR 脱靶、影像+病理+基因+病历综合诊断"
+                ]
+            },
+            en: {
+                title: "Life Science & Medicine",
+                summary: "AI is moving protein structure prediction, protein design and drug discovery from years of trial-and-error to months of iteration.",
+                items: [
+                    "Protein structure: AlphaFold 2 (2020) → AlphaFold 3 (2024), 200M+ structures",
+                    "Protein design: RFdiffusion, Chroma, Protenix for de novo proteins",
+                    "Drug discovery: Insilico Medicine, Isomorphic Labs shorten preclinical candidate timelines to months",
+                    "Gene editing & multimodal diagnosis: CRISPR off-target prediction; imaging + pathology + genomics + records"
+                ]
+            }
+        },
+        chem: {
+            zh: {
+                title: "化学与材料科学",
+                summary: "从分子性质预测到自驱动实验室，AI 让材料与化学搜索空间被大幅压缩。",
+                items: [
+                    "分子性质预测：GNN 预测毒性、溶解度、反应活性",
+                    "逆合成分析：IBM RXN 等自动规划合成路线",
+                    "新材料：GNoME 预测 220 万种新晶体结构、38 万种稳定材料",
+                    "自驱动实验室：AI + 机器人 7×24 小时设计→合成→测试"
+                ]
+            },
+            en: {
+                title: "Chemistry & Materials",
+                summary: "From property prediction to self-driving labs, AI dramatically shrinks the materials and chemistry search space.",
+                items: [
+                    "Property prediction: GNN predicts toxicity, solubility and reactivity",
+                    "Retrosynthesis: IBM RXN and others plan synthesis routes",
+                    "New materials: GNoME predicted 2.2M crystal structures and 380K stable materials",
+                    "Self-driving labs: AI + robots run 24/7 design → synthesis → testing"
+                ]
+            }
+        },
+        physics: {
+            zh: {
+                title: "物理学",
+                summary: "AI 不仅加速数据分析，也开始参与实验控制和物理规律发现。",
+                items: [
+                    "粒子物理：LHC 中实时筛选稀有事件",
+                    "天体物理：星系分类、系外行星发现、引力波识别",
+                    "凝聚态：神经网络求解量子多体问题",
+                    "核聚变：DeepMind 与 EPFL 用 AI 实时控制托卡马克等离子体",
+                    "符号回归：从数据中重新发现运动方程与守恒量"
+                ]
+            },
+            en: {
+                title: "Physics",
+                summary: "AI not only accelerates data analysis but also participates in experiment control and law discovery.",
+                items: [
+                    "Particle physics: real-time rare-event filtering at the LHC",
+                    "Astrophysics: galaxy classification, exoplanet discovery, gravitational-wave detection",
+                    "Condensed matter: neural networks for quantum many-body problems",
+                    "Fusion: DeepMind and EPFL use AI for real-time tokamak plasma control",
+                    "Symbolic regression: rediscovering equations of motion and conservation laws"
+                ]
+            }
+        },
+        earth: {
+            zh: {
+                title: "地球科学与气候",
+                summary: "AI 天气与气候模型在速度和精度上正在挑战传统数值方法。",
+                items: [
+                    "天气预报：GraphCast、Pangu-Weather 更快更准",
+                    "气候建模：NeuralGCM 结合神经网络与物理方程",
+                    "自然灾害：余震、台风路径、洪水范围预测",
+                    "碳捕集：AI 设计高效 CO₂ 吸附材料"
+                ]
+            },
+            en: {
+                title: "Earth Science & Climate",
+                summary: "AI weather and climate models are challenging traditional numerical methods in speed and accuracy.",
+                items: [
+                    "Weather: GraphCast and Pangu-Weather are faster and more accurate",
+                    "Climate modeling: NeuralGCM combines neural networks with physical equations",
+                    "Natural disasters: aftershocks, typhoon tracks and flood extent",
+                    "Carbon capture: AI designs efficient CO₂ adsorbents"
+                ]
+            }
+        },
+        math: {
+            zh: {
+                title: "数学",
+                summary: "AI 正在成为定理证明、猜想发现与符号计算的协作工具。",
+                items: [
+                    "定理证明：AlphaProof、Lean + AI 辅助形式化证明",
+                    "猜想发现：在纽结理论、表示论等领域发现新模式",
+                    "符号计算：自动化简复杂表达式、发现积分恒等式"
+                ]
+            },
+            en: {
+                title: "Mathematics",
+                summary: "AI is becoming a collaborator in theorem proving, conjecture discovery and symbolic computation.",
+                items: [
+                    "Theorem proving: AlphaProof, Lean + AI-assisted formal proofs",
+                    "Conjecture discovery: new patterns in knot theory, representation theory and more",
+                    "Symbolic computation: simplifying expressions and finding integral identities"
+                ]
+            }
+        }
+    };
+
+    function render() {
+        const isZh = document.documentElement.lang === "zh-CN";
+        const item = data[select.value] ? (isZh ? data[select.value].zh : data[select.value].en) : null;
+        if (!item) return;
+
+        result.innerHTML = `
+            <h3>${item.title}</h3>
+            <p>${item.summary}</p>
+            <ul class="feature-list">
+                ${item.items.map(x => `<li>${x}</li>`).join("")}
+            </ul>
+        `;
+    }
+
+    select.addEventListener("change", render);
+    document.addEventListener("langchange", render);
+    render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI for Science | AI 与科学</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="models.html" data-zh="模型选型">Models</a>
+            <a href="future.html" class="active" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">FUTURE · AI4S · SCIENCE</span>
+    <h1 data-zh="AI 与科学">AI for Science</h1>
+    <p data-zh="从文献知识发现、自驱动实验室、科学仿真，到跨学科融合与科学写作：AI 正在成为继实验、理论、计算之后的第四科研范式。">
+        From literature discovery, self-driving labs and scientific simulation to interdisciplinary fusion and scientific writing: AI is becoming the fourth research paradigm after experiment, theory and computation.
+    </p>
+</section>
+
+<main>
+    <!-- 概览与指标 -->
+    <section>
+        <h2 data-zh="领域概述">Overview</h2>
+        <p data-zh="AI for Science（科学智能，AI4S）利用机器学习、深度学习、多模态大模型与智能体加速科学发现、解决基础科学难题并重塑科研范式。核心转变是从“人驱动假设 → 实验验证”走向“AI 驱动发现 → 人验证”。">
+            AI for Science (AI4S) uses machine learning, deep learning, multimodal foundation models and Agents to accelerate scientific discovery, solve fundamental problems and reshape research paradigms. The core shift is from "human-driven hypothesis → experimental validation" to "AI-driven discovery → human validation".
+        </p>
+
+        <div class="stats">
+            <div class="stat">
+                <strong>2 亿+</strong>
+                <span data-zh="AlphaFold 开放蛋白质结构">Open protein structures by AlphaFold</span>
+            </div>
+            <div class="stat">
+                <strong>220 万</strong>
+                <span data-zh="GNoME 预测新晶体结构">New crystal structures predicted by GNoME</span>
+            </div>
+            <div class="stat">
+                <strong>1000×</strong>
+                <span data-zh="神经网络势能面加速">Neural potential speedup</span>
+            </div>
+            <div class="stat">
+                <strong>100+</strong>
+                <span data-zh="A-Lab 每周合成新配方">New formulas synthesized weekly by A-Lab</span>
+            </div>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="核心转变">Core Shift</strong>
+            <p data-zh="从“人读 1000 篇论文找关联”变成“AI 读 100 万篇，给你 5 个最值得追的方向”；从“人看数据找规律”变成“AI 发现人肉眼看不见的高维模式”。">
+                From "humans read 1,000 papers to find links" to "AI reads 1,000,000 and gives you 5 directions worth pursuing"; from "humans look at data for patterns" to "AI discovers high-dimensional patterns invisible to the naked eye".
+            </p>
+        </div>
+    </section>
+
+    <!-- 一、文献与知识发现 -->
+    <section>
+        <h2 data-zh="一、文献与知识发现（科研入口）">1. Literature &amp; Knowledge Discovery</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="场景">Scenario</th>
+                        <th data-zh="AI 在做什么">What AI Does</th>
+                        <th data-zh="代表工具 / 进展">Representative Tools / Progress</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="文献检索与综述">Literature Search &amp; Review</td>
+                        <td data-zh="语义搜索替代关键词匹配，自动生成领域综述与研究脉络图。">Semantic search replaces keyword matching and auto-generates field reviews and research roadmaps.</td>
+                        <td>Elicit, Consensus, Scite, Research Rabbit</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="知识图谱构建">Knowledge Graph Construction</td>
+                        <td data-zh="从论文中抽取实体（基因 / 蛋白 / 材料 / 疾病）→ 构建关系网络 → 发现隐性关联。">Extracts entities (genes, proteins, materials, diseases) → builds relation networks → uncovers hidden links.</td>
+                        <td>BioGPT, OpenBioLink</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="假设生成">Hypothesis Generation</td>
+                        <td data-zh="跨领域知识迁移，提出人没想到的研究假设（如老药新用）。">Cross-domain knowledge transfer proposes unexpected hypotheses (e.g., drug repurposing).</td>
+                        <td>IBM Watson for Drug Discovery</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="专利 / 文献查重">Patent / Literature Deduplication</td>
+                        <td data-zh="语义级相似度检测，避免重复立项。">Semantic similarity detection avoids duplicate projects.</td>
+                        <td data-zh="各大学术数据库内置 AI">Built-in AI in academic databases</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="核心逻辑">Core Logic</strong>
+            <p data-zh="把“读 1000 篇论文找关联”变成“AI 读完 100 万篇，给你 5 个最值得追的方向”。">
+                Turn "reading 1,000 papers to find links" into "AI reads 1,000,000 papers and gives you 5 directions worth pursuing".
+            </p>
+        </div>
+    </section>
+
+    <!-- 二、实验设计与自动化 -->
+    <section>
+        <h2 data-zh="二、实验设计与自动化（从纸上到台上）">2. Experiment Design &amp; Automation</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="场景">Scenario</th>
+                        <th data-zh="AI 在做什么">What AI Does</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="实验方案优化">Protocol Optimization</td>
+                        <td data-zh="贝叶斯优化自动调实验参数（浓度 / 温度 / 时间），用最少实验次数找到最优条件。">Bayesian optimization tunes concentration, temperature and time with minimal experiments to find optimal conditions.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="机器人实验平台">Robotic Experiment Platforms</td>
+                        <td data-zh="AI 设计实验 → 机械臂执行 → 传感器读数 → AI 分析结果 → 下一轮实验，形成闭环“自驱动实验室”。">AI designs → robotic arms execute → sensors read → AI analyzes → next round: a closed-loop self-driving lab.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="材料合成">Materials Synthesis</td>
+                        <td data-zh="预测哪种元素组合能形成稳定晶体结构，指导合成路线。">Predicts which element combinations form stable crystal structures and guides synthesis routes.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="生物实验设计">Biological Experiment Design</td>
+                        <td data-zh="设计 CRISPR gRNA、引物、蛋白质突变体，预测脱靶效应。">Designs CRISPR gRNAs, primers and protein mutants, and predicts off-target effects.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3 class="sub-title" data-zh="标杆案例">Benchmark Cases</h3>
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="A-Lab（伯克利）">A-Lab (Berkeley)</h3>
+                <p data-zh="AI 设计无机材料合成实验，机械臂执行，每周做 100+ 个新配方，成功率 71%。">
+                    AI designs inorganic materials synthesis, robotic arms execute, producing 100+ new formulas weekly with 71% success.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🧪</span>
+                <h3 data-zh="Chemputer（格拉斯哥）">Chemputer (Glasgow)</h3>
+                <p data-zh="AI 自动写化学合成代码，机器人执行，从布洛芬到 DDT 全流程无人干预。">
+                    AI writes chemical synthesis code executed by robots—full process from ibuprofen to DDT with no human intervention.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 三、模拟与仿真 -->
+    <section>
+        <h2 data-zh="三、模拟与仿真（替代 / 加速传统计算）">3. Simulation (Replacing / Accelerating Classical Compute)</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="领域">Field</th>
+                        <th data-zh="AI 在做什么">What AI Does</th>
+                        <th data-zh="代表进展">Representative Progress</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="分子动力学">Molecular Dynamics</td>
+                        <td data-zh="神经网络势能面替代传统力场，精度接近量子化学、速度快 1000 倍。">Neural potential energy surfaces replace classical force fields, approaching quantum chemistry accuracy at 1,000× speed.</td>
+                        <td data-zh="AlphaFold 3、SchNet、DeePMD">AlphaFold 3, SchNet, DeePMD</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="量子化学">Quantum Chemistry</td>
+                        <td data-zh="AI 预测分子能量 / 电子密度，跳过耗时的 DFT 计算。">AI predicts molecular energy and electron density, skipping costly DFT calculations.</td>
+                        <td>OrbNet, ANI</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="气候 / 流体">Climate / Fluid</td>
+                        <td data-zh="神经算子（FNO）替代传统 CFD，天气预测从小时级压缩到秒级。">Neural operators (FNO) replace classical CFD, cutting weather forecasting from hours to seconds.</td>
+                        <td>NVIDIA FourCastNet, Google GraphCast</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="核聚变">Nuclear Fusion</td>
+                        <td data-zh="AI 控制等离子体形态，实时调整磁场防止撕裂模。">AI controls plasma shape and adjusts magnetic fields in real time to prevent tearing modes.</td>
+                        <td data-zh="DeepMind + 瑞士等离子体中心">DeepMind + Swiss Plasma Center</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="粒子物理">Particle Physics</td>
+                        <td data-zh="快速筛选对撞事件，从 PB 级数据里找新粒子信号。">Filters collision events to find new particle signals in petabyte-scale data.</td>
+                        <td data-zh="CERN LHCb AI 触发系统">CERN LHCb AI trigger system</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="里程碑">Milestone</strong>
+            <p data-zh="AlphaFold 2/3 是 AI4S 的里程碑：解决了 50 年蛋白质折叠难题，2 亿+ 结构免费开放，直接引爆结构生物学。">
+                AlphaFold 2/3 is an AI4S milestone: it solved a 50-year protein folding problem and released 200M+ structures for free, igniting structural biology.
+            </p>
+        </div>
+    </section>
+
+    <!-- 四、数据分析与模式发现 -->
+    <section>
+        <h2 data-zh="四、数据分析与模式发现（科研核心）">4. Data Analysis &amp; Pattern Discovery</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="领域">Field</th>
+                        <th data-zh="AI 在做什么">What AI Does</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="天文">Astronomy</td>
+                        <td data-zh="从巡天数据里找新天体、快速射电暴、引力波候选事件（AI 比人快 100 倍）。">Finds new celestial objects, fast radio bursts and gravitational-wave candidates in survey data (100× faster than humans).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="基因组学">Genomics</td>
+                        <td data-zh="非编码区功能预测、基因调控网络推断、单细胞测序聚类。">Non-coding region function prediction, gene regulatory network inference and single-cell clustering.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="神经科学">Neuroscience</td>
+                        <td data-zh="从 fMRI / EEG 解码大脑活动、重建视觉图像、脑机接口信号解码。">Decodes brain activity from fMRI/EEG, reconstructs visual images and decodes BCI signals.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="高能物理">High-Energy Physics</td>
+                        <td data-zh="从噪声中识别稀有事件（希格斯玻色子、中微子振荡）。">Identifies rare events (Higgs boson, neutrino oscillations) from noise.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="社会科学">Social Sciences</td>
+                        <td data-zh="大规模文本 / 社交媒体分析，发现社会趋势与情绪演化。">Large-scale text/social media analysis to uncover social trends and emotional evolution.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="关键转变">Key Shift</strong>
+            <p data-zh="从“人看数据找规律”变成“AI 发现人肉眼看不见的高维模式”——AlphaFold 发现的一些蛋白质折叠方式人类从未设想过。">
+                From "humans find patterns in data" to "AI discovers high-dimensional patterns invisible to the naked eye"—some protein folds found by AlphaFold were never imagined by humans.
+            </p>
+        </div>
+    </section>
+
+    <!-- 五、科学写作与协作 -->
+    <section>
+        <h2 data-zh="五、科学写作与协作（科研产出端）">5. Scientific Writing &amp; Collaboration</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="场景">Scenario</th>
+                        <th data-zh="AI 在做什么">What AI Does</th>
+                        <th data-zh="争议点">Controversy</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="论文写作辅助">Writing Assistance</td>
+                        <td data-zh="润色语言、生成摘要、推荐图表类型、自动生成方法段。">Polishes language, generates abstracts, recommends chart types and drafts methods sections.</td>
+                        <td data-zh="是否算学术不端？">Does it count as misconduct?</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="代码生成">Code Generation</td>
+                        <td data-zh="自动写数据分析脚本、仿真代码（GitHub Copilot 科研版）。">Writes data analysis scripts and simulation code (GitHub Copilot for research).</td>
+                        <td data-zh="代码正确性需人验">Code correctness requires human verification</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="同行评审辅助">Peer Review Assistance</td>
+                        <td data-zh="自动检查数据一致性、引用完整性、统计方法是否恰当。">Checks data consistency, citation completeness and statistical appropriateness.</td>
+                        <td data-zh="不能替代人审">Cannot replace human review</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="剽窃 / 图像篡改检测">Plagiarism / Image Tampering Detection</td>
+                        <td data-zh="AI 检测图片重复使用、Western Blot 拼接造假。">Detects image reuse and spliced Western Blots.</td>
+                        <td data-zh="反学术不端利器">A weapon against misconduct</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="多语言翻译">Multilingual Translation</td>
+                        <td data-zh="非英语国家论文高质量英译，降低发表壁垒。">High-quality English translation for non-English papers lowers publication barriers.</td>
+                        <td data-zh="促进科研公平">Promotes research equity</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="治理现状">Governance Today</strong>
+            <p data-zh="Nature / Science 要求披露 AI 使用情况；COPE 发布 AI 写作指南；核心原则——人对论文内容负全责，AI 不能当作者。">
+                Nature/Science require disclosure of AI use; COPE issued AI writing guidelines; core principle—humans bear full responsibility for paper content, AI cannot be an author.
+            </p>
+        </div>
+    </section>
+
+    <!-- 六、跨学科融合 -->
+    <section>
+        <h2 data-zh="六、跨学科融合（AI4S 最革命性的部分）">6. Interdisciplinary Fusion</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="跨界">Cross-Domain</th>
+                        <th data-zh="AI 在做什么">What AI Does</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="AI + 生命科学">AI + Life Sciences</td>
+                        <td data-zh="蛋白质设计（RFdiffusion）、药物从头设计、基因编辑优化。">Protein design (RFdiffusion), de novo drug design and gene-editing optimization.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="AI + 材料科学">AI + Materials Science</td>
+                        <td data-zh="反向材料设计（给定性质 → 反推成分 / 结构）、电池材料发现。">Inverse materials design (given properties → infer composition/structure) and battery materials discovery.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="AI + 化学">AI + Chemistry</td>
+                        <td data-zh="逆合成路线预测、反应产率预测、自动化合成。">Retrosynthesis route prediction, yield prediction and automated synthesis.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="AI + 数学">AI + Mathematics</td>
+                        <td data-zh="辅助证明（如纽结理论中 AI 发现新不变量）、形式化验证。">Proof assistance (e.g., AI found new invariants in knot theory) and formal verification.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="AI + 物理">AI + Physics</td>
+                        <td data-zh="发现物理定律（从数据中拟合守恒量）、符号回归。">Discovering physical laws (fitting conservation quantities) and symbolic regression.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="AI + 地球科学">AI + Earth Sciences</td>
+                        <td data-zh="地震预测、火山喷发预警、碳汇估算。">Earthquake prediction, volcanic eruption warnings and carbon sink estimation.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3 class="sub-title" data-zh="标志性案例">Landmark Cases</h3>
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🧬</span>
+                <h3 data-zh="RoseTTAFold / RFdiffusion">RoseTTAFold / RFdiffusion</h3>
+                <p data-zh="从头设计自然界不存在的全新蛋白质（酶 / 疫苗 / 纳米材料）。">
+                    De novo design of proteins absent from nature (enzymes, vaccines, nanomaterials).
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">💎</span>
+                <h3 data-zh="GNoME（DeepMind）">GNoME (DeepMind)</h3>
+                <p data-zh="预测 220 万种新晶体结构，其中 38 万种稳定，材料发现速度 ×10。">
+                    Predicted 2.2M new crystal structures, 380k stable, a 10× speedup in materials discovery.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">💊</span>
+                <h3 data-zh="AI 发现新抗生素">AI Discovers New Antibiotic</h3>
+                <p data-zh="MIT 用图神经网络从 1 亿+ 分子中筛出 halicin（对耐药菌有效）。">
+                    MIT used GNNs to screen 100M+ molecules and found halicin, effective against drug-resistant bacteria.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 七、与整条脉络的咬合 -->
+    <section>
+        <h2 data-zh="七、与整条脉络的咬合">7. Thread into the Knowledge Map</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="前序层">Layer</th>
+                        <th data-zh="AI4S 里的影子">In AI4S</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="multimodal.html" data-zh="多模态 AI">Multimodal AI</a></td>
+                        <td data-zh="文献文本 + 实验图像 + 光谱数据 + 分子结构联合理解。">Joint understanding of literature text, experiment images, spectra and molecular structures.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="agents.html" data-zh="AI 代理">AI Agents</a></td>
+                        <td data-zh="科研 Agent 自主跑“文献 → 假设 → 实验设计 → 执行 → 分析”闭环。">Research Agents autonomously run literature → hypothesis → design → execution → analysis loops.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="collaboration.html" data-zh="人机协作">Human-AI Collaboration</a></td>
+                        <td data-zh="AI 出假设 / 出方案，科学家终审 + 实验验证（人在环不可少）。">AI proposes hypotheses/plans; scientists give final review + experimental validation (human-in-the-loop is essential).</td>
+                    </tr>
+                    <tr>
+                        <td><a href="governance.html" data-zh="治理与安全">Governance &amp; Safety</a></td>
+                        <td data-zh="学术诚信（AI 写作边界）、数据隐私（医疗 / 基因数据）、双重用途风险（生物武器设计）。">Academic integrity (AI writing boundaries), data privacy (medical/genomic data) and dual-use risks (bioweapon design).</td>
+                    </tr>
+                    <tr>
+                        <td><a href="edge.html" data-zh="边缘 AI">Edge AI</a></td>
+                        <td data-zh="实验室边缘设备实时分析实验数据（如显微镜 AI 在线判读）。">Lab edge devices analyze experimental data in real time (e.g., microscope AI online readout).</td>
+                    </tr>
+                    <tr>
+                        <td><a href="green.html" data-zh="绿色 AI">Green AI</a></td>
+                        <td data-zh="气候模型 / 分子动力学训练能耗巨大，需要蒸馏 / 量化 / 小模型降碳。">Climate models and molecular dynamics have huge training energy demands, requiring distillation/quantization/small models.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="quantum.html" data-zh="AI 与量子">AI &amp; Quantum</a></td>
+                        <td data-zh="AI 辅助量子电路设计、量子纠错、量子化学计算（双向赋能）。">AI assists quantum circuit design, error correction and quantum chemistry (two-way empowerment).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 八、AI4S 的特殊性 -->
+    <section>
+        <h2 data-zh="八、AI4S 的特殊性（和前面所有行业都不一样）">8. What Makes AI4S Special</h2>
+
+        <ul class="feature-list">
+            <li>
+                <strong data-zh="可重复性即生命线：">Reproducibility Is Lifeline:</strong>
+                <span data-zh="科研 AI 模型必须可复现、可开源、数据可追溯，否则不被学界接受。">Scientific AI models must be reproducible, open-sourceable and data-traceable, or the academy will not accept them.</span>
+            </li>
+            <li>
+                <strong data-zh="可解释性硬要求：">Hard Explainability Requirement:</strong>
+                <span data-zh="发现一个新规律，必须能解释“为什么”，黑箱模型只能当线索不能当结论。">Discovering a new law requires explaining "why"; black-box models can only be clues, not conclusions.</span>
+            </li>
+            <li>
+                <strong data-zh="双重用途风险：">Dual-Use Risk:</strong>
+                <span data-zh="AI 设计病毒 / 毒素 / 生化武器——治理安全在这里不是合规问题，是生存问题。">AI designing viruses, toxins or bioweapons makes governance not a compliance issue but an existential one.</span>
+            </li>
+            <li>
+                <strong data-zh="验证周期长：">Long Validation Cycles:</strong>
+                <span data-zh="AI 预测一个分子有效 → 湿实验验证 → 临床前 → 临床，周期 5–10 年，不能立竿见影。">From AI predicting a molecule works → wet-lab validation → preclinical → clinical takes 5–10 years; no instant results.</span>
+            </li>
+            <li>
+                <strong data-zh="数据壁垒高：">High Data Barriers:</strong>
+                <span data-zh="高质量科研数据分散在各实验室，标准化程度低，联邦学习 / 数据共享是瓶颈。">High-quality research data is scattered across labs with low standardization; federated learning/data sharing is the bottleneck.</span>
+            </li>
+        </ul>
+
+        <div class="callout warn">
+            <strong data-zh="一句话收束">Closing Thought</strong>
+            <p data-zh="AI4S 不是让机器取代科学家，而是把科学家从文献检索、参数试错与重复计算中解放出来，去定义更重要的问题、验证更关键的结论。">
+                AI4S does not replace scientists; it frees them from literature search, parameter trial-and-error and repetitive computation so they can define more important questions and validate more critical conclusions.
+            </p>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="future.html">
+                <span class="emoji">🔮</span>
+                <h3 data-zh="未来展望">Future</h3>
+                <p data-zh="回到未来展望，查看全部趋势。">Return to Future and explore all trends.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="applications.html">
+                <span class="emoji">🗂️</span>
+                <h3 data-zh="实际应用">Applications</h3>
+                <p data-zh="查看医疗、制造、农业等行业中的 AI4S 落地。">See AI4S deployment in healthcare, manufacturing, agriculture and more.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="agents.html">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="AI 代理">AI Agents</h3>
+                <p data-zh="科研 Agent 如何组织自驱动实验室。">How research Agents orchestrate self-driving labs.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="quiz.html">
+                <span class="emoji">🎯</span>
+                <h3 data-zh="知识测试">Quiz</h3>
+                <p data-zh="用测验检验你对 AI4S 的理解。">Test your understanding of AI4S.</p>
+                <span class="more" data-zh="测试 →">Test →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

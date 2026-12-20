@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Support AI | 客户支持人工智能</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" class="active" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="models.html" data-zh="模型选型">Models</a>
+            <a href="future.html" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">APPLICATION · 11 · CUSTOMER SUPPORT</span>
+    <h1 data-zh="客户支持">Customer Support</h1>
+    <p data-zh="从文字/语音接待、意图路由、RAG 知识库、工单自动化，到全量质检与全渠道个性化：客服 AI 的核心不是“答得快”，而是“情绪到位、事实准确、该转人工就转人工”。">
+        From text/voice reception, intent routing, RAG knowledge bases and ticket automation to full QA and omnichannel personalization: support AI is not just about fast replies, but emotional sensitivity, factual accuracy and escalating to humans when needed.
+    </p>
+</section>
+
+<main>
+    <!-- 概览与指标 -->
+    <section>
+        <h2 data-zh="领域概述">Overview</h2>
+        <p data-zh="客服是 AI Agent 最成熟的落地场景之一，也是唯一一个“答错一句话就可能上热搜”的场景。成熟体系由接待感知、意图路由、知识底座、工单执行、质检培训和全渠道体验六层构成，通常由 AI 解决 70%–80% 标准化问题，人工专注复杂与高情绪诉求。">
+            Customer support is one of the most mature Agent deployments and one where a single wrong sentence can go viral. A mature system spans reception, intent routing, knowledge base, ticket execution, QA/training and omnichannel experience. AI typically resolves 70–80% of standard requests while humans focus on complex and emotional cases.
+        </p>
+
+        <div class="stats">
+            <div class="stat">
+                <strong>80%+</strong>
+                <span data-zh="标准化问题自动解决">Standard requests auto-resolved</span>
+            </div>
+            <div class="stat">
+                <strong>&lt;2 秒</strong>
+                <span data-zh="平均响应时间">Average response time</span>
+            </div>
+            <div class="stat">
+                <strong>100%</strong>
+                <span data-zh="AI 全量质检覆盖（原抽检 3%）">AI QA coverage (was 3% sampling)</span>
+            </div>
+            <div class="stat">
+                <strong>3–6 个月</strong>
+                <span data-zh="典型回本周期">Typical payback period</span>
+            </div>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="核心定位">Core Position</strong>
+            <p data-zh="客服 AI 不是通用聊天机器人套壳：它必须具备情绪识别、RAG 事实锚定、跨渠道上下文记忆与严格转人工边界。意图识别准确率 &gt;90%、响应 &lt;2 秒、自助解决率 70%+ 是及格线。">
+                Support AI is not a wrapper over a generic chatbot: it needs emotion recognition, RAG fact grounding, cross-channel context memory and clear escalation boundaries. &gt;90% intent accuracy, &lt;2 s response and 70%+ self-service resolution are the baseline.
+            </p>
+        </div>
+    </section>
+
+    <!-- 一、文字/语音接待 -->
+    <section>
+        <h2 data-zh="一、文字 / 语音接待（最前端的感知层）">1. Text / Voice Reception (Front-line Perception)</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="场景">Scenario</th>
+                        <th data-zh="AI 在做什么">What AI Does</th>
+                        <th data-zh="代表进展">Representative Progress</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="智能客服（Chatbot）">Smart Chatbot</td>
+                        <td data-zh="7×24 秒级响应，处理 80%+ 标准化问题（查账 / 退换货 / 物流 / 密码重置）。">24/7 second-level response handling 80%+ of standard requests (billing, returns, logistics, password reset).</td>
+                        <td data-zh="阿里小蜜、京东 JIMI、腾讯云智服">Alibaba Xiaomi, JD JIMI, Tencent Cloud Smart Service</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="语音客服（IVR 升级）">Voice Support (IVR Upgrade)</td>
+                        <td data-zh="自然语言替代按键菜单，直接说“我要改地址”就进对应流程。">Natural language replaces keypad menus—say "I want to change my address" and enter the right flow.</td>
+                        <td data-zh="讯飞、百度智能云、阿里云">iFlytek, Baidu AI Cloud, Alibaba Cloud</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="多模态接待">Multimodal Reception</td>
+                        <td data-zh="图文 / 语音 / 视频混合输入（用户拍张故障图 + 说一句话 → AI 同时理解）。">Mixed text/image/voice/video input (user uploads a fault photo + speaks a sentence → AI understands both).</td>
+                        <td data-zh="多模态大模型客服">Multimodal LLM support</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="情感识别">Emotion Recognition</td>
+                        <td data-zh="实时检测用户情绪（愤怒 / 焦虑 / 满意），自动升级人工或调整话术。">Real-time detection of anger/anxiety/satisfaction, auto-escalating or adjusting tone.</td>
+                        <td data-zh="声纹情绪 + 文本情绪双通道">Dual-channel voiceprint + text sentiment</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="数字人客服">Digital Human Support</td>
+                        <td data-zh="3D 虚拟形象 + 实时对话，用于线下大屏 / APP / 小程序。">3D avatar + real-time dialogue for kiosks, apps and mini-programs.</td>
+                        <td data-zh="百度希加加、腾讯云数智人">Baidu Xijiajia, Tencent Cloud Digital Human</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 二、智能路由与意图识别 -->
+    <section>
+        <h2 data-zh="二、智能路由与意图识别（大脑层）">2. Smart Routing &amp; Intent Recognition (Brain Layer)</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🌳</span>
+                <h3 data-zh="意图分类">Intent Classification</h3>
+                <p data-zh="从“查物流”到“投诉快递员”到“要赔偿”，多级意图树自动分流。">
+                    Multi-level intent trees route from "track parcel" to "complain about courier" to "request compensation".
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🔀</span>
+                <h3 data-zh="智能路由">Smart Routing</h3>
+                <p data-zh="简单问题 → AI 直接答；复杂问题 → 匹配最擅长该领域的人工坐席；VIP 用户 → 优先接入高级坐席。">
+                    Simple requests → AI answers directly; complex issues → routed to the best-skilled agent; VIP users → priority senior agents.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🧠</span>
+                <h3 data-zh="上下文记忆">Context Memory</h3>
+                <p data-zh="跨轮次 / 跨渠道记住用户之前说过什么（“我刚才说的那个订单”能关联到具体订单）。">
+                    Remembers what users said across turns and channels ("that order I mentioned" links to the specific order).
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🔄</span>
+                <h3 data-zh="多轮对话管理">Multi-turn Dialogue</h3>
+                <p data-zh="追问澄清、主动确认、引导用户补全信息。">
+                    Follow-up clarification, proactive confirmation and guided information completion.
+                </p>
+            </article>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="进阶">Advanced</strong>
+            <p data-zh="大模型客服不再依赖人工标注的意图树，而是端到端语义理解——用户怎么说都能懂，不用严格按脚本。">
+                LLM support no longer relies on manually labeled intent trees but uses end-to-end semantic understanding—users are understood however they phrase things, without rigid scripts.
+            </p>
+        </div>
+    </section>
+
+    <!-- 三、知识库与问答 -->
+    <section>
+        <h2 data-zh="三、知识库与问答（底座层）">3. Knowledge Base &amp; Q&amp;A (Foundation Layer)</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="场景">Scenario</th>
+                        <th data-zh="AI 在做什么">What AI Does</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="知识库自动构建">Auto Knowledge Building</td>
+                        <td data-zh="从 FAQ / 产品文档 / 历史对话 / 合同 / 网页自动抽取 Q&amp;A 对，知识库维护成本 −70%。">Extracts Q&amp;A pairs from FAQs, docs, chat logs, contracts and web pages, cutting maintenance cost by 70%.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="RAG 增强检索">RAG Retrieval</td>
+                        <td data-zh="用户提问 → 检索知识库 → 大模型基于检索结果生成答案，杜绝幻觉。">User asks → retrieves knowledge base → LLM generates answer grounded in retrieved facts, preventing hallucination.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="多语言客服">Multilingual Support</td>
+                        <td data-zh="实时翻译，一个知识库服务全球用户（如 SHEIN 多语种客服）。">Real-time translation lets one knowledge base serve global users (e.g., SHEIN multilingual support).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="知识图谱推理">Knowledge Graph Reasoning</td>
+                        <td data-zh="不只是“找答案”，而是“推答案”——用户说“手机充不进电”，AI 自动推：先查充电线 → 再查充电口 → 再查电池健康。">Not just "find an answer" but "reason an answer"—for "phone won't charge", AI reasons: check cable → port → battery health.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="知识库自迭代">Self-iterating Knowledge</td>
+                        <td data-zh="人工坐席的新回答自动回流进知识库，越用越准。">Human agents' new answers flow back into the knowledge base automatically, improving with use.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 四、工单与流程自动化 -->
+    <section>
+        <h2 data-zh="四、工单与流程自动化（执行层）">4. Ticketing &amp; Workflow Automation (Execution Layer)</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="场景">Scenario</th>
+                        <th data-zh="AI 在做什么">What AI Does</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="自动建单">Auto Ticketing</td>
+                        <td data-zh="对话中自动提取关键信息（订单号 / 问题类型 / 联系方式）→ 生成工单。">Extracts order number, issue type and contact info from dialogue → generates tickets.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="智能派单">Smart Dispatch</td>
+                        <td data-zh="根据问题类型 + 坐席技能 + 负载自动分配。">Auto-assigns by issue type + agent skill + workload.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="流程自动化（RPA + AI）">RPA + AI Automation</td>
+                        <td data-zh="自动查系统（物流 / 库存 / CRM）→ 自动操作（退款 / 改地址 / 发优惠券）→ 自动通知用户。">Checks logistics/inventory/CRM → performs refund/address change/coupon issuance → notifies the user.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="催单 / 跟单">Follow-up</td>
+                        <td data-zh="自动跟进工单进度，主动通知用户“已处理 / 还需 1 天”。">Tracks ticket progress and proactively notifies users ("resolved" / "one more day").</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="智能外呼">Smart Outbound Calls</td>
+                        <td data-zh="回访 / 满意度调查 / 账单提醒 / 预约确认，拟人化语音，支持打断和追问。">Callbacks, satisfaction surveys, billing reminders and appointment confirmations with human-like voice and interruption handling.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="案例">Case</strong>
+            <p data-zh="某电商大促期间 AI 自动处理 90%+ 物流查询，人工坐席只处理 5% 复杂投诉。">
+                During a major e-commerce promotion, AI handled 90%+ of logistics inquiries while human agents handled only 5% complex complaints.
+            </p>
+        </div>
+    </section>
+
+    <!-- 五、质检与培训 -->
+    <section>
+        <h2 data-zh="五、质检与培训（管理闭环层）">5. QA &amp; Training (Management Loop)</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="场景">Scenario</th>
+                        <th data-zh="AI 在做什么">What AI Does</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="全量质检">Full-volume QA</td>
+                        <td data-zh="传统抽检 3% → AI 全量覆盖，自动标记违规话术 / 服务态度问题。">Replaces 3% sampling with 100% coverage, flagging non-compliant scripts and attitude issues.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="情绪监控">Emotion Monitoring</td>
+                        <td data-zh="实时监测坐席和用户情绪，异常时主管介入。">Monitors agent and user emotions in real time, alerting supervisors on anomalies.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="智能陪练">AI Role-play Training</td>
+                        <td data-zh="模拟各类用户（愤怒 / 纠结 / 话多）让新人练习，AI 打分 + 给改进建议。">Simulates angry, hesitant and verbose users for new hires, scoring and giving improvement advice.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="话术推荐">Real-time Script Suggestions</td>
+                        <td data-zh="坐席对话中实时推荐最佳回复话术（类似输入法联想）。">Real-time best-reply suggestions during conversations (like autocomplete).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="绩效分析">Performance Analytics</td>
+                        <td data-zh="自动统计响应时间 / 解决率 / 满意度 / 违规次数，生成坐席画像。">Auto-computes response time, resolution rate, satisfaction and violations to build agent profiles.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="价值">Value</strong>
+            <p data-zh="质检从“事后抽查”变“事中干预 + 事前培训”，坐席培训周期从月压到周。">
+                QA shifts from post-hoc sampling to in-process intervention + pre-training, cutting onboarding from months to weeks.
+            </p>
+        </div>
+    </section>
+
+    <!-- 六、全渠道与个性化 -->
+    <section>
+        <h2 data-zh="六、全渠道与个性化（体验层）">6. Omnichannel &amp; Personalization (Experience Layer)</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🌐</span>
+                <h3 data-zh="全渠道统一">Omnichannel Unity</h3>
+                <p data-zh="APP / 小程序 / 公众号 / 抖音 / 快手 / 电话 / 邮件 / 线下大屏，一个 AI 客服全渠道覆盖，上下文互通。">
+                    One AI agent covers apps, mini-programs, official accounts, Douyin, Kuaishou, phone, email and kiosks with shared context.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">👤</span>
+                <h3 data-zh="用户画像驱动">Profile-driven</h3>
+                <p data-zh="根据用户等级 / 历史行为 / 偏好，个性化推荐解决方案（VIP 直接补偿，普通用户走标准流程）。">
+                    Recommends solutions by user tier, history and preference (VIPs get direct compensation; regular users follow standard flow).
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🔔</span>
+                <h3 data-zh="主动服务">Proactive Service</h3>
+                <p data-zh="不等用户来问，AI 主动推送（物流异常提醒、账单到期提醒、产品使用建议）。">
+                    AI proactively pushes logistics anomaly alerts, billing reminders and usage tips before users ask.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🗣️</span>
+                <h3 data-zh="个性化话术">Personalized Tone</h3>
+                <p data-zh="对年轻人用轻松语气，对老年人用慢速 + 大白话，对商务用户用专业术语。">
+                    Relaxed tone for young users, slow plain language for seniors and professional terminology for business users.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 七、行业化落地 -->
+    <section>
+        <h2 data-zh="七、行业化落地（与前面行业咬合）">7. Industry-specific Deployment</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="行业">Industry</th>
+                        <th data-zh="客服 AI 的特殊形态">Special Form of Support AI</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="金融">Finance</td>
+                        <td data-zh="合规话术强制校验、敏感词拦截、双录质检、理财产品智能推荐（接金融 AI 层）。">Mandatory compliance script checks, sensitive-word blocking, dual-recording QA and smart wealth-product recommendations (linking to Finance AI).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="医疗">Healthcare</td>
+                        <td data-zh="智能分诊（症状 → 科室）、用药提醒、复诊预约、不能替代医生诊断（接医疗 AI）。">Smart triage (symptoms → department), medication reminders and follow-up booking; cannot replace doctor diagnosis (linking to Healthcare AI).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="电商 / 零售">E-commerce / Retail</td>
+                        <td data-zh="退换货自助、尺码推荐、搭配推荐、评价情感分析。">Self-service returns, size and outfit recommendations, review sentiment analysis.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="出行 / OTA">Travel / OTA</td>
+                        <td data-zh="改签 / 退票 / 航班动态 / 酒店入住指引。">Rebooking, refunds, flight status and hotel check-in guidance.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="运营商">Telecom</td>
+                        <td data-zh="套餐变更 / 故障报修 / 流量查询，语音客服替代 80% 人工。">Plan changes, fault reports and data queries; voice agents replace 80% of human work.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="SaaS / 软件">SaaS / Software</td>
+                        <td data-zh="技术支持、Bug 排查引导、API 文档问答。">Technical support, bug triage guidance and API documentation Q&amp;A.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="政务">Public Services</td>
+                        <td data-zh="政策问答、办事指南、表单填写引导（接治理安全里的政务数字化）。">Policy Q&amp;A, service guides and form-filling assistance (linking to public-sector digital governance).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 八、与整条脉络的咬合 -->
+    <section>
+        <h2 data-zh="八、与整条脉络的咬合">8. Thread into the Knowledge Map</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="前序层">Layer</th>
+                        <th data-zh="客服里的影子">In Support</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="multimodal.html" data-zh="多模态 AI">Multimodal AI</a></td>
+                        <td data-zh="图文 / 语音 / 视频混合输入，情绪识别（声纹 + 文本 + 表情）。">Mixed text/image/voice/video input and emotion recognition (voiceprint + text + facial expression).</td>
+                    </tr>
+                    <tr>
+                        <td><a href="agents.html" data-zh="AI 代理">AI Agents</a></td>
+                        <td data-zh="客服 Agent 自主跑完“识别意图 → 检索知识 → 执行操作 → 建工单 → 回访”全流程。">Support Agents autonomously run intent → retrieval → action → ticketing → callback.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="collaboration.html" data-zh="人机协作">Human-AI Collaboration</a></td>
+                        <td data-zh="AI 处理标准化 80%，人工只接 20% 复杂 / 高情绪场景；AI 实时给人工推话术。">AI handles 80% standard cases; humans take 20% complex/emotional cases; AI suggests scripts in real time.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="governance.html" data-zh="治理与安全">Governance &amp; Safety</a></td>
+                        <td data-zh="对话数据隐私（脱敏 / 不出域）、合规话术校验、防幻觉（RAG 事实锚定）、防提示注入。">Dialogue privacy (de-identification/residency), compliance checks, hallucination prevention (RAG grounding) and prompt-injection defense.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="edge.html" data-zh="边缘 AI">Edge AI</a></td>
+                        <td data-zh="端侧语音识别（离线可用）、本地知识库推理（数据不出设备）。">On-device speech recognition (offline) and local knowledge-base inference (data stays on device).</td>
+                    </tr>
+                    <tr>
+                        <td><a href="green.html" data-zh="绿色 AI">Green AI</a></td>
+                        <td data-zh="客服模型蒸馏 / 量化，千次对话能耗从 kWh 级降到 Wh 级。">Distilled/quantized support models cut energy per 1,000 chats from kWh to Wh level.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="quantum.html" data-zh="AI 与量子">AI &amp; Quantum</a></td>
+                        <td data-zh="远期：大规模工单调度优化 / QUBO（接 QART 层）。">Long-term: large-scale ticket scheduling optimization / QUBO (linking to QART).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 九、客服 AI 的特殊性 -->
+    <section>
+        <h2 data-zh="九、客服 AI 的特殊性（别拿通用聊天机器人逻辑套）">9. What Makes Support AI Special</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="特殊性">Specialty</th>
+                        <th data-zh="说明">Explanation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="情绪劳动">Emotional Labor</td>
+                        <td data-zh="用户带着怒气来，AI 不能火上浇油——情绪识别 + 话术调整比准确率更重要。">Users arrive angry; AI must not add fuel—emotion recognition and tone adjustment matter more than raw accuracy.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="幻觉 = 品牌灾难">Hallucination = Brand Crisis</td>
+                        <td data-zh="答错一个退款政策 → 用户截图发社交媒体 → 品牌危机，所以 RAG 是标配不是选配。">One wrong refund policy → screenshot on social media → brand crisis, so RAG is mandatory, not optional.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="容错不对称">Asymmetric Tolerance</td>
+                        <td data-zh="答错一次的损失 &gt; 答对一百次的收益，宁可说“转人工”也不能乱编。">One wrong answer costs more than 100 correct ones; better to escalate to a human than fabricate.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="多渠道碎片化">Channel Fragmentation</td>
+                        <td data-zh="用户可能在抖音问一半、去 APP 继续问，上下文必须打通。">Users may start on Douyin and continue in the app; context must carry across channels.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="ROI 极清晰">Clear ROI</td>
+                        <td data-zh="替代 60–80% 人工坐席，单次服务成本从几元 → 几分钱，回本周期 3–6 个月。">Replaces 60–80% of human seats, cutting cost per interaction from yuan to cents with 3–6 month payback.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="一句话收束">Closing Thought</strong>
+            <p data-zh="客服 AI 的目标不是“永远不用人”，而是把人工从重复劳动中解放出来，专门处理复杂问题和情绪危机——AI 负责效率，人负责共情与兜底。">
+                Support AI is not about eliminating humans, but freeing them from repetitive work to handle complex issues and emotional crises—AI owns efficiency, humans own empathy and fallback.
+            </p>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="applications.html">
+                <span class="emoji">🗂️</span>
+                <h3 data-zh="全部应用">All Applications</h3>
+                <p data-zh="返回十二个领域总览。">Back to the overview.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="agents.html">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="AI 代理">AI Agents</h3>
+                <p data-zh="客服 Agent 的工具调用、权限设计与转人工边界。">Tool calling, permissions and escalation boundaries for support Agents.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="app-education.html">
+                <span class="emoji">🎓</span>
+                <h3 data-zh="教育">Education</h3>
+                <p data-zh="对话式 AI 在教学辅导与智能陪练中的延伸。">Conversational AI extended to tutoring and role-play training.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="governance.html">
+                <span class="emoji">🛡️</span>
+                <h3 data-zh="治理与安全">Governance &amp; Safety</h3>
+                <p data-zh="对话隐私、合规话术校验与防提示注入。">Dialogue privacy, compliance checks and prompt-injection defense.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agriculture AI | 农业人工智能</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" class="active" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="models.html" data-zh="模型选型">Models</a>
+            <a href="future.html" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">APPLICATION · 07 · AGRICULTURE</span>
+    <h1 data-zh="智慧农业">Agriculture</h1>
+    <p data-zh="从 AI4S 设计育种、北斗自主耕种、田间病虫害与水肥管理、采摘与农机调度，到畜牧水产、加工溯源与农服平台：农业 AI 必须适应大国小农与非结构化环境，走“傻瓜式 + 社会化服务”路线。">
+        From AI4S breeding, BeiDou autonomous farming, field pest/water management, harvesting and machinery dispatch to livestock, aquaculture, processing/traceability and service platforms: agricultural AI must fit smallholder conditions and unstructured fields through simple-to-use, shared service models.
+    </p>
+</section>
+
+<main>
+    <!-- 概览与指标 -->
+    <section>
+        <h2 data-zh="领域概述">Overview</h2>
+        <p data-zh="农业场景利润薄、环境非结构化、生物周期长。AI 的落地重点不是卖软件给单户，而是把智能农机、植保无人机、精准施肥变成可下单的社会化服务，并通过边缘推理与多源冗余应对断网、光照和地形变化。">
+            Agriculture has thin margins, unstructured environments and long biological cycles. AI succeeds not by selling software to individual households, but by turning smart machinery, spraying drones and precision fertilization into orderable socialized services, using edge inference and multimodal redundancy to handle offline fields, lighting and terrain.
+        </p>
+
+        <div class="stats">
+            <div class="stat">
+                <strong>8–10 → 2–5 年</strong>
+                <span data-zh="豆科智能育种周期压缩">Legume breeding cycle cut</span>
+            </div>
+            <div class="stat">
+                <strong>1016 种</strong>
+                <span data-zh="神农大模型病虫害覆盖">Pests covered by Shennong LLM</span>
+            </div>
+            <div class="stat">
+                <strong>93%+</strong>
+                <span data-zh="病虫害识别准确率（&lt;0.2 秒）">Pest recognition accuracy (&lt;0.2 s)</span>
+            </div>
+            <div class="stat">
+                <strong>6 万+</strong>
+                <span data-zh="佳家农免费服务农户">Farmers served free by Jiajianong</span>
+            </div>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="核心定位">Core Position</strong>
+            <p data-zh="农业 AI 的价值不在“替代农民”，而在“让大模型出处方、农技员与老农终审、机器人和农机执行”的闭环，并通过社会化服务分摊单户成本。">
+                Agricultural AI is not about replacing farmers, but closing the loop where LLMs issue prescriptions, agronomists and experienced farmers give final approval, and robots/machinery execute—while socialized services share per-household costs.
+            </p>
+        </div>
+    </section>
+
+    <!-- 一、育种与种苗 -->
+    <section>
+        <h2 data-zh="一、育种与种苗（AI4S 最前沿）">1. Breeding &amp; Seedlings (AI4S Frontier)</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🧬</span>
+                <h3 data-zh="智能设计育种">AI-Designed Breeding</h3>
+                <p data-zh="基因型 + 表型 + 知识图谱喂大模型，豆科“豆芯”把育种周期 8–10 年压到 2–5 年、成本 −50%；“神农·固芯”把新品种研发 5–8 年压到 2–3 年。">
+                    Genotype + phenotype + knowledge graphs feed LLMs: the legume "DouXin" system cuts breeding from 8–10 years to 2–5 years and cost by 50%; "Shennong Guxin" reduces new variety R&amp;D from 5–8 years to 2–3 years.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🌴</span>
+                <h3 data-zh="南繁与热带作物表型">Phenotyping for Tropical Crops</h3>
+                <p data-zh="新增 25 种热带作物表型数据，支撑抗逆品种筛选。">
+                    Added phenotype data for 25 tropical crops to support stress-resistant variety selection.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🌱</span>
+                <h3 data-zh="栽苗机器人">Seedling Transplanting Robots</h3>
+                <p data-zh="寿光展出的自动栽苗机，视觉挑选健康苗、柔性移栽不伤根。">
+                    Automated transplanters shown in Shouguang use vision to select healthy seedlings and transplant gently without damaging roots.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 二、耕种环节 -->
+    <section>
+        <h2 data-zh="二、耕种环节（北斗 + 自动驾驶）">2. Tillage &amp; Sowing (BeiDou + Autonomy)</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🛰️</span>
+                <h3 data-zh="北斗自主播种">BeiDou Autonomous Seeding</h3>
+                <p data-zh="播种机按预设行距 / 株距 / 播深自主作业，厘米级精度；北大荒高性能播种机达 20.2 万台。">
+                    Seeders operate autonomously at preset row spacing, plant spacing and depth with centimeter accuracy; Beidahuang has 202,000 high-performance seeders.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🚁</span>
+                <h3 data-zh="无人机撒播与山地转运">Drones &amp; Mountain Transport</h3>
+                <p data-zh="无人机撒播；丘陵山地机器狗转运（涪陵青菜头单日省千元级人工）。">
+                    Drone broadcasting and robot-dog transport in hilly terrain (Fuling mustard tuber saves thousands of yuan in labor per day).
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 三、田间管理 -->
+    <section>
+        <h2 data-zh="三、田间管理（最成熟 ROI）">3. Field Management (Most Mature ROI)</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="方向">Area</th>
+                        <th data-zh="进展与指标">Progress &amp; Metrics</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="病虫害识别">Pest &amp; Disease Recognition</td>
+                        <td data-zh="神农大模型覆盖 1016 种病虫害、准确率 93%+、响应 &lt;0.2 秒；涪陵榨菜小程序覆盖 12 种病害、90%+。">Shennong LLM covers 1,016 pests/diseases with 93%+ accuracy and &lt;0.2 s response; Fuling mustard mini-program covers 12 diseases at 90%+.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="水肥一体化">Integrated Water &amp; Fertilizer</td>
+                        <td data-zh="砀山梨园手机点一下滴灌，农药 −40%、节水节肥 &gt;30%、优质果率 85%；蓝莓棚自动调风口 / 滴灌，亩产 +20%。">Dangshan pear orchards use phone-triggered drip irrigation: pesticide −40%, water/fertilizer savings &gt;30%, premium fruit rate 85%; blueberry greenhouses auto-adjust vents/drip, yield +20%.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="杂草激光">Laser Weeding</td>
+                        <td data-zh="0.1 秒识别定位灼烧，识别率 &gt;95%，减少化学除草剂。">0.1 s recognition/locating/burning with &gt;95% detection, reducing chemical herbicides.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="气象预警">Weather Early Warning</td>
+                        <td data-zh="“《定风波》”公里级小时级预报，灾前 7–10 天预警病虫害 / 极端天气。">"Dingfengbo" provides kilometer-scale hourly forecasts, warning 7–10 days ahead of pests/extreme weather.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 四、收获与农机调度 -->
+    <section>
+        <h2 data-zh="四、收获与农机调度">4. Harvesting &amp; Machinery Dispatch</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🍎</span>
+                <h3 data-zh="采摘机器人">Harvesting Robots</h3>
+                <p data-zh="多光谱判成熟度 / 糖分，识别 90%+；果茶采摘机降低用工 50%+。">
+                    Multispectral sensing judges ripeness/sugar with 90%+ recognition; fruit/tea harvesters cut labor by 50%+.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">📱</span>
+                <h3 data-zh="佳家农平台">Jiajianong Platform</h3>
+                <p data-zh="一键叫农机，耕种管收卖金融保险全链路，覆盖 718 万亩、亩均节本增收 112 元。">
+                    One-click machinery booking covering tillage, planting, management, harvest, sales, finance and insurance; 7.18M mu covered, saving/increasing income by ¥112 per mu.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🚜</span>
+                <h3 data-zh="收割机全域调度">Combine Fleet Dispatch</h3>
+                <p data-zh="收割机北斗终端 + 全域调度，作业效率 +30%~40%。">
+                    BeiDou terminals and network-wide dispatch raise combine efficiency by 30–40%.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 五、畜牧与水产 -->
+    <section>
+        <h2 data-zh="五、畜牧与水产（养殖端）">5. Livestock &amp; Aquaculture</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🐄</span>
+                <h3 data-zh="牛脸识别">Cattle Face Recognition</h3>
+                <p data-zh="蒙牛嘉立荷 / 东旺牧场盯健康、发情、体温，70 棚管理人数从 20–30 人降到 4–5 人。">
+                    Mengniu Jialihe/Dongwang farms track health, estrus and temperature; staffing for 70 sheds drops from 20–30 to 4–5 people.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🦐</span>
+                <h3 data-zh="智慧渔业">Smart Aquaculture</h3>
+                <p data-zh="对虾水质 IoT + AI 研判异动；大疆投料系统料比 1.1；陆基循环水池 + 智能增氧。">
+                    IoT + AI detect water anomalies in shrimp ponds; DJI feeding systems achieve a 1.1 feed ratio; land-based recirculating tanks with smart aeration.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🐖</span>
+                <h3 data-zh="猪场 / 禽舍">Swine &amp; Poultry Houses</h3>
+                <p data-zh="精准饲喂、环控、疫病预警准确率 &gt;90%，饲料消耗 −35%。">
+                    Precision feeding, environmental control and disease alerts at &gt;90% accuracy, cutting feed consumption by 35%.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 六、加工与溯源 -->
+    <section>
+        <h2 data-zh="六、加工与溯源">6. Processing &amp; Traceability</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🏭</span>
+                <h3 data-zh="智能加工">Smart Processing</h3>
+                <p data-zh="涪陵榨菜 AI 剥筋机、智能分选线。">
+                    Fuling mustard AI tendon-removal machines and smart sorting lines.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🏷️</span>
+                <h3 data-zh="全程追溯">Full Traceability</h3>
+                <p data-zh="砀山梨“一树一档、一果一码”全程追溯 + 线上认养。">
+                    Dangshan pears use "one tree one file, one fruit one code" traceability plus online tree adoption.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">❄️</span>
+                <h3 data-zh="冷链与产销匹配">Cold Chain &amp; Matching</h3>
+                <p data-zh="冷链视觉分拣、产销匹配平台缓解“谷贱伤农”。">
+                    Cold-chain visual sorting and production-sales matching platforms ease "cheap grain hurting farmers".
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 七、农业大模型与智能体 -->
+    <section>
+        <h2 data-zh="七、农业大模型与智能体（2026 主战场）">7. Agricultural LLMs &amp; Agents (2026 Main Front)</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🧠</span>
+                <h3 data-zh="天工开悟">Tiangong Kaiwu</h3>
+                <p data-zh="哈工大，网信办备案：1400 大豆品种训练，关键生育期预测 &gt;95%，北大荒 103 农场使用。">
+                    Harbin Institute of Technology, CAC-registered: trained on 1,400 soybean varieties, key growth-stage prediction &gt;95%, used in 103 Beidahuang farms.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🌾</span>
+                <h3 data-zh="神农 4.0 与伏羲大脑">Shennong 4.0 &amp; Fuxi Brain</h3>
+                <p data-zh="神农 4.0 / 水镜智农 / 佳家农“伏羲大脑”：问答 + 识别 + 处方 + 调度一体，方言语音交互破农技最后一公里。">
+                    Shennong 4.0, Shuijing Zhinong and Fuxi Brain integrate Q&amp;A, recognition, prescriptions and dispatch, with dialect voice interaction bridging the last mile of agronomy.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="多智能体联动">Multi-Agent Coordination</h3>
+                <p data-zh="传感器 + 无人机 + 农机，感知—决策—机控—复核闭环。">
+                    Sensors + drones + machinery close the perceive–decide–act–verify loop.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 八、农服平台与小农户普惠 -->
+    <section>
+        <h2 data-zh="八、农服平台与小农户普惠">8. Service Platforms &amp; Smallholder Inclusion</h2>
+
+        <ul class="feature-list">
+            <li>
+                <strong data-zh="社会化服务“点单即享”：">Orderable Socialized Services:</strong>
+                <span data-zh="智能农机 / 无人机植保 / 精准施肥变为菜单服务，破解“买不起、用不好”。">Smart machinery, drone plant protection and precision fertilizing become menu services, solving "can't afford, can't use well".</span>
+            </li>
+            <li>
+                <strong data-zh="平台覆盖：">Platform Coverage:</strong>
+                <span data-zh="佳家农免费服务 6 万+ 农户；黑龙江建成 125 个智慧农场、14.6 万台农机智能终端。">Jiajianong serves 60k+ farmers free; Heilongjiang has built 125 smart farms and 146k intelligent machinery terminals.</span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 与整条脉络的咬合 -->
+    <section>
+        <h2 data-zh="与整条脉络的咬合">Thread into the Knowledge Map</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="前序层">Layer</th>
+                        <th data-zh="农业里的影子">In Agriculture</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="multimodal.html" data-zh="多模态 AI">Multimodal AI</a></td>
+                        <td data-zh="卫星 + 无人机 + IoT + 多光谱 + 语音方言，天空地一体感知。">Satellites + drones + IoT + multispectral + dialect speech form space-air-ground sensing.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="agents.html" data-zh="AI 代理">AI Agents</a></td>
+                        <td data-zh="种植体 / 植保体 / 调度体 / 育种体，感知 → 决策 → 机控 → 复核。">Planting, protection, dispatch and breeding agents close perceive → decide → control → verify loops.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="science.html" data-zh="AI 与科学">AI for Science</a></td>
+                        <td data-zh="智能设计育种、作物世界模型反事实推演、数字孪生试验田。">AI-designed breeding, counterfactual crop world models and digital twin test fields.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="collaboration.html" data-zh="人机协作">Human-AI Collaboration</a></td>
+                        <td data-zh="大模型出处方，农技员 / 老农终审，机器人执行。">LLMs issue prescriptions, agronomists/veteran farmers approve and robots execute.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="edge.html" data-zh="边缘 AI">Edge AI</a></td>
+                        <td data-zh="田间网关、巡检机器人、农机 NPU 断网也能跑闭环。">Field gateways, inspection robots and machinery NPUs run offline loops.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="governance.html" data-zh="治理与安全">Governance &amp; Safety</a></td>
+                        <td data-zh="8 项农业 AI 行业标准立项（智能装备 / 监测 / 大模型），数据不出域。">8 agricultural AI standards initiated (smart equipment, monitoring, LLMs) with data residency.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="green.html" data-zh="绿色 AI">Green AI</a></td>
+                        <td data-zh="农药 −15%~40%、氮肥利用 +35%、灌溉 −20%，本身即减碳。">Pesticide −15–40%, nitrogen efficiency +35%, irrigation −20%—agricultural AI is inherently decarbonizing.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="quantum.html" data-zh="AI 与量子">AI &amp; Quantum</a></td>
+                        <td data-zh="远期：配方 / 排产 QUBO（接 QART 层）。">Long-term: formulation/scheduling QUBO (linking to QART).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 九、农业 AI 的特殊性 -->
+    <section>
+        <h2 data-zh="九、农业 AI 的特殊性（别拿工业 / 互联网逻辑套）">9. What Makes Agricultural AI Special</h2>
+
+        <ul class="feature-list">
+            <li>
+                <strong data-zh="小农户国情：">Smallholder Reality:</strong>
+                <span data-zh="大国小农，设备必须“傻瓜式 + 共享服务”，不是卖软件而是卖服务。">Large country, small farms: equipment must be simple and service-based—sell services, not software.</span>
+            </li>
+            <li>
+                <strong data-zh="环境非结构化：">Unstructured Environments:</strong>
+                <span data-zh="大田无网、光照雨雾、地形碎，边缘推理 + 多源冗余比云端精度更重要。">Offline fields, rain/fog/lighting and broken terrain make edge inference + redundancy more important than cloud accuracy.</span>
+            </li>
+            <li>
+                <strong data-zh="生物时序长：">Long Biological Cycles:</strong>
+                <span data-zh="作物周期按月，模型要跨季回流，数据标准不统一是死穴。">Crop cycles run monthly; models need cross-season feedback, and inconsistent data standards are a fatal flaw.</span>
+            </li>
+            <li>
+                <strong data-zh="容错不对称：">Asymmetric Tolerance:</strong>
+                <span data-zh="识别错一片叶没事，但误喷 / 误收一季就赔本 → 人审 + 小步试点。">Misidentifying one leaf is tolerable, but wrong spraying/harvesting can ruin a season → human review + small-step pilots.</span>
+            </li>
+            <li>
+                <strong data-zh="ROI 薄：">Thin ROI:</strong>
+                <span data-zh="亩均利润低，回本靠“社会化服务分摊”而非单户买断。">Low profit per mu means payback relies on shared socialized services rather than single-household purchases.</span>
+            </li>
+        </ul>
+
+        <div class="callout warn">
+            <strong data-zh="一句话收束">Closing Thought</strong>
+            <p data-zh="农业 AI 的终极形态不是把无人机卖给每一户，而是让天空地一体化感知 + 大模型处方 + 农机自动化变成像水电一样可下单的服务——亩均利润本来就薄，只有共享才能摊平成本。">
+                The ultimate form of agricultural AI is not selling a drone to every household, but turning space-air-ground sensing, LLM prescriptions and autonomous machinery into orderable services like utilities—margins per mu are thin, and only shared services can amortize the cost.
+            </p>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="applications.html">
+                <span class="emoji">🗂️</span>
+                <h3 data-zh="全部应用">All Applications</h3>
+                <p data-zh="返回十二个领域总览。">Back to the overview.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="edge.html">
+                <span class="emoji">📱</span>
+                <h3 data-zh="边缘 AI">Edge AI</h3>
+                <p data-zh="大田无网环境下的边缘推理与离线闭环。">Edge inference and offline loops in no-network fields.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="science.html">
+                <span class="emoji">🔬</span>
+                <h3 data-zh="AI 与科学">AI for Science</h3>
+                <p data-zh="智能设计育种与作物数字孪生的科学底座。">Scientific foundation of AI-designed breeding and crop digital twins.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="green.html">
+                <span class="emoji">🌍</span>
+                <h3 data-zh="绿色 AI">Green AI</h3>
+                <p data-zh="减药、节水、节肥本身就是农业减碳。">Reducing pesticides, water and fertilizer is itself agricultural decarbonization.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

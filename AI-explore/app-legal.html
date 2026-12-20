@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal AI | 法律与合规人工智能</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" class="active" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="models.html" data-zh="模型选型">Models</a>
+            <a href="future.html" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">APPLICATION · 12 · LEGAL</span>
+    <h1 data-zh="法律与合规">Legal</h1>
+    <p data-zh="从律师与法务检索、合同审查、长卷宗阅读，到法院与检察院的人主机辅、企业合规、公众普法：法律 AI 的生死线是“不编假法条、每句可溯源、最终责任不转移”。">
+        From legal research, contract review and long case-file reading to human-in-command judicial support, enterprise compliance and public legal aid: the lifeline of legal AI is no fabricated citations, full traceability and non-transferable human responsibility.
+    </p>
+</section>
+
+<main>
+    <!-- 概览与指标 -->
+    <section>
+        <h2 data-zh="领域概述">Overview</h2>
+        <p data-zh="法律场景对准确性、引用可追溯和保密性要求极高。AI 适合做检索、摘要、条款比对、证据梳理和初稿生成，但不能独立作出最终法律或司法结论。黑箱模型进不了卷宗。">
+            Legal work demands extreme accuracy, traceable citations and confidentiality. AI suits retrieval, summarization, clause comparison, evidence organization and first drafts, but cannot make final legal or judicial conclusions. Black-box models cannot enter case files.
+        </p>
+
+        <div class="stats">
+            <div class="stat">
+                <strong>85–92%</strong>
+                <span data-zh="类案检索准确率">Similar-case retrieval accuracy</span>
+            </div>
+            <div class="stat">
+                <strong>~98%</strong>
+                <span data-zh="法规检索正确率">Statute retrieval accuracy</span>
+            </div>
+            <div class="stat">
+                <strong>4h → 15–30m</strong>
+                <span data-zh="单份文书生成耗时">Single document drafting time</span>
+            </div>
+            <div class="stat">
+                <strong>16027 页</strong>
+                <span data-zh="单日卷宗解析能力">Case-file pages parsed in one day</span>
+            </div>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="核心定位">Core Position</strong>
+            <p data-zh="法律 AI 不替律师辩护、不替法官裁判、不替检察官定罪。它负责整理事实、检索依据、生成草稿，人负责价值判断与最终签字。">
+                Legal AI does not defend for lawyers, judge for judges or convict for prosecutors. It organizes facts, retrieves authorities and drafts documents, while humans own value judgments and final sign-off.
+            </p>
+        </div>
+    </section>
+
+    <!-- 一、律师与法务端 -->
+    <section>
+        <h2 data-zh="一、律师与法务端（落地最深）">1. Lawyers &amp; In-house Counsel (Deepest Adoption)</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="场景">Scenario</th>
+                        <th data-zh="AI 在做什么">What AI Does</th>
+                        <th data-zh="代表进展">Representative Progress</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="法律检索与类案">Legal &amp; Case Retrieval</td>
+                        <td data-zh="自然语言查法规 / 判例 / 司法解释，按相关性排序、提取裁判要点。">Natural-language search of statutes, cases and judicial interpretations, ranked by relevance with key holdings extracted.</td>
+                        <td data-zh="北大法宝、威科先行、得理法搜、AlphaGPT">PKULaw, Wolters Kluwer, Deli, AlphaGPT</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="合同起草与审查">Contract Drafting &amp; Review</td>
+                        <td data-zh="站在甲方 / 乙方立场批注风险条款、出修改稿、主体履约风险扫描。">Annotates risky clauses from a party's standpoint, produces redlines and scans counterparty performance risks.</td>
+                        <td data-zh="幂律“吾律”、法大大睿契、MeCheck">Mlaw, Fadada Ruiqi, MeCheck</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="文书生成">Document Drafting</td>
+                        <td data-zh="起诉状 / 答辩状 / 律师函 / 仲裁申请 / 质证意见初稿，按真实办案流程编排。">Drafts complaints, defenses, demand letters, arbitration filings and cross-examination opinions following real practice workflows.</td>
+                        <td data-zh="得理“理案”、法大大睿契 12 类业务">Deli LiAn, Fadada Ruiqi (12 business types)</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="长卷宗阅读">Long Case-file Reading</td>
+                        <td data-zh="上传几百页 PDF → 自动分原告 / 被告材料、抽时间轴、标证据矛盾。">Upload hundreds of PDF pages → auto-sort plaintiff/defendant materials, extract timelines and flag evidence contradictions.</td>
+                        <td data-zh="得理“理案”整夹导入建案">Deli LiAn full-folder case intake</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="案件管理 Agent">Case Management Agent</td>
+                        <td data-zh="全案记忆 + 程序节点提醒 + 证据工作台 + 待办推进，跨周跨月不丢上下文。">Full-case memory, procedural deadline reminders, evidence workbench and task follow-ups without losing context over weeks or months.</td>
+                        <td data-zh="得理 AI-理案、易解 AI 12 个垂直 Agent 矩阵">Deli AI LiAn, Yijie AI 12 vertical Agents</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="尽职调查">Due Diligence</td>
+                        <td data-zh="企查查类数据 + 合同抽取 + 关联关系图谱，出尽调报告草稿。">Combines corporate registry data, contract extraction and relationship graphs to produce due-diligence drafts.</td>
+                        <td data-zh="WorkBuddy 法律 Buddy 应用">WorkBuddy Legal Buddy app</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="法律咨询前置">Pre-consultation Triage</td>
+                        <td data-zh="小程序 / APP 问答（婚恋 / 劳动 / 交通 / 小额纠纷），过滤简单问题再转律师。">Mini-program/app Q&amp;A (marriage, labor, traffic, small claims) filters simple matters before routing to lawyers.</td>
+                        <td data-zh="法行宝、通义法睿、易解 AI">Faxingbao, Tongyi Farui, Yijie AI</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="实测口径">Measured Benchmarks</strong>
+            <p data-zh="类案检索准确率 85–92%、法规检索正确率约 98%、单份文书从 4 小时压到 15–30 分钟。">
+                Similar-case retrieval accuracy 85–92%, statute retrieval accuracy ~98%, and single-document drafting cut from 4 hours to 15–30 minutes.
+            </p>
+        </div>
+    </section>
+
+    <!-- 二、司法端 -->
+    <section>
+        <h2 data-zh="二、司法端（法院 / 检察院，最讲“人主机辅”）">2. Judiciary (Courts &amp; Procuratorates: Human-in-Command)</h2>
+
+        <h3 class="sub-title" data-zh="法院侧">Court Side</h3>
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🏛️</span>
+                <h3 data-zh="最高法大模型">SPC Model</h3>
+                <p data-zh="最高法自主知识产权大模型，在“一张网”办案系统里试点：法答网 + 案例库嵌入，辅助统一法律适用、类案推送、文书初稿与格式校对。">
+                    The Supreme People's Court's proprietary LLM pilots inside the "One Network" case system: embedding Q&amp;A and case databases to unify law application, push similar cases, draft documents and check formatting.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🌐</span>
+                <h3 data-zh="深圳中院智审系统">Shenzhen Smart Trial System</h3>
+                <p data-zh="已在 11 省试点，新加坡 / 越南来考察；设计原则“不允许一键生成、结论可溯源到证据 / 法条原文、决策不替法官”。">
+                    Piloted in 11 provinces and studied by Singapore/Vietnam; principles: no one-click generation, traceable conclusions to evidence/statute text, and no replacing judges.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">📜</span>
+                <h3 data-zh="规范制定">Rule-making</h3>
+                <p data-zh="正在起草《关于规范人工智能辅助审判工作的意见》。">
+                    Drafting Opinions on Regulating AI-assisted Adjudication.
+                </p>
+            </article>
+        </div>
+
+        <h3 class="sub-title" data-zh="检察院侧">Procuratorate Side</h3>
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">📂</span>
+                <h3 data-zh="甘肃“陇检智星”">Gansu Longjian Zhixing</h3>
+                <p data-zh="智能阅卷、证据梳理、量刑建议、文书生成；16027 页卷宗一日解析，平均解析从 4h 压到 2.5h。">
+                    Smart case-file reading, evidence organization, sentencing recommendations and document drafting; 16,027 pages parsed in a day, average parsing cut from 4h to 2.5h.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🚗</span>
+                <h3 data-zh="湖北危险驾驶辅助办案">Hubei DUI Assistant</h3>
+                <p data-zh="言词 vs 客观证据交叉比对，缺口橙警、自动生成补侦提纲，已办 2600+ 件。">
+                    Cross-checks testimony against objective evidence, flags gaps in orange and auto-generates supplemental investigation outlines; 2,600+ cases handled.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">📊</span>
+                <h3 data-zh="山东大数据监督模型">Shandong Big-data Supervision</h3>
+                <p data-zh="7 条业务线 35 个监督场景，偷逃税公益诉讼追缴 7 亿+，虚假诉讼模型锁定 15 起。">
+                    7 business lines and 35 supervision scenarios, recovering ¥700M+ in tax-evasion public interest litigation and identifying 15 false litigation cases.
+                </p>
+            </article>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="硬原则">Hard Principle</strong>
+            <p data-zh="检察官先独立阅卷形成判断，再复核 AI 输出，AI 不得替代终局司法判断。">
+                Prosecutors independently review files and form judgments first, then verify AI output; AI must not replace final judicial judgment.
+            </p>
+        </div>
+    </section>
+
+    <!-- 三、企业合规端 -->
+    <section>
+        <h2 data-zh="三、企业合规端（法务部 / 内控 / 风控）">3. Enterprise Compliance (Legal / Internal Control / Risk)</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🔄</span>
+                <h3 data-zh="合同全生命周期">Contract Lifecycle</h3>
+                <p data-zh="起草 → 审查 → 电子签（腾讯电子签 / e签宝）→ 归档 → 争议预警。">
+                    Drafting → review → e-signature (Tencent eSign / eSignbao) → archiving → dispute alerts.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🧩</span>
+                <h3 data-zh="专项合规体">Specialized Compliance Agents</h3>
+                <p data-zh="数据出境、算法备案、广告合规、反垄断、劳动用工、知产布局——按节点扫漏洞。">
+                    Data export, algorithm filing, advertising compliance, antitrust, labor and IP portfolio—scanning gaps by milestone.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🧭</span>
+                <h3 data-zh="内控与风控对齐">Internal Control Alignment</h3>
+                <p data-zh="迪博“法象”把制度 / 权限 / 流程代码化，大模型只做“事实—规则对齐”，输出必带溯源。">
+                    Dibang "Faxiang" codifies policies, permissions and processes; LLMs only align facts with rules and must cite sources.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🔐</span>
+                <h3 data-zh="私有化部署">Private Deployment</h3>
+                <p data-zh="律所 / 国企 / 金融机构普遍要求本地跑、数据不出域，公有云仅用于脱敏问答。">
+                    Law firms, SOEs and financial institutions require local execution and data residency; public cloud is only for de-identified Q&amp;A.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 四、公众普法与普惠法律 -->
+    <section>
+        <h2 data-zh="四、公众普法与普惠法律">4. Public Legal Education &amp; Access to Justice</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">⚖️</span>
+                <h3 data-zh="小额纠纷流水线">Small-claims Pipeline</h3>
+                <p data-zh="小额纠纷（&lt;3 万）流水线：民间借贷 / 劳务 / 合同，AI 跑 85% 环节，律师只做判断 + 出庭。">
+                    Small-claims (&lt;¥30k) pipeline for private lending, labor and contracts: AI handles 85% of steps while lawyers judge and appear in court.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🏘️</span>
+                <h3 data-zh="基层法律服务">Grassroots Legal Aid</h3>
+                <p data-zh="村居法律服务、12348 热线辅助、调解委员会（广州已设 AI 商事调解专委会）。">
+                    Village/community legal services, 12348 hotline assistance and mediation committees (Guangzhou established an AI commercial mediation committee).
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">⚠️</span>
+                <h3 data-zh="风险提示">Risk Warning</h3>
+                <p data-zh="普通人拿 AI 当律师容易被幻觉法条带偏，所以正规产品都挂“非律师意见”标识 + 转人工入口。">
+                    Laypeople treating AI as a lawyer can be misled by hallucinated statutes; legitimate products label outputs as non-legal advice and provide human escalation.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 五、治理安全 -->
+    <section>
+        <h2 data-zh="五、治理安全（治理安全层的法律镜像）">5. Governance &amp; Safety</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="红线">Red Line</th>
+                        <th data-zh="具体约束">Concrete Constraints</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="幻觉法条 / 假判例">Hallucinated Statutes / Fake Cases</td>
+                        <td data-zh="美国 Mata v. Avianca 案律师引 6 个假判例被罚 5000 美元；北京通州法院也判过引虚构最高法案例；必须官方库全文比对，摘要不算数。">In Mata v. Avianca, a lawyer cited 6 fake cases and was fined $5,000; Beijing Tongzhou court also sanctioned a fabricated SPC case citation. Full-text comparison against official databases is mandatory; summaries do not count.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="责任不转移">Non-transferable Liability</td>
+                        <td data-zh="律师 / 检察官 / 法官是最终责任人，AI 出错不免责（安庆、宁夏律协指引明写）。">Lawyers, prosecutors and judges remain ultimately liable; AI errors do not absolve them (explicit in Anqing and Ningxia bar guidelines).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="保密与脱敏">Confidentiality &amp; De-identification</td>
+                        <td data-zh="客户涉密材料禁传公有 AI；鼓励私有化；泄露 3 日内上报。">Confidential client materials must not be sent to public AI; private deployment is encouraged; breaches must be reported within 3 days.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="标识与披露">Labeling &amp; Disclosure</td>
+                        <td data-zh="对客户 / 机关 / 仲裁要披露用了 AI；普法文须标 AI 生成。">Disclose AI use to clients, authorities and arbitrators; public legal education content must be labeled AI-generated.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="提示注入 / 隐形欺诈">Prompt Injection / Hidden Fraud</td>
+                        <td data-zh="卷宗里藏白字提示诱导 AI 出有利结论，已成新攻击面。">White-text prompts hidden in case files to induce favorable AI conclusions have become a new attack surface.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="高风险分级">High-risk Classification</td>
+                        <td data-zh="欧盟 AI Act 把司法辅助解释 / 事实调查列高风险，要溯源 + 可解释 + 人工监督。">The EU AI Act classifies judicial interpretation and fact investigation support as high-risk, requiring traceability, explainability and human oversight.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="国内双层监管">Dual-track Regulation in China</td>
+                        <td data-zh="《生成式 AI 服务管理暂行办法》+ 司法专项规范（最高法 2022 意见、各省检察指引）。">Interim Measures for Generative AI Services + specialized judicial rules (SPC 2022 Opinions and provincial procuratorate guidelines).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 六、与整条脉络的咬合 -->
+    <section>
+        <h2 data-zh="六、与整条脉络的咬合">6. Thread into the Knowledge Map</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="前序层">Layer</th>
+                        <th data-zh="法律里的影子">In Legal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="multimodal.html" data-zh="多模态 AI">Multimodal AI</a></td>
+                        <td data-zh="卷宗 PDF + 扫描件 + 录音 + 聊天截图 + 合同表格联合解析。">Joint parsing of case-file PDFs, scans, audio recordings, chat screenshots and contract tables.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="agents.html" data-zh="AI 代理">AI Agents</a></td>
+                        <td data-zh="理案体 / 审查体 / 检索体 / 举质证体 / 合规体链式跑流程。">Case-management, review, retrieval, evidence and compliance Agents run chained workflows.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="collaboration.html" data-zh="人机协作">Human-AI Collaboration</a></td>
+                        <td data-zh="AI 出初稿 + 标溯源，律师 / 检察官终审签字。">AI drafts with citations; lawyers/prosecutors give final review and sign.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="governance.html" data-zh="治理与安全">Governance &amp; Safety</a></td>
+                        <td data-zh="假法条零容忍、数据不出域、决策不替人、留痕审计。">Zero tolerance for fake citations, data residency, no replacing human decisions and audit trails.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="edge.html" data-zh="边缘 AI">Edge AI</a></td>
+                        <td data-zh="律所本地盒子跑卷宗推理，法院内网“一张网”部署。">Law firms run case-file inference on local boxes; courts deploy on intranet "One Network".</td>
+                    </tr>
+                    <tr>
+                        <td><a href="green.html" data-zh="绿色 AI">Green AI</a></td>
+                        <td data-zh="长上下文卷宗推理耗算力，靠小模型拆分节点降本。">Long-context case-file inference is compute-heavy; small models split into nodes cut costs.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="quantum.html" data-zh="AI 与量子">AI &amp; Quantum</a></td>
+                        <td data-zh="远期：组合优化 / 证据图谱 QUBO（接 QART）。">Long-term: combinatorial optimization / evidence-graph QUBO (linking to QART).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 七、法律 AI 的特殊性 -->
+    <section>
+        <h2 data-zh="七、法律 AI 的特殊性（别拿客服 / 营销逻辑套）">7. What Makes Legal AI Special</h2>
+
+        <div class="paradigm-stack">
+            <div class="paradigm-item fourth">
+                <strong data-zh="幻觉 = 执业事故">Hallucination = Professional Liability</strong>
+                <p data-zh="别的行业答错是体验问题，法律答错是罚款 + 吊照 + 虚假诉讼刑责。">
+                    In other industries a wrong answer is an experience issue; in law it means fines, license suspension or criminal liability for false litigation.
+                </p>
+            </div>
+            <div class="paradigm-item">
+                <strong data-zh="可溯源是生死线">Traceability Is Lifeline</strong>
+                <p data-zh="每一句结论必须能点回“哪条法、哪份证据、哪个判例”，黑箱模型进不了卷宗。">
+                    Every conclusion must link back to the exact statute, evidence or case; black-box models cannot enter case files.
+                </p>
+            </div>
+            <div class="paradigm-item">
+                <strong data-zh="责任链留痕">Responsibility-chain Audit</strong>
+                <p data-zh="谁上传、谁审核、谁定稿全日志，出事倒查到人。">
+                    Full logs of who uploaded, reviewed and finalized; incidents trace back to individuals.
+                </p>
+            </div>
+            <div class="paradigm-item">
+                <strong data-zh="数据敏感度顶格">Maximum Data Sensitivity</strong>
+                <p data-zh="当事人身份、商业秘密、未公开案情，比医疗病历还怕出域。">
+                    Party identities, trade secrets and undisclosed case details are even more sensitive than medical records regarding data residency.
+                </p>
+            </div>
+            <div class="paradigm-item">
+                <strong data-zh="“人主机辅”是司法红线">Human-in-Command Is the Judicial Red Line</strong>
+                <p data-zh="AI 可以整理事实，不能替代价值判断。">
+                    AI may organize facts but cannot replace value judgments.
+                </p>
+            </div>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="一句话收束">Closing Thought</strong>
+            <p data-zh="法律 AI 的能力上限由模型决定，但它的可用下限由“可溯源、不越权、责任在人”决定。技术可以帮你更快找到法条，但正义仍然需要人来判断。">
+                The capability ceiling of legal AI is set by models, but its deployable floor is set by traceability, non-overreach and human accountability. Technology helps find statutes faster, but justice still requires human judgment.
+            </p>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="applications.html">
+                <span class="emoji">🗂️</span>
+                <h3 data-zh="全部应用">All Applications</h3>
+                <p data-zh="返回十二个领域总览。">Back to the overview.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="app-banking.html">
+                <span class="emoji">💰</span>
+                <h3 data-zh="金融科技">Banking &amp; FinTech</h3>
+                <p data-zh="合规审查与风控的交叉场景。">Intersection of compliance review and risk control.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="governance.html">
+                <span class="emoji">🛡️</span>
+                <h3 data-zh="治理与安全">Governance &amp; Safety</h3>
+                <p data-zh="法律 AI 的合规、审计与安全边界。">Compliance, audit and safety boundaries for legal AI.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="agents.html">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="AI 代理">AI Agents</h3>
+                <p data-zh="理案、审查、检索与合规 Agent 的链式协作。">Chained collaboration of case, review, retrieval and compliance Agents.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

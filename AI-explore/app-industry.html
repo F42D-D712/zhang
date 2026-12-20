@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industry AI | 工业与制造人工智能</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" class="active" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="models.html" data-zh="模型选型">Models</a>
+            <a href="future.html" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">APPLICATION · 06 · INDUSTRY</span>
+    <h1 data-zh="工业与制造">Industry &amp; Manufacturing</h1>
+    <p data-zh="从图纸拆解、工艺参数、AI 质检、预测性维护，到排产调度、厂内物流、双碳能耗、具身智能与工业 Agent：制造 AI 不替代 CAE/MES/PLC，而是组织知识、拆任务、调专业工具。">
+        From drawing breakdown, process parameters, AI inspection and predictive maintenance to scheduling, intralogistics, carbon/energy, embodied AI and industrial Agents: manufacturing AI does not replace CAE/MES/PLC, but organizes knowledge, decomposes tasks and calls professional tools.
+    </p>
+</section>
+
+<main>
+    <!-- 概览与指标 -->
+    <section>
+        <h2 data-zh="领域概述">Overview</h2>
+        <p data-zh="工业场景容错率极低、设备协议异构、ROI 门槛硬。AI 往往以多模态感知、时序预测、约束优化与 Agent 编排的形式嵌入产线，必须先把数据治理好、把老师傅的纠偏动作沉淀成资产，才能真正跑稳。">
+            Industrial scenarios tolerate very little error, suffer from heterogeneous device protocols and have hard ROI thresholds. AI enters production lines as multimodal perception, time-series prediction, constrained optimization and Agent orchestration—only after data governance and capturing veteran workers' corrections as assets can it run reliably.
+        </p>
+
+        <div class="stats">
+            <div class="stat">
+                <strong>9–12 分钟</strong>
+                <span data-zh="图纸拆解（原 4.5–27 小时）">Drawing breakdown (was 4.5–27 h)</span>
+            </div>
+            <div class="stat">
+                <strong>±3℃</strong>
+                <span data-zh="单晶硅稳温控制">Monocrystalline silicon temp control</span>
+            </div>
+            <div class="stat">
+                <strong>0.3 秒/件</strong>
+                <span data-zh="AI 质检节拍">AI inspection cycle time</span>
+            </div>
+            <div class="stat">
+                <strong>+50%</strong>
+                <span data-zh="工程智能体效率提升">Engineering Agent efficiency gain</span>
+            </div>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="核心定位">Core Position</strong>
+            <p data-zh="制造 AI 的关键不是“大而全”，而是找到一个 9–12 个月能回本、边界清晰、能沉淀老师傅经验的切口，先跑通再复制。">
+                The key to manufacturing AI is not "one size fits all", but finding a clear-boundary entry point that pays back in 9–12 months and captures veteran expertise—prove it, then replicate.
+            </p>
+        </div>
+    </section>
+
+    <!-- 一、研发与设计端 -->
+    <section>
+        <h2 data-zh="一、研发与设计端">1. R&amp;D &amp; Design</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">📐</span>
+                <h3 data-zh="工业大模型读图纸">LLM Drawing Understanding</h3>
+                <p data-zh="黑湖 HAI 类系统做工程图纸理解、工艺路线拆解、核价与供应商匹配；传统 4.5–27 小时的拆解压到 9–12 分钟，精度 95%+，老师傅纠偏回流训练。">
+                    Systems like Black Lake HAI understand engineering drawings, decompose routing, quote and match suppliers; breakdown drops from 4.5–27 h to 9–12 min with 95%+ accuracy, and veteran corrections feed back into training.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🧬</span>
+                <h3 data-zh="生成式设计与仿真">Generative Design &amp; Simulation</h3>
+                <p data-zh="西门子 Teamcenter + NVIDIA 数字孪生，在真实改造前模拟出 90% 潜在问题；百事试点吞吐 +20%。">
+                    Siemens Teamcenter + NVIDIA digital twins simulate 90% of potential issues before physical retrofits; PepsiCo pilot throughput +20%.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🚢</span>
+                <h3 data-zh="焊接 / 下料补偿">Welding &amp; Cutting Compensation</h3>
+                <p data-zh="南通中远川崎把 30 年船体工艺数据喂给智能体，20 万零件焊接补偿从 6500 工时压到 60 工时，焊后免修割。">
+                    Nantong COSCO KHI feeds 30 years of hull process data to an Agent, cutting welding compensation for 200k parts from 6,500 to 60 hours with no post-weld trimming.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 二、工艺参数优化 -->
+    <section>
+        <h2 data-zh="二、工艺参数优化（老师傅经验 → 模型）">2. Process Parameter Optimization</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="场景">Scenario</th>
+                        <th data-zh="落地进展与指标">Progress &amp; Metrics</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="注塑 / 热处理 / SMT / 单晶硅">Injection / Heat Treat / SMT / Silicon</td>
+                        <td data-zh="学历史优质批次，给新工单推参数区间。">Learns from historical good batches and recommends parameter ranges for new work orders.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="TCL 中环">TCL Zhonghuan</td>
+                        <td data-zh="AI 视觉控温，单晶硅稳温从 ±20℃ 压到 ±3℃，年效益约 5400 万元。">AI vision temperature control tightens monocrystalline silicon temperature from ±20℃ to ±3℃, yielding ~¥54M annually.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="南钢“元冶”">Nangang Yuanye</td>
+                        <td data-zh="高炉炉温 2 小时趋势预测准确率 90%+，铁水一级品率提升十几个点，单位产值能耗 −12%。">Blast furnace 2-hour trend prediction accuracy 90%+, first-grade hot metal rate up by a dozen points, energy per output value −12%.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 三、AI 质检 -->
+    <section>
+        <h2 data-zh="三、AI 质检（最成熟、ROI 最短）">3. AI Quality Inspection (Most Mature, Shortest ROI)</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">👁️</span>
+                <h3 data-zh="多模态视觉质检">Multimodal Visual Inspection</h3>
+                <p data-zh="机器视觉 + 多模态（可见光 / 声学 / 红外 / X 光）：0.3 秒/件、漏检 −30%、准确率 99%+。">
+                    Machine vision + multimodal sensing (visible, acoustic, infrared, X-ray): 0.3 s/unit, missed defects −30%, accuracy 99%+.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">⏱️</span>
+                <h3 data-zh="边做边查">In-line Inspection</h3>
+                <p data-zh="从“做完再查”变为“边做边查”，异常即停，省料省工时；轮胎行业质检 6 人→2 人，年省约 1000 万。">
+                    Shifts from post-production inspection to in-line checking, stopping on anomalies to save material and labor; tire industry QA drops from 6 to 2 workers, saving ~¥10M/year.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🧵</span>
+                <h3 data-zh="中小企业轻量化切口">SME Lightweight Entry</h3>
+                <p data-zh="纺织 AI 验布、鞋服 3D 刷胶、食品批次溯源，低门槛快速回本。">
+                    AI fabric inspection, 3D shoe gluing and food batch traceability offer low-barrier quick payback.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 四、设备预测性维护 -->
+    <section>
+        <h2 data-zh="四、设备预测性维护（PHM）">4. Predictive Maintenance (PHM)</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">📈</span>
+                <h3 data-zh="时序模型预警">Time-Series Early Warning</h3>
+                <p data-zh="振动 / 温度 / 电流 / 负荷传感器 + LSTM / Transformer，提前 48–72 小时预警轴承磨损与转子不平衡。">
+                    Vibration, temperature, current and load sensors + LSTM/Transformer warn 48–72 h ahead of bearing wear and rotor imbalance.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🗂️</span>
+                <h3 data-zh="全生命周期档案">Lifecycle Records</h3>
+                <p data-zh="万向精工建设备全生命周期档案，故障处理效率 +30%，知识库覆盖 90%；友达昆山提前 48h 预警避免 1200 万停产。">
+                    Wanxiang Precision builds full lifecycle records, raising fault-handling efficiency by 30% with 90% knowledge coverage; AUO Kunshan's 48h early warning avoided ¥12M downtime.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🧭</span>
+                <h3 data-zh="指导性维护">Prescriptive Maintenance</h3>
+                <p data-zh="不只说“要坏”，还说“几点换、换哪件、怎么调参数”。">
+                    Not just "it will fail", but "when to replace, which part and how to adjust parameters".
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 五、智能排产与动态调度 -->
+    <section>
+        <h2 data-zh="五、智能排产与动态调度">5. Intelligent Scheduling &amp; Dynamic Dispatch</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🧮</span>
+                <h3 data-zh="约束优化重排">Constraint Optimization</h3>
+                <p data-zh="多品种小批量混线：遗传算法 + 蒙特卡洛 + 强化学习，分钟级重排。">
+                    High-mix low-volume lines use genetic algorithms + Monte Carlo + RL for minute-level rescheduling.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🏭</span>
+                <h3 data-zh="混线动态排产">Mixed-Line Dynamic Scheduling</h3>
+                <p data-zh="万向精工混线轴承动态排产 + 数字孪生预演，布局周期 −30%、物流规划 −25%；TCL 定制产线手机下单直驱产线换型。">
+                    Wanxiang's mixed-line bearing scheduling + digital twin rehearsal cuts layout cycles 30% and logistics planning 25%; TCL customized lines let phone orders drive changeovers directly.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🚗</span>
+                <h3 data-zh="大规模配置混线">Mass-customization Mixed Lines</h3>
+                <p data-zh="蔚来合肥二工厂支撑 360 万种配置混线，交付率从 78% 提升到 95%。">
+                    NIO Hefei Plant 2 supports 3.6M configurations on one mixed line, lifting delivery rate from 78% to 95%.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 六、仓储物流与厂内搬运 -->
+    <section>
+        <h2 data-zh="六、仓储物流与厂内搬运">6. Warehousing &amp; Intralogistics</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">📦</span>
+                <h3 data-zh="立库 + 料箱机器人 + AGV">AS/RS + CTU + AGV</h3>
+                <p data-zh="ACS 立库 + CTU 料箱机器人 + AGV 5G 调度：美的泰国工厂同占地仓储利用率 +40%、库存准确率 100%。">
+                    ACS AS/RS + CTU bin robots + 5G-dispatched AGVs raise Midea Thailand's storage utilization by 40% on the same footprint with 100% inventory accuracy.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🦾</span>
+                <h3 data-zh="视觉上下料与动态路由">Vision Handling &amp; Routing</h3>
+                <p data-zh="六轴 + 3D 视觉上下料成本 −50%，AGV 动态路由配送成本 −30%。">
+                    Six-axis arms + 3D vision cutting loading/unloading cost by 50%; dynamic AGV routing cuts delivery cost by 30%.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 七、能耗与双碳管控 -->
+    <section>
+        <h2 data-zh="七、能耗与双碳管控">7. Energy &amp; Dual-Carbon Management</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🌱</span>
+                <h3 data-zh="工厂级数字孪生">Plant Digital Twins</h3>
+                <p data-zh="“精工智核”打通 12 个系统，数字孪生体做能耗看板、余热调度与绿电错峰。">
+                    Jinggong Zhihe connects 12 systems; the digital twin drives energy dashboards, waste-heat dispatch and off-peak green power.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🧪</span>
+                <h3 data-zh="盐化工智能倒塔">Smart Column Switching</h3>
+                <p data-zh="山东海化盐化工智能倒塔：纯碱年增 8760 吨、氯碱节电 450 万 kWh、离子膜寿命从 4 年延到 5 年。">
+                    Shandong Haihua smart column switching: soda ash +8,760 t/year, chlor-alkali saves 4.5M kWh/year and ion membrane life extends from 4 to 5 years.
+                </p>
+            </article>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="接绿色 AI 层">Link to Green AI</strong>
+            <p data-zh="单位产值能耗、token/件、gCO₂/件应直接进入 MES 看板，成为与良率并列的硬指标。">
+                Energy per output value, token per part and gCO₂ per part should enter MES dashboards as hard metrics alongside yield.
+            </p>
+        </div>
+    </section>
+
+    <!-- 八、具身智能进产线 -->
+    <section>
+        <h2 data-zh="八、具身智能进产线（2026 新前沿）">8. Embodied AI on the Line (2026 Frontier)</h2>
+
+        <div class="paradigm-stack">
+            <div class="paradigm-item">
+                <strong data-zh="柔性精密装配">Flexible Precision Assembly</strong>
+                <p data-zh="人形 / 协作机器人 + 视觉 + 触觉：FPC 软排线 ±1μm 插接、USB 盲插 ±0.05mm、多机协同上下料。">
+                    Humanoid/collaborative robots + vision + touch: FPC flex cable insertion ±1 μm, blind USB insertion ±0.05 mm and multi-robot collaborative handling.
+                </p>
+            </div>
+            <div class="paradigm-item fourth">
+                <strong data-zh="渐进式切入路径">Progressive Entry Path</strong>
+                <p data-zh="先从“边界清晰、重复、低风险”切入（搬运 / 分拣 / 巡检），再进入精密装配。">
+                    Start with clear-boundary, repetitive, low-risk tasks (handling, sorting, inspection), then move into precision assembly.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 九、工业 Agent 与工业大模型 -->
+    <section>
+        <h2 data-zh="九、工业 Agent 与工业大模型（流程协同层）">9. Industrial Agents &amp; LLMs (Orchestration Layer)</h2>
+
+        <h3 class="sub-title" data-zh="分层部署">Hierarchical Deployment</h3>
+        <div class="steps">
+            <div class="step">
+                <span class="step-num">1</span>
+                <h3 data-zh="设备级">Device</h3>
+                <p data-zh="单机状态、告警与参数建议。">Single-machine state, alerts and parameter advice.</p>
+            </div>
+            <div class="step">
+                <span class="step-num">2</span>
+                <h3 data-zh="产线级">Line</h3>
+                <p data-zh="节拍、换型、异常停机协同。">Cycle time, changeover and downtime coordination.</p>
+            </div>
+            <div class="step">
+                <span class="step-num">3</span>
+                <h3 data-zh="车间级">Workshop</h3>
+                <p data-zh="排产、质检、物流与能耗联动。">Scheduling, QA, logistics and energy linkage.</p>
+            </div>
+            <div class="step">
+                <span class="step-num">4</span>
+                <h3 data-zh="工厂 / 企业 / 生态级">Plant / Enterprise / Ecosystem</h3>
+                <p data-zh="跨工厂资源调度、供应链与售后协同。">Cross-plant dispatch, supply chain and service collaboration.</p>
+            </div>
+        </div>
+
+        <div class="cards" style="margin-top:24px;">
+            <article class="card">
+                <span class="emoji">⚙️</span>
+                <h3 data-zh="西门子 Eigen">Siemens Eigen</h3>
+                <p data-zh="需求 → PLC 代码 → HMI → 校验端到端，工程效率 +50%。">
+                    End-to-end from requirements → PLC code → HMI → verification, boosting engineering efficiency by 50%.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🧩</span>
+                <h3 data-zh="浪潮海岳六大体">Inspur Haiyue Six Agents</h3>
+                <p data-zh="排产 / 工艺 / 运维 / 质检 / 能耗 / 安全六大体贯通 MOM；TCL 上线超 1 万 Agent，全流程 AI 渗透 &gt;30%。">
+                    Six agents (scheduling, process, maintenance, QA, energy, safety) connect MOM; TCL has deployed 10k+ agents with &gt;30% end-to-end AI penetration.
+                </p>
+            </article>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="关键定位">Key Positioning</strong>
+            <p data-zh="大模型不替代 CAE / MES / PLC，而是“组织知识 + 拆任务 + 调专业工具”。">
+                LLMs do not replace CAE/MES/PLC; they organize knowledge, decompose tasks and invoke specialized tools.
+            </p>
+        </div>
+    </section>
+
+    <!-- 十、售后与服务型制造 -->
+    <section>
+        <h2 data-zh="十、售后与服务型制造">10. After-sales &amp; Servitization</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🛠️</span>
+                <h3 data-zh="售后 Agent">After-sales Agent</h3>
+                <p data-zh="树根“机器人大脑” + 售后 Agent：三一海外故障诊断 −50%、维修效率 +30%。">
+                    RootCloud robot brain + after-sales Agent cut Sany's overseas fault diagnosis time by 50% and raise repair efficiency by 30%.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">📡</span>
+                <h3 data-zh="远程健康诊断">Remote Health Diagnosis</h3>
+                <p data-zh="远程设备健康诊断、备件推荐、工艺订阅——制造从卖设备转向卖“开机率”。">
+                    Remote equipment health diagnosis, spare-part recommendations and process subscriptions shift manufacturing from selling machines to selling uptime.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 与整条脉络的咬合 -->
+    <section>
+        <h2 data-zh="与整条脉络的咬合">Thread into the Knowledge Map</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="前序层">Layer</th>
+                        <th data-zh="制造里的影子">In Manufacturing</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="multimodal.html" data-zh="多模态 AI">Multimodal AI</a></td>
+                        <td data-zh="视觉 + 声学 + 振动 + 热成像融合质检，缺陷检出率从 92% 提升到 99.5%。">Fused vision + acoustic + vibration + thermal inspection raises defect detection from 92% to 99.5%.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="agents.html" data-zh="AI 代理">AI Agents</a></td>
+                        <td data-zh="排产体 / 工艺体 / 运维体 / 报价体链式协作，老师傅纠偏回流。">Chained scheduling, process, maintenance and quoting agents with veteran corrections fed back.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="edge.html" data-zh="边缘 AI">Edge AI</a></td>
+                        <td data-zh="边缘网关 + 5G 专网，&lt;10ms 实时控制，断网也能与 PLC 协同。">Edge gateways + 5G private networks enable &lt;10 ms real-time control and offline PLC collaboration.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="collaboration.html" data-zh="人机协作">Human-AI Collaboration</a></td>
+                        <td data-zh="AI 出方案、老师傅终审纠偏、机器人干脏险累。">AI proposes, veterans review and correct, robots take dirty/dangerous/heavy work.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="governance.html" data-zh="治理与安全">Governance &amp; Safety</a></td>
+                        <td data-zh="工控网与 AI 网分区隔离、训练数据不出域、模型可解释（SHAP）。">OT and AI networks are segmented, training data stays on-site and models are explainable (SHAP).</td>
+                    </tr>
+                    <tr>
+                        <td><a href="green.html" data-zh="绿色 AI">Green AI</a></td>
+                        <td data-zh="能耗体 + 数字孪生做错峰绿电与单位产值碳账。">Energy agents + digital twins handle off-peak green power and carbon accounting per output value.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="quantum.html" data-zh="AI 与量子">AI &amp; Quantum</a></td>
+                        <td data-zh="远期：排产 QUBO 与组合优化（接 QART 层）。">Long-term: QUBO scheduling and combinatorial optimization (linking to QART).</td>
+                    </tr>
+                    <tr>
+                        <td><a href="science.html" data-zh="AI 与科学">AI for Science</a></td>
+                        <td data-zh="材料 / 工艺仿真 + 生成式设计本身就是科学智能落地。">Materials/process simulation and generative design are direct AI4S deployments.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 十一、制造 AI 的特殊性 -->
+    <section>
+        <h2 data-zh="十一、制造 AI 的特殊性（别拿互联网 AI 逻辑套）">11. What Makes Manufacturing AI Special</h2>
+
+        <ul class="feature-list">
+            <li>
+                <strong data-zh="容错率极低：">Extremely Low Fault Tolerance:</strong>
+                <span data-zh="汽车焊装停 1 小时损失数十万，模型宁可少报不可乱动 PLC。">One hour of downtime in auto welding costs hundreds of thousands; models should under-report rather than touch PLCs recklessly.</span>
+            </li>
+            <li>
+                <strong data-zh="数据孤岛重：">Heavy Data Silos:</strong>
+                <span data-zh="设备协议异构（OPC UA / Modbus / 私有），先治数据再谈模型。">Heterogeneous protocols (OPC UA, Modbus, proprietary)—govern data before models.</span>
+            </li>
+            <li>
+                <strong data-zh="ROI 硬门槛：">Hard ROI Threshold:</strong>
+                <span data-zh="回本周期 9–12 个月才立项，不算账不上系统。">Projects are approved only with 9–12 month payback; no accounting, no deployment.</span>
+            </li>
+            <li>
+                <strong data-zh="老师傅是资产：">Veterans Are Assets:</strong>
+                <span data-zh="纠偏动作必须沉淀，不然模型永远差临门一脚。">Correction actions must be captured; otherwise models always fall short at the last step.</span>
+            </li>
+            <li>
+                <strong data-zh="碎片化：">Fragmentation:</strong>
+                <span data-zh="离散 / 流程 / 半导体 / 纺织打法完全不同，别做“大而全”。">Discrete, process, semiconductor and textile playbooks differ completely—avoid "one size fits all".</span>
+            </li>
+        </ul>
+
+        <div class="callout warn">
+            <strong data-zh="一句话收束">Closing Thought</strong>
+            <p data-zh="制造 AI 的胜负手不在模型参数，而在数据治理、老师傅纠偏沉淀与 9–12 个月回本的工程算账能力。">
+                The decisive factor in manufacturing AI is not model parameters, but data governance, capturing veteran corrections and the engineering discipline to pay back in 9–12 months.
+            </p>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="applications.html">
+                <span class="emoji">🗂️</span>
+                <h3 data-zh="全部应用">All Applications</h3>
+                <p data-zh="返回十二个领域总览。">Back to the overview.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="edge.html">
+                <span class="emoji">📱</span>
+                <h3 data-zh="边缘 AI">Edge AI</h3>
+                <p data-zh="工业质检与实时控制为何必须在边缘完成。">Why industrial QA and real-time control must run at the edge.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="green.html">
+                <span class="emoji">🌍</span>
+                <h3 data-zh="绿色 AI">Green AI</h3>
+                <p data-zh="产线能耗、单位产值碳账与绿电错峰。">Line energy, carbon per output value and off-peak green power.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="agents.html">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="AI 代理">AI Agents</h3>
+                <p data-zh="排产体、工艺体与运维体的工具调用和权限边界。">Tool calling and permission boundaries for scheduling, process and maintenance agents.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

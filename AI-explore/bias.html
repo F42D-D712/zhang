@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algorithmic Bias | 算法偏见</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" data-zh="实际应用">Applications</a>
+            <a href="risks.html" class="active" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="models.html" data-zh="模型选型">Models</a>
+            <a href="future.html" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">RISKS · ALGORITHMIC BIAS</span>
+    <h1 data-zh="算法偏见">Algorithmic Bias</h1>
+    <p data-zh="模型用“客观”的外衣，把人类社会最深的歧视编码成自动化决策，让不公平以机器的速度、规模和不可质疑性，被一代代执行下去。">
+        Models wrap the deepest discrimination in human society in an "objective" cloak, encoding it into automated decisions and executing unfairness across generations at machine speed, scale and unquestionability.
+    </p>
+</section>
+
+<main>
+    <!-- 核心判断 -->
+    <section>
+        <h2 data-zh="核心判断">Core Judgment</h2>
+        <div class="callout warn">
+            <strong data-zh="公平底线">Fairness Baseline</strong>
+            <p data-zh="算法偏见怕的是：模型用“客观”的外衣，把人类社会最深的歧视编码成自动化决策，让不公平以机器的速度、规模和不可质疑性，被一代代执行下去——它是治理安全里最隐蔽、最系统性的风险，也是前面所有行业场景都绕不开的公平底线。">
+                What algorithmic bias makes us fear most: models dress up discrimination in "objectivity", encode it into automated decisions, and perpetuate unfairness at machine speed, scale and unquestionability. It is the most hidden and systemic risk in governance and safety—and a fairness baseline that no industry scenario can avoid.
+            </p>
+        </div>
+    </section>
+
+    <!-- 一、算法偏见从哪来 -->
+    <section>
+        <h2 data-zh="一、算法偏见从哪来（根因链）">1. Where Does Bias Come From?</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="来源">Source</th>
+                        <th data-zh="说明">Explanation</th>
+                        <th data-zh="典型例子">Typical Example</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="历史数据偏见">Historical Data Bias</td>
+                        <td data-zh="训练数据反映了人类社会已有的歧视，模型学会并放大。">Training data reflects existing societal discrimination; models learn and amplify it.</td>
+                        <td data-zh="过去招聘中男性占比高 → 模型给男性简历打高分。">Past hiring skews male → model scores male resumes higher.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="样本偏差">Sampling Bias</td>
+                        <td data-zh="某些群体在数据中被低估或缺失。">Some groups are underrepresented or missing in data.</td>
+                        <td data-zh="医疗数据以白人男性为主 → 对女性 / 少数族裔误诊率高。">Medical data dominated by white men → higher misdiagnosis for women/minorities.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="标注偏见">Labeling Bias</td>
+                        <td data-zh="人工标注者的主观偏见被编码进标签。">Annotators' subjective bias is encoded into labels.</td>
+                        <td data-zh="标注者认为“护士”配女性照片 → 模型学错关联。">Annotators pair "nurse" with female photos → model learns wrong associations.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="特征选择偏见">Feature Selection Bias</td>
+                        <td data-zh="用代理变量间接歧视（不用“种族”但用“邮编”替代）。">Proxy variables indirectly discriminate (no "race", but "zip code").</td>
+                        <td data-zh="邮编 → 间接推断种族 → 信贷拒批。">Zip code → indirect race inference → loan denial.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="反馈循环偏见">Feedback Loop Bias</td>
+                        <td data-zh="模型输出影响现实 → 现实数据再喂回模型 → 偏见自我强化。">Model outputs shape reality → reality feeds back → bias self-reinforces.</td>
+                        <td data-zh="预测性警务把警力投向某社区 → 该社区犯罪记录增多 → 模型更认定该社区危险。">Predictive policing targets a community → more recorded crime → model deems it more dangerous.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="产品设计偏见">Product Design Bias</td>
+                        <td data-zh="设计者无意识地把自身价值观植入系统。">Designers unconsciously embed their values into systems.</td>
+                        <td data-zh="语音助手默认女性声音 + 顺从人设 → 强化性别刻板印象。">Voice assistants default to female, obedient personas → reinforcing gender stereotypes.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 二、各行业落地风险 -->
+    <section>
+        <h2 data-zh="二、算法偏见在各行业的落地风险">2. Bias Risks Across Industries</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="行业">Industry</th>
+                        <th data-zh="偏见表现">Manifestation</th>
+                        <th data-zh="后果">Consequence</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="app-banking.html" data-zh="金融 AI">Finance AI</a></td>
+                        <td data-zh="信贷模型对特定地域 / 性别 / 年龄群体系统性拒贷；保险定价歧视。">Credit models systematically deny loans by region/gender/age; discriminatory insurance pricing.</td>
+                        <td data-zh="加剧贫富分化，合规罚款。">Widens wealth gaps and triggers compliance fines.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-healthcare.html" data-zh="医疗 AI">Healthcare AI</a></td>
+                        <td data-zh="疾病风险评分对黑人患者低估（实际案例：EGFRa 算法）；影像模型对深色皮肤误诊率高。">Risk scores underestimate Black patients (real case: EGFRa algorithm); imaging models misdiagnose darker skin more often.</td>
+                        <td data-zh="误诊漏诊，直接危及生命。">Misdiagnosis and missed diagnosis directly endanger lives.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-education.html" data-zh="教育 AI">Education AI</a></td>
+                        <td data-zh="自适应学习系统对低收入家庭学生推荐更低难度内容；AI 评分对少数族裔作文打分偏低。">Adaptive systems push easier content to low-income students; AI grading scores minority essays lower.</td>
+                        <td data-zh="固化教育不平等，剥夺上升通道。">Cements educational inequality and blocks upward mobility.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="招聘 AI">Recruitment AI</td>
+                        <td data-zh="简历筛选偏好男性、偏好名校、偏好特定年龄段。">Resume screening favors men, elite schools and specific age ranges.</td>
+                        <td data-zh="系统性排斥弱势群体。">Systematically excludes disadvantaged groups.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="司法 AI">Judicial AI</td>
+                        <td data-zh="再犯风险评估对黑人被告打分更高（COMPAS 案例）；量刑建议偏差。">Recidivism risk scores higher for Black defendants (COMPAS case); biased sentencing recommendations.</td>
+                        <td data-zh="司法不公，自由被算法剥夺。">Judicial injustice; freedom stripped away by algorithms.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-transport.html" data-zh="交通 AI">Transportation AI</a></td>
+                        <td data-zh="自动驾驶对深色皮肤行人识别率低；Robotaxi 服务区域偏向富裕社区。">Autonomous driving recognizes darker-skinned pedestrians less; Robotaxi service skews to wealthy neighborhoods.</td>
+                        <td data-zh="安全隐患 + 服务不平等。">Safety hazards plus unequal service.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-security.html" data-zh="安防 AI">Security AI</a></td>
+                        <td data-zh="人脸识别对深色皮肤、女性误识率高出数倍（MIT Joy Buolamwini 研究）。">Face recognition misidentifies darker skin and women several times more often (MIT Joy Buolamwini study).</td>
+                        <td data-zh="无辜者被错误标记 / 抓捕。">Innocent people are wrongly flagged or arrested.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-entertainment.html" data-zh="娱乐 AI">Entertainment AI</a></td>
+                        <td data-zh="推荐算法制造信息茧房；AI 生成内容强化刻板印象（种族 / 性别 / 体型）。">Recommenders create filter bubbles; AI content reinforces stereotypes (race/gender/body type).</td>
+                        <td data-zh="认知窄化，社会撕裂。">Narrowed cognition and social polarization.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-industry.html" data-zh="制造 AI">Manufacturing AI</a></td>
+                        <td data-zh="排产 / 质检模型对特定供应商 / 工艺的隐性偏好。">Scheduling and QA models show hidden preferences for certain suppliers/processes.</td>
+                        <td data-zh="供应链不公平，劣币驱逐良币。">Unfair supply chains where bad actors drive out good ones.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-agriculture.html" data-zh="农业 AI">Agriculture AI</a></td>
+                        <td data-zh="大模型知识库偏向大规模农场经验，小农户 / 特色作物建议不适用。">LLM knowledge bases skew to large farms; advice fails for smallholders/specialty crops.</td>
+                        <td data-zh="加剧大小农户数字鸿沟。">Widens the digital divide between large and small farms.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-support.html" data-zh="客服 AI">Support AI</a></td>
+                        <td data-zh="情绪识别对特定口音 / 方言误判为“愤怒”，自动升级或拒绝服务。">Emotion recognition mislabels certain accents/dialects as "angry", auto-escalating or denying service.</td>
+                        <td data-zh="服务歧视。">Service discrimination.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-legal.html" data-zh="法律 AI">Legal AI</a></td>
+                        <td data-zh="类案推荐偏向某类判决先例，强化历史司法偏见。">Similar-case retrieval favors certain precedents, reinforcing historical judicial bias.</td>
+                        <td data-zh="法律适用的不平等。">Unequal application of law.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 三、算法偏见 vs 数据隐私 -->
+    <section>
+        <h2 data-zh="三、算法偏见 vs 数据隐私：两种风险的本质区别">3. Bias vs. Privacy: Essential Differences</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="维度">Dimension</th>
+                        <th data-zh="数据隐私">Data Privacy</th>
+                        <th data-zh="算法偏见">Algorithmic Bias</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="伤害方式">Harm Mode</td>
+                        <td data-zh="信息泄露 → 个体被侵犯。">Information leakage → individuals violated.</td>
+                        <td data-zh="系统性误判 → 群体被歧视。">Systemic misjudgment → groups discriminated against.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="可见性">Visibility</td>
+                        <td data-zh="泄露事件容易被发现（被通知 / 上新闻）。">Breaches are easily noticed (notifications/news).</td>
+                        <td data-zh="偏见高度隐蔽，受害者往往不知道自己被歧视。">Highly hidden; victims often do not know they were discriminated against.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="受害者">Victims</td>
+                        <td data-zh="通常是具体个人。">Usually specific individuals.</td>
+                        <td data-zh="通常是整个群体（性别 / 种族 / 地域 / 阶层）。">Usually entire groups (gender/race/region/class).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="修复难度">Remediation</td>
+                        <td data-zh="补丁式（删数据 / 赔偿）。">Patch-style (delete data/compensate).</td>
+                        <td data-zh="结构性（要改数据、改模型、改流程、改制度）。">Structural (change data, models, processes and institutions).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="法律框架">Legal Framework</td>
+                        <td data-zh="个保法 / GDPR 等已较成熟。">PIPL/GDPR are relatively mature.</td>
+                        <td data-zh="反算法歧视立法仍在起步（欧盟 AI Act 列了，国内还在探索）。">Anti-bias legislation is still nascent (listed in the EU AI Act; still explored in China).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 四、特殊危害 -->
+    <section>
+        <h2 data-zh="四、算法偏见的特殊危害（为什么它比隐私泄露更隐蔽、更顽固）">4. Why Bias Is More Hidden and Persistent</h2>
+
+        <ul class="feature-list">
+            <li>
+                <strong data-zh="规模化歧视：">Scaled Discrimination:</strong>
+                <span data-zh="一个偏见模型部署后，可以在毫秒级对百万人做出不公平决策，速度和规模远超人类歧视。">A biased model can make unfair decisions for millions in milliseconds—far faster and larger than human discrimination.</span>
+            </li>
+            <li>
+                <strong data-zh="自动化正当化：">Automated Legitimation:</strong>
+                <span data-zh="人们倾向于认为“机器是客观的”，算法偏见因此被赋予虚假的合法性，更难被质疑。">People assume machines are objective, giving algorithmic bias false legitimacy that is hard to challenge.</span>
+            </li>
+            <li>
+                <strong data-zh="自我强化循环：">Self-reinforcing Loops:</strong>
+                <span data-zh="偏见输出 → 改变现实行为 → 新数据包含更多偏见 → 模型更偏 → 恶性循环。">Biased output → changes behavior → new data contains more bias → model becomes more biased → vicious cycle.</span>
+            </li>
+            <li>
+                <strong data-zh="责任稀释：">Diffused Responsibility:</strong>
+                <span data-zh="开发者说“数据就这样”，部署方说“模型就这样”，用户说“我不知道”，没人觉得自己该负责。">Developers blame data, deployers blame the model, users say they didn't know—no one feels responsible.</span>
+            </li>
+            <li>
+                <strong data-zh="跨场景传染：">Cross-domain Contagion:</strong>
+                <span data-zh="一个在招聘场景训练的偏见模型，迁移到信贷 / 保险 / 教育场景，偏见跟着扩散。">A biased hiring model transferred to credit/insurance/education carries its bias along.</span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 五、与整条脉络的咬合 -->
+    <section>
+        <h2 data-zh="五、与整条脉络的咬合">5. Integration with the Tech Stack</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="前序层">Layer</th>
+                        <th data-zh="偏见风险的影子">Bias Risk Manifestation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="multimodal.html" data-zh="多模态 AI">Multimodal AI</a></td>
+                        <td data-zh="视觉模型对深色皮肤 / 特定体型识别差；语音模型对方言 / 口音理解差。">Vision models recognize darker skin/certain body types poorly; speech models struggle with dialects/accents.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="agents.html" data-zh="AI 代理">AI Agents</a></td>
+                        <td data-zh="智能体自主决策时，偏见被嵌入“行动链”，从“建议”升级为“执行”。">When Agents decide autonomously, bias enters the action chain, escalating from advice to execution.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="collaboration.html" data-zh="人机协作">Human-AI Collaboration</a></td>
+                        <td data-zh="AI 出方案、人终审——但如果人盲目信任 AI，偏见就被“人”签字确认。">AI proposes, humans sign off—but if humans blindly trust AI, bias gets human sign-off.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="governance.html" data-zh="治理与安全">Governance &amp; Safety</a></td>
+                        <td data-zh="算法审计、偏见检测、公平性指标是治理安全的核心子议题。">Algorithmic auditing, bias detection and fairness metrics are core governance topics.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="edge.html" data-zh="边缘 AI">Edge AI</a></td>
+                        <td data-zh="端侧小模型蒸馏过程中，偏见可能被进一步放大（小模型更容易走极端）。">Distilling small edge models can amplify bias further (small models are more prone to extremes).</td>
+                    </tr>
+                    <tr>
+                        <td><a href="green.html" data-zh="绿色 AI">Green AI</a></td>
+                        <td data-zh="为降能耗而压缩模型 → 精度下降 → 对少数群体的识别能力先崩塌。">Compressing models for energy savings → lower accuracy → minority-group recognition collapses first.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="quantum.html" data-zh="AI 与量子">AI &amp; Quantum</a></td>
+                        <td data-zh="远期：量子加速优化可能让偏见在更大规模上被“最优地”执行。">Long-term: quantum-accelerated optimization may execute bias "optimally" at even larger scale.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 收束 -->
+    <section>
+        <h2 data-zh="一句话收束">Closing Thought</h2>
+        <div class="callout warn">
+            <p data-zh="算法偏见不怕“模型偶尔算错”，怕的是“模型永远算得公平却一致地不公平”——没有偏见审计、公平指标与人工复核，机器只会把旧歧视包装成新规则。">
+                Algorithmic bias is not about models occasionally making mistakes; it is about models consistently being "fairly calculated" yet unfairly consistent. Without bias audits, fairness metrics and human review, machines merely repackage old discrimination as new rules.
+            </p>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="risks.html">
+                <span class="emoji">⚖️</span>
+                <h3 data-zh="优点与风险">Pros &amp; Risks</h3>
+                <p data-zh="返回风险总览，查看隐私、幻觉与责任等议题。">Back to the risk overview for privacy, hallucination and accountability.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="privacy.html">
+                <span class="emoji">🔒</span>
+                <h3 data-zh="数据隐私">Data Privacy</h3>
+                <p data-zh="算法偏见的“双胞胎风险”：信息泄露与隐私滥用。">The twin risk of bias: data leakage and privacy misuse.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="governance.html">
+                <span class="emoji">🛡️</span>
+                <h3 data-zh="治理与安全">Governance &amp; Safety</h3>
+                <p data-zh="公平性审计、偏见检测与合规框架。">Fairness audits, bias detection and compliance frameworks.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="quiz.html">
+                <span class="emoji">🎯</span>
+                <h3 data-zh="知识测试">Quiz</h3>
+                <p data-zh="用测验检验你对算法偏见与公平的理解。">Test your understanding of bias and fairness.</p>
+                <span class="more" data-zh="测试 →">Test →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

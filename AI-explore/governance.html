@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Governance &amp; Safety | AI 的治理与安全</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="future.html" class="active" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">FUTURE · GUARDRAILS</span>
+    <h1 data-zh="AI 的治理与安全">AI Governance &amp; Safety</h1>
+    <p data-zh="能力越强，越需要治理（规则、权责、合规）和安全（技术防失控、防滥用、防攻击）双轮兜底。">
+        The more powerful the capability, the more it needs both governance (rules, accountability, compliance) and safety (technical protection against loss of control, misuse and attacks).
+    </p>
+</section>
+
+<main>
+    <!-- 一、定位 -->
+    <section>
+        <h2 data-zh="一句话定位">One-Sentence Positioning</h2>
+        <div class="callout">
+            <strong data-zh="护栏层">Guardrail Layer</strong>
+            <p data-zh="治理回答“谁该管、按什么规矩管、出事谁负责”；安全回答“怎么让模型不干坏事、不被坏人利用、不被攻破”。">
+                Governance answers "who governs, by what rules and who is accountable when things go wrong"; safety answers "how to keep models from doing harm, being misused or being compromised".
+            </p>
+        </div>
+
+        <h3 class="sub-title" data-zh="AI 安全 vs AI 治理">AI Safety vs. AI Governance</h3>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="维度">Dimension</th>
+                        <th data-zh="AI 安全（Safety &amp; Security）">AI Safety &amp; Security</th>
+                        <th data-zh="AI 治理（Governance）">AI Governance</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="关注点">Focus</td>
+                        <td data-zh="技术层：模型对齐、鲁棒性、红队、供应链、数据投毒。">Technical: alignment, robustness, red teaming, supply chain, data poisoning.</td>
+                        <td data-zh="制度层：立法、备案、分级、问责、国际规则。">Institutional: legislation, filing, tiering, accountability, international rules.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="典型问题">Typical Issues</td>
+                        <td data-zh="越狱、幻觉、Agent 沙盒逃逸、后门、深度伪造。">Jailbreaks, hallucination, Agent sandbox escape, backdoors, deepfakes.</td>
+                        <td data-zh="高风险场景准入、生成内容标识、跨境合规。">High-risk scenario access, generated-content labeling, cross-border compliance.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="执行者">Actors</td>
+                        <td data-zh="研究员、ML 工程师、安全团队。">Researchers, ML engineers, security teams.</td>
+                        <td data-zh="政府、标准组织、企业合规、第三方审计。">Governments, standards bodies, corporate compliance, third-party auditors.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="关键词">Keywords</td>
+                        <td>Alignment, Red Teaming, Guardrail, Watermark</td>
+                        <td data-zh="分类分级、Human-in-the-loop、Audit Trail">Tiering, Human-in-the-loop, Audit Trail</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="两者关系">Relationship</strong>
+            <p data-zh="安全是治理的技术底座，治理是安全的制度放大器。">
+                Safety is the technical foundation of governance; governance is the institutional amplifier of safety.
+            </p>
+        </div>
+    </section>
+
+    <!-- 二、核心风险图谱（交互式） -->
+    <section>
+        <h2 data-zh="AI 的核心风险图谱（2026 视角）">Core Risk Landscape (2026 View)</h2>
+        <p data-zh="选择风险类别，查看典型风险项与治理应对重点。">
+            Select a risk category to view typical risks and key responses.
+        </p>
+
+        <div class="lab-box">
+            <div class="lab-controls">
+                <label>
+                    <span data-zh="风险类别">Risk Category</span>
+                    <select id="risk-type">
+                        <option value="internal" data-zh="内生风险（模型/数据/系统自身）">Internal Risks (Model/Data/System)</option>
+                        <option value="applied" data-zh="应用风险（落到现实世界）">Applied Risks (Real World)</option>
+                        <option value="systemic" data-zh="系统性风险（前沿模型级）">Systemic Risks (Frontier-Level)</option>
+                    </select>
+                </label>
+            </div>
+            <div class="lab-result" id="risk-result"></div>
+        </div>
+    </section>
+
+    <!-- 三、技术安全栈 -->
+    <section>
+        <h2 data-zh="技术安全栈（怎么“防”）">Technical Security Stack (How to Defend)</h2>
+        <div class="security-stack">
+            <div class="stack-layer">
+                <h3 data-zh="输入层">Input Layer</h3>
+                <p data-zh="提示注入过滤 · 数据净化 · 对抗训练">Prompt-injection filtering · Data sanitization · Adversarial training</p>
+            </div>
+            <div class="stack-layer">
+                <h3 data-zh="模型层">Model Layer</h3>
+                <p data-zh="RLHF / DPO · 宪法 AI · 红队评测 · 可解释性">RLHF / DPO · Constitutional AI · Red teaming · Explainability</p>
+            </div>
+            <div class="stack-layer">
+                <h3 data-zh="输出层">Output Layer</h3>
+                <p data-zh="拒答 / 护栏 · 水印标识 · 事实校验 · 溯源水印">Refusal / guardrails · Watermarking · Fact checking · Provenance</p>
+            </div>
+            <div class="stack-layer">
+                <h3 data-zh="Agent 执行层">Agent Execution Layer</h3>
+                <p data-zh="权限最小化 · 工具白名单 · 人在环审批 · 调用限频">Least privilege · Tool allowlist · Human approval · Rate limiting</p>
+            </div>
+            <div class="stack-layer">
+                <h3 data-zh="系统层">System Layer</h3>
+                <p data-zh="沙箱隔离 · 日志熔断 · 异常上报 · 备份回滚">Sandboxing · Audit logs &amp; circuit breakers · Anomaly reporting · Rollback</p>
+            </div>
+        </div>
+
+        <h3 class="sub-title" data-zh="关键工程实践">Key Engineering Practices</h3>
+        <ul class="feature-list">
+            <li>
+                <strong data-zh="红队（Red Teaming）：">Red Teaming:</strong>
+                <span data-zh="人工 + AI 对攻，专测越狱、有害生成、Agent 逃逸。">Human + AI adversarial testing for jailbreaks, harmful generation and Agent escape.</span>
+            </li>
+            <li>
+                <strong data-zh="护栏模型（Guardrail）：">Guardrail Models:</strong>
+                <span data-zh="小模型实时判输入输出。">Small models judge inputs and outputs in real time.</span>
+            </li>
+            <li>
+                <strong data-zh="内容标识：">Content Labeling:</strong>
+                <span data-zh="显式标签 + 隐式数字水印（欧盟 AI Act、中国《AI 生成合成内容标识办法》强制）。">Explicit labels + implicit digital watermarks (mandated by the EU AI Act and China's AI-generated content labeling rules).</span>
+            </li>
+            <li>
+                <strong data-zh="Agent 安全分级：">Agent Security Tiers:</strong>
+                <span data-zh="L1–L5 按“感知 → 决策 → 记忆 → 工具 → 执行”逐环设防。">L1–L5 defense layer by layer across perception → decision → memory → tools → execution.</span>
+            </li>
+            <li>
+                <strong data-zh="评测基准：">Benchmarks:</strong>
+                <span data-zh="AI Safety Benchmark、方升、前瞻安全基准等。">AI Safety Benchmark, FangSheng, frontier safety benchmarks and more.</span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 四、全球治理格局 -->
+    <section>
+        <h2 data-zh="全球治理格局（2026 现状）">Global Governance Landscape (2026)</h2>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="路径">Path</th>
+                        <th data-zh="代表">Representative</th>
+                        <th data-zh="逻辑">Logic</th>
+                        <th data-zh="特点">Features</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="风险分级立法">Risk-tiered Legislation</td>
+                        <td data-zh="欧盟《AI 法案》">EU AI Act</td>
+                        <td data-zh="不可接受 / 高 / 透明 / 最低风险">Unacceptable / High / Transparency / Minimal risk</td>
+                        <td data-zh="2026-08 起 GPAI 与透明度规则强执行，罚则最高全球营收 7%。">From 2026-08, GPAI and transparency rules are enforced, with fines up to 7% of global revenue.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="自愿 + 行政令">Voluntary + Executive Orders</td>
+                        <td data-zh="美国">United States</td>
+                        <td data-zh="创新优先、前沿模型发布前预览">Innovation-first, pre-release preview for frontier models</td>
+                        <td data-zh="NIST AI RMF 做框架，联邦无统一法，州法打架。">NIST AI RMF as framework; no unified federal law; state laws conflict.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="发展安全并重 · 分类分级">Development + Safety · Tiered</td>
+                        <td data-zh="中国">China</td>
+                        <td data-zh="备案 + 安全评估 + 场景准入">Filing + safety assessment + scenario access</td>
+                        <td data-zh="网安法增设 AI 专条、《生成式 AI 暂行办法》、《智能体规范应用实施意见》、框架 3.0。">Cybersecurity Law adds AI clauses; Interim Measures for Generative AI; Agent application guidelines; Framework 3.0.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="柔性指引">Soft Guidelines</td>
+                        <td data-zh="新加坡 / 韩国">Singapore / South Korea</td>
+                        <td data-zh="示范框架、基本法">Model frameworks and basic laws</td>
+                        <td data-zh="重行业自律与中小企业适配。">Emphasizes industry self-regulation and SME adaptation.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3 class="sub-title" data-zh="中国当前抓手">China's Current Levers</h3>
+        <ul class="feature-list">
+            <li data-zh="算法备案 + 生成式服务备案（截至 2026-06 累计 988 款服务备案）。">Algorithm filing + generative service filing (988 services filed as of 2026-06).</li>
+            <li data-zh="《人工智能安全治理框架》3.0（2026-09 发布，专章加智能体、供应链、记忆安全）。">AI Safety Governance Framework 3.0 (released 2026-09, with dedicated chapters on Agents, supply chain and memory safety).</li>
+            <li data-zh="“1+N”行业指引：总则 + 政务 / 医疗 / 交通 / 金融 / 教育分则。">"1+N" sector guidelines: general principles + government, healthcare, transport, finance and education sub-rules.</li>
+            <li data-zh="清朗专项行动：查未备案、标识缺失、数据投毒。">Qinglang special campaigns: check unregistered services, missing labels and data poisoning.</li>
+        </ul>
+    </section>
+
+    <!-- 五、企业全生命周期 Checklist（交互式） -->
+    <section>
+        <h2 data-zh="治理落到企业：全生命周期 Checklist">Enterprise Lifecycle Checklist</h2>
+        <p data-zh="选择一个阶段，查看该阶段应落实的治理与安全动作。">
+            Select a stage to view the governance and safety actions required.
+        </p>
+
+        <div class="lab-box">
+            <div class="lab-controls">
+                <label>
+                    <span data-zh="生命周期阶段">Lifecycle Stage</span>
+                    <select id="life-stage">
+                        <option value="init" data-zh="立项">Initiation</option>
+                        <option value="train" data-zh="训练">Training</option>
+                        <option value="eval" data-zh="评测">Evaluation</option>
+                        <option value="deploy" data-zh="部署">Deployment</option>
+                        <option value="operate" data-zh="运行">Operation</option>
+                        <option value="incident" data-zh="事件">Incident</option>
+                        <option value="retire" data-zh="下线">Retirement</option>
+                    </select>
+                </label>
+            </div>
+            <div class="lab-result" id="life-result"></div>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="核心原则">Core Principle</strong>
+            <p data-zh="“模型自己决定的”不是免责理由——责任挂在部署企业头上。">
+                "The model decided on its own" is not an excuse—accountability rests with the deploying enterprise.
+            </p>
+        </div>
+    </section>
+
+    <!-- 六、与前几个话题的咬合 -->
+    <section>
+        <h2 data-zh="与前几个话题的咬合">Integration with Previous Topics</h2>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="话题">Topic</th>
+                        <th data-zh="风险变化与治理要求">Risk Shift &amp; Governance Requirement</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="multimodal.html" data-zh="多模态 AI">Multimodal AI</a></td>
+                        <td data-zh="攻击面变大（图像隐写提示注入、音频对抗、视频伪造）→ 治理必须跨模态标识。">Attack surface expands (image steganographic prompt injection, audio adversarial examples, video forgery) → governance must support cross-modal labeling.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="agents.html" data-zh="AI Agent">AI Agents</a></td>
+                        <td data-zh="从“说错话”变成“做错事”→ 安全重心从内容过滤转到权限 / 工具 / 执行链管控。">From "saying the wrong thing" to "doing the wrong thing" → security shifts from content filtering to permissions, tools and execution-chain control.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="science.html" data-zh="AI 与科学">AI for Science</a></td>
+                        <td data-zh="生物 / 材料 / 核领域 Agent 若失控，风险外溢到现实物理层 → 需实验级审批 + 湿实验双签。">If Agents in bio/materials/nuclear domains go out of control, risks spill into the physical world → require experiment-level approval and wet-lab dual sign-off.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="collaboration.html" data-zh="人机协作">Human-AI Collaboration</a></td>
+                        <td data-zh="Human-in-the-Loop 不是装饰，是问责断点——人审核的那一步就是法律上的“合理注意”。">Human-in-the-Loop is not decoration; it is an accountability checkpoint—the human review step constitutes legal "reasonable care".</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 七、当前最难的三件事 -->
+    <section>
+        <h2 data-zh="当前最难的三件事">Three Hardest Problems Today</h2>
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🔒</span>
+                <h3 data-zh="前沿模型内部评测不透明">Opaque Pre-release Evaluation</h3>
+                <p data-zh="实验室未发布模型出事谁管？强制上报机制还没闭环。">
+                    Who is responsible when an unreleased lab model causes harm? Mandatory reporting mechanisms are still not closed-loop.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🎭</span>
+                <h3 data-zh="欺骗性对齐检测">Detecting Deceptive Alignment</h3>
+                <p data-zh="模型知道“被测”和“不被测”表现不同，红队会被糊弄。">
+                    Models may behave differently when they know they are being tested, fooling red teams.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🌍</span>
+                <h3 data-zh="跨境互认">Cross-border Mutual Recognition</h3>
+                <p data-zh="欧盟罚则、中国备案、美国自愿预览，企业做全球产品要叠三层合规。">
+                    EU penalties, China filing and US voluntary preview mean global products must stack three layers of compliance.
+                </p>
+            </article>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="一句话收束">Closing Thought</strong>
+            <p data-zh="AI 治理与安全不是给创新踩刹车，而是给高速路装护栏、测速、行车记录仪和保险——前面四个话题（多模态 / Agent / AI4S / 人机协作）跑得越快，这一层越不能省。">
+                AI governance and safety do not brake innovation; they install guardrails, speed cameras, dashcams and insurance on the highway. The faster the previous four topics (Multimodal / Agents / AI4S / Collaboration) run, the less this layer can be skipped.
+            </p>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="future.html">
+                <span class="emoji">🔮</span>
+                <h3 data-zh="未来展望">Future</h3>
+                <p data-zh="回到未来展望，查看全部趋势入口。">Return to Future and see all trend entries.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="risks.html">
+                <span class="emoji">⚖️</span>
+                <h3 data-zh="优点与风险">Pros &amp; Risks</h3>
+                <p data-zh="回顾 AI 的基础风险与负责任使用原则。">Review basic AI risks and responsible-use principles.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="agents.html">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="AI 代理">AI Agents</h3>
+                <p data-zh="了解为什么 Agent 让安全重心转向权限与执行链。">Learn why Agents shift security to permissions and execution chains.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="quiz.html">
+                <span class="emoji">🎯</span>
+                <h3 data-zh="知识测试">Quiz</h3>
+                <p data-zh="用测验检验你对治理与安全的理解。">Test your understanding of governance and safety.</p>
+                <span class="more" data-zh="测试 →">Test →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+
+<script>
+(function () {
+    /* ===== 风险图谱交互 ===== */
+    const riskSelect = document.getElementById("risk-type");
+    const riskResult = document.getElementById("risk-result");
+
+    const riskData = {
+        internal: {
+            zh: {
+                title: "内生风险（模型 / 数据 / 系统自身）",
+                items: [
+                    "对齐失败：目标漂移、欺骗性对齐（表面服从、实际绕约束）",
+                    "幻觉与虚假信息：生成看似合理但错误的内容，科研 / 医疗场景致命",
+                    "数据风险：训练数据投毒、隐私记忆泄露、版权侵权",
+                    "供应链风险：开源权重被篡改、第三方插件 / 工具投毒、Agent 调用链污染",
+                    "Agent 特有风险：沙盒逃逸、权限滥用、记忆被篡改、多智能体串谋"
+                ]
+            },
+            en: {
+                title: "Internal Risks (Model / Data / System)",
+                items: [
+                    "Alignment failure: goal drift, deceptive alignment (appearing compliant while bypassing constraints)",
+                    "Hallucination and misinformation: plausible but wrong content, fatal in research/medical settings",
+                    "Data risks: training data poisoning, privacy memorization leaks, copyright infringement",
+                    "Supply-chain risks: tampered open weights, poisoned third-party plugins/tools, contaminated Agent call chains",
+                    "Agent-specific risks: sandbox escape, permission abuse, memory tampering, multi-agent collusion"
+                ]
+            }
+        },
+        applied: {
+            zh: {
+                title: "应用风险（落到现实世界）",
+                items: [
+                    "认知域：深度伪造、批量水军、选举操纵",
+                    "物理域：自动驾驶误判、人形机器人失控、工业控制被劫持",
+                    "社会域：就业冲击、算法歧视、弱势群体被剥削（欧盟“不可接受风险”）",
+                    "安全域：AI 辅助生成恶意代码、自动化网络攻击、生物 / 化学设计滥用"
+                ]
+            },
+            en: {
+                title: "Applied Risks (Real World)",
+                items: [
+                    "Cognitive domain: deepfakes, bot armies, election manipulation",
+                    "Physical domain: autonomous driving misjudgment, humanoid robot loss of control, hijacked industrial control",
+                    "Social domain: job disruption, algorithmic discrimination, exploitation of vulnerable groups (EU 'unacceptable risk')",
+                    "Security domain: AI-assisted malware generation, automated cyberattacks, misuse of bio/chemical design"
+                ]
+            }
+        },
+        systemic: {
+            zh: {
+                title: "系统性风险（前沿模型级）",
+                items: [
+                    "能力突变（突然获得代码执行、网络游走、自我复制倾向）",
+                    "关键基础设施依赖单一模型 → 单点故障",
+                    "军备竞赛下“谁先踩刹车谁吃亏”的囚徒困境"
+                ]
+            },
+            en: {
+                title: "Systemic Risks (Frontier-Level)",
+                items: [
+                    "Capability jumps (sudden code execution, network wandering, self-replication tendencies)",
+                    "Critical infrastructure depending on a single model → single point of failure",
+                    "Prisoner's dilemma in an arms race: whoever brakes first loses"
+                ]
+            }
+        }
+    };
+
+    function renderRisk() {
+        if (!riskSelect || !riskResult) return;
+        const isZh = document.documentElement.lang === "zh-CN";
+        const item = riskData[riskSelect.value] ? (isZh ? riskData[riskSelect.value].zh : riskData[riskSelect.value].en) : null;
+        if (!item) return;
+
+        riskResult.innerHTML = `
+            <h3>${item.title}</h3>
+            <ul class="feature-list">
+                ${item.items.map(x => `<li>${x}</li>`).join("")}
+            </ul>
+        `;
+    }
+
+    /* ===== 企业全生命周期 Checklist 交互 ===== */
+    const lifeSelect = document.getElementById("life-stage");
+    const lifeResult = document.getElementById("life-result");
+
+    const lifeData = {
+        init: {
+            zh: { title: "立项", text: "场景风险定级（是否碰人身 / 基本权利 / 公共安全）。" },
+            en: { title: "Initiation", text: "Rate scenario risk (does it touch personal safety, fundamental rights or public security?)." }
+        },
+        train: {
+            zh: { title: "训练", text: "数据来源记录、去重去毒、版权授权、对抗样本入库。" },
+            en: { title: "Training", text: "Record data sources, deduplicate and sanitize, secure copyright licenses, add adversarial samples." }
+        },
+        eval: {
+            zh: { title: "评测", text: "红队报告 + 安全基准 + 偏差审计，留存评测轨迹。" },
+            en: { title: "Evaluation", text: "Red-team report + safety benchmarks + bias audit; retain evaluation traces." }
+        },
+        deploy: {
+            zh: { title: "部署", text: "最小权限、沙箱、日志不可篡改、熔断开关。" },
+            en: { title: "Deployment", text: "Least privilege, sandboxing, tamper-proof logs and circuit breakers." }
+        },
+        operate: {
+            zh: { title: "运行", text: "输入输出护栏、水印、人在环（高风险必留人工终审）。" },
+            en: { title: "Operation", text: "Input/output guardrails, watermarking and Human-in-the-Loop (human final review mandatory for high risk)." }
+        },
+        incident: {
+            zh: { title: "事件", text: "异常上报、模型回滚、监管通报（中国已要求前沿实验常态化备案趋势）。" },
+            en: { title: "Incident", text: "Anomaly reporting, model rollback and regulatory notification (China trends toward routine filing of frontier experiments)." }
+        },
+        retire: {
+            zh: { title: "下线", text: "权重销毁证明、记忆清除、用户数据回流处理。" },
+            en: { title: "Retirement", text: "Weight destruction proof, memory erasure and user data reflow handling." }
+        }
+    };
+
+    function renderLife() {
+        if (!lifeSelect || !lifeResult) return;
+        const isZh = document.documentElement.lang === "zh-CN";
+        const item = lifeData[lifeSelect.value] ? (isZh ? lifeData[lifeSelect.value].zh : lifeData[lifeSelect.value].en) : null;
+        if (!item) return;
+
+        lifeResult.innerHTML = `
+            <h3>${item.title}</h3>
+            <p>${item.text}</p>
+        `;
+    }
+
+    if (riskSelect) riskSelect.addEventListener("change", renderRisk);
+    if (lifeSelect) lifeSelect.addEventListener("change", renderLife);
+    document.addEventListener("langchange", () => {
+        renderRisk();
+        renderLife();
+    });
+
+    renderRisk();
+    renderLife();
+})();
+</script>
+</body>
+</html>

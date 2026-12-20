@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green AI | 绿色 AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="future.html" class="active" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">FUTURE · SUSTAINABILITY LAYER</span>
+    <h1 data-zh="绿色 AI">Green AI</h1>
+    <p data-zh="在满足任务质量前提下，最小化 AI 系统全生命周期的环境影响。不是“少用 AI”，而是“单位智能的能耗更低”。">
+        Minimize the environmental impact across the entire AI lifecycle while maintaining task quality. It is not about using less AI, but about lower energy per unit of intelligence.
+    </p>
+</section>
+
+<main>
+    <!-- 一、定义与边界 -->
+    <section>
+        <h2 data-zh="定义与边界">Definition &amp; Scope</h2>
+        <p data-zh="Green AI = 在满足任务质量前提下，最小化 AI 系统全生命周期（数据 → 训练 → 微调 → 推理 → Agent 调度 → 数据中心 → 硬件制造 / 报废）的环境影响。">
+            Green AI = minimizing the environmental impact across the entire AI lifecycle (data → training → fine-tuning → inference → Agent orchestration → data center → hardware manufacturing / disposal) while maintaining task quality.
+        </p>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">⚡</span>
+                <h3 data-zh="单位智能能耗">Energy per Unit Intelligence</h3>
+                <p data-zh="不是“少用 AI”，而是“单位智能的能耗更低”。">
+                    Not "using less AI", but "lower energy per unit of intelligence".
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🔄</span>
+                <h3 data-zh="全生命周期">Full Lifecycle</h3>
+                <p data-zh="训练只是冰山一角，部署推理常占 60% 左右，硬件采矿 / 电子垃圾也算在账里。">
+                    Training is only the tip of the iceberg; inference often accounts for ~60%, and hardware mining and e-waste are also on the books.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">📏</span>
+                <h3 data-zh="可测量">Measurable</h3>
+                <p data-zh="SCI for AI（GSF 2025 批准）、CodeCarbon、MLCO2 等工具要把“每请求能耗”报出来，否则就是绿色洗白。">
+                    Tools such as SCI for AI (GSF 2025 ratified), CodeCarbon and MLCO2 must report "energy per request"; otherwise it is greenwashing.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 二、为什么 2026 年必须谈 -->
+    <section>
+        <h2 data-zh="为什么 2026 年必须谈（账已经算不平了）">Why It Matters in 2026 (The Math No Longer Balances)</h2>
+
+        <div class="stats">
+            <div class="stat">
+                <strong>415 → 950 TWh</strong>
+                <span data-zh="数据中心耗电（2024 → 2030 预测）">Data center power (2024 → 2030 forecast)</span>
+            </div>
+            <div class="stat">
+                <strong>~65%</strong>
+                <span data-zh="推理占已部署系统碳排">Inference share of deployed carbon</span>
+            </div>
+            <div class="stat">
+                <strong>45 mL</strong>
+                <span data-zh="400-token 回复耗水">Water per 400-token reply</span>
+            </div>
+            <div class="stat">
+                <strong>800 kg</strong>
+                <span data-zh="2 kg 电脑背后的原材料">Raw materials behind a 2 kg computer</span>
+            </div>
+        </div>
+
+        <div class="table-wrap" style="margin-top:26px;">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="维度">Dimension</th>
+                        <th data-zh="关键事实">Key Facts</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="全球用电">Global Electricity</td>
+                        <td data-zh="数据中心 2024 年耗电 415 TWh（占全球 1.5%），IEA 预测 2030 年翻到约 950 TWh（≈ 日本全国用电）。">Data centers used 415 TWh in 2024 (1.5% of global), and IEA forecasts ~950 TWh by 2030 (≈ Japan's total electricity use).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="训练碳排">Training Carbon</td>
+                        <td data-zh="AlexNet 0.01 t → GPT-3 588 t → GPT-4 约 5184 t → Llama 3.1 405B 约 8930 t。">AlexNet 0.01 t → GPT-3 588 t → GPT-4 ~5184 t → Llama 3.1 405B ~8930 t.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="推理才是大头">Inference Dominates</td>
+                        <td data-zh="Facebook 实测推理占已部署系统碳排约 65%，训练只 35%；用户越多越悬殊。">Facebook measured ~65% of deployed-system carbon from inference and only 35% from training; the gap grows with more users.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="水资源">Water</td>
+                        <td data-zh="Mistral 披露 400-token 回复耗水 45 mL；OECD 预测 2027 年 AI 用水 66 亿 m³（≈ 英国半年用水）。">Mistral disclosed 45 mL of water for a 400-token reply; OECD forecasts 6.6 billion m³ of AI water use by 2027 (≈ UK's half-year use).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="硬件与电子垃圾">Hardware &amp; E-waste</td>
+                        <td data-zh="一台 2 kg 电脑背后 800 kg 原材料；GPU 数据中心寿命 3–5 年，2022 全球电子垃圾 6200 万吨且 AI 设备未单列。">A 2 kg computer represents 800 kg of raw materials; GPU data centers last 3–5 years; global e-waste reached 62M tonnes in 2022 without separately listing AI devices.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="指数撞物理墙">Exponential vs. Physics</td>
+                        <td data-zh="算力需求每 3–4 个月翻倍，摩尔定律是 2 年——指数曲线撞上物理墙。">Compute demand doubles every 3–4 months while Moore's Law takes 2 years—exponential growth hits a physical wall.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 三、五层杠杆（交互式） -->
+    <section>
+        <h2 data-zh="技术栈：从算法到电网的五层杠杆">Five-Layer Levers: From Algorithms to the Grid</h2>
+        <p data-zh="数据层 → 模型层 → 推理层 → 系统层 → 能源层。选择一层查看具体手段。">
+            Data → Model → Inference → System → Energy. Select a layer to see specific methods.
+        </p>
+
+        <div class="green-stack">
+            <div class="green-layer"><span>01</span><strong data-zh="数据层">Data Layer</strong><em data-zh="高质量小数据 · 去冗余">High-quality small data · deduplication</em></div>
+            <div class="green-layer"><span>02</span><strong data-zh="模型层">Model Layer</strong><em data-zh="量化 / 剪枝 / 蒸馏 · MoE 稀疏激活">Quantization / pruning / distillation · sparse MoE</em></div>
+            <div class="green-layer"><span>03</span><strong data-zh="推理层">Inference Layer</strong><em data-zh="投机解码 · KV 复用 · 早停 / 级联路由 · 端侧推理">Speculative decoding · KV reuse · early exit / cascade routing · edge inference</em></div>
+            <div class="green-layer"><span>04</span><strong data-zh="系统层">System Layer</strong><em data-zh="碳感知调度 · 液冷 / 余热 · 算电协同">Carbon-aware scheduling · liquid cooling / heat reuse · compute-grid coordination</em></div>
+            <div class="green-layer"><span>05</span><strong data-zh="能源层">Energy Layer</strong><em data-zh="绿电直连 · PPA / 绿证 · 零碳园区">Direct green power · PPA / certificates · zero-carbon parks</em></div>
+        </div>
+
+        <div class="lab-box" style="margin-top:24px;">
+            <div class="lab-controls">
+                <label>
+                    <span data-zh="选择技术层">Select Layer</span>
+                    <select id="green-lever">
+                        <option value="model" data-zh="模型层">Model Layer</option>
+                        <option value="inference" data-zh="推理层">Inference Layer</option>
+                        <option value="agent" data-zh="Agent 层（新前沿）">Agent Layer (Frontier)</option>
+                        <option value="system" data-zh="系统层">System Layer</option>
+                        <option value="energy" data-zh="能源层">Energy Layer</option>
+                    </select>
+                </label>
+            </div>
+            <div class="lab-result" id="green-lever-result"></div>
+        </div>
+    </section>
+
+    <!-- 四、与前几个话题的咬合 -->
+    <section>
+        <h2 data-zh="与前几个话题的咬合">Integration with Previous Topics</h2>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="前序话题">Topic</th>
+                        <th data-zh="绿色 AI 的接口">Green AI Interface</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="multimodal.html" data-zh="多模态 AI">Multimodal AI</a></td>
+                        <td data-zh="视频 / 图像生成是能耗黑洞（1 小时视频生成约 10 kWh），必须靠稀疏 + 蒸馏 + 端侧卸流。">Video/image generation is an energy black hole (~10 kWh for 1 hour of video), requiring sparsity + distillation + edge offloading.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="agents.html" data-zh="AI Agent">AI Agents</a></td>
+                        <td data-zh="Agent 是“隐性能耗炸弹”，绿色化 = 给 Agent 加资源预算（和治理安全的权限预算同构）。">Agents are hidden energy bombs; greening them means adding resource budgets (isomorphic to permission budgets in governance).</td>
+                    </tr>
+                    <tr>
+                        <td><a href="science.html" data-zh="AI 与科学">AI for Science</a></td>
+                        <td data-zh="科学模拟本身费电，但 GraphCast 类模型比传统数值预报省几个数量级 → AI 帮科学减碳。">Scientific simulation is power-hungry, but models like GraphCast save orders of magnitude over numerical forecasting → AI helps science decarbonize.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="collaboration.html" data-zh="人机协作">Human-AI Collaboration</a></td>
+                        <td data-zh="把“小模型先答、人确认再升级大模型”做成协作协议，既省电又降幻觉。">Make "small model answers first, human confirms, then upgrade to large model" a collaboration protocol—saving power and reducing hallucination.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="governance.html" data-zh="治理与安全">Governance &amp; Safety</a></td>
+                        <td data-zh="安全护栏（拒答 / 水印）本身耗推理，绿色化要求护栏也用小模型；反之能耗披露成合规项。">Guardrails (refusal / watermarking) consume inference; greening requires small guardrail models, and energy disclosure becomes a compliance item.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="edge.html" data-zh="边缘 AI">Edge AI</a></td>
+                        <td data-zh="端侧推理天然绿色（数据不出端、免回传），但 MCU 上跑生成式模型要 TinyML 级量化。">On-device inference is naturally green (no data upload), but generative models on MCUs need TinyML-level quantization.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="一句话关系">One-Line Relation</strong>
+            <p data-zh="边缘 AI 是绿色 AI 的落地形态之一，绿色 AI 是边缘 AI 的正当性来源。">
+                Edge AI is one of the deployment forms of Green AI, and Green AI provides the legitimacy for Edge AI.
+            </p>
+        </div>
+    </section>
+
+    <!-- 五、政策与治理 -->
+    <section>
+        <h2 data-zh="政策与治理（2026 现状）">Policy &amp; Governance (2026)</h2>
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🇨🇳</span>
+                <h3 data-zh="中国">China</h3>
+                <p data-zh="《十五五碳达峰行动方案》专设“算力设施绿色低碳转型”；发改委 / 能源局推绿电直连；枢纽节点新建算力绿电占比 ≥80% 红线；七部门《数字化绿色化协同转型实施方案（2026—2030）》要求“可量化、可核查”。">
+                    The 15th Five-Year Carbon Peak Action Plan includes a dedicated section on green computing facilities; NDRC/NEA promote direct green power; hub nodes require ≥80% green power for new compute; seven ministries require "quantifiable and verifiable" digital-green synergy.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🇪🇺</span>
+                <h3 data-zh="欧盟">European Union</h3>
+                <p data-zh="《能效指令》500 kW+ 数据中心强制披露能耗水耗；德国 2027 前 100% 绿电 + 废热回收；但 AI Act 最终文本删掉了基础模型碳排透明条款（被批妥协）。">
+                    The Energy Efficiency Directive mandates energy and water disclosure for data centers ≥500 kW; Germany targets 100% green power + waste heat recovery by 2027; however, the final AI Act dropped foundation-model carbon transparency clauses (criticized as a compromise).
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🇺🇸</span>
+                <h3 data-zh="美国">United States</h3>
+                <p data-zh="联邦自愿框架为主，州级零星（弗吉尼亚 PUE 税优、俄勒冈 2025 起报水耗）。">
+                    Mainly federal voluntary frameworks with scattered state actions (Virginia PUE tax incentives; Oregon water reporting from 2025).
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🌍</span>
+                <h3 data-zh="国际">International</h3>
+                <p data-zh="GSF SCI for AI 规范 2025-12 批准；金砖智库《AI 与环境白皮书》把“全球南方承受采矿 / 水 / 电子垃圾代价”摆上桌。">
+                    GSF SCI for AI spec ratified 2025-12; the BRICS think tank AI &amp; Environment white paper puts Global South mining/water/e-waste costs on the table.
+                </p>
+            </article>
+        </div>
+
+        <h3 class="sub-title" data-zh="企业侧硬指标">Hard Enterprise Metrics</h3>
+        <p data-zh="能耗强度、绿电比例、单位算力碳排、水耗（WUE）、硬件循环率——正在进入数据中心规划审批和碳市场衔接。">
+            Energy intensity, green power ratio, carbon per unit compute, water use effectiveness (WUE) and hardware circularity are entering data center planning approvals and carbon market linkages.
+        </p>
+    </section>
+
+    <!-- 六、核心矛盾 -->
+    <section>
+        <h2 data-zh="核心矛盾（比技术更难的部分）">Core Contradictions (Harder Than Technology)</h2>
+        <ul class="feature-list">
+            <li>
+                <strong data-zh="反弹效应（Jevons Paradox）：">Rebound Effect (Jevons Paradox):</strong>
+                <span data-zh="推理单价降 10× → 用量涨 100×，总能耗反升。绿色 AI 必须配用途分级（医疗 / 气候建模优先，娱乐刷脸降级）。">
+                    Inference price drops 10× → usage rises 100× → total energy goes up. Green AI must pair with use-tiering (healthcare/climate modeling prioritized; entertainment face filters downgraded).
+                </span>
+            </li>
+            <li>
+                <strong data-zh="度量衡缺失：">Missing Measurement:</strong>
+                <span data-zh="多数论文只报准确率不报算力，Red AI 是“被奖励的惯性”。">
+                    Most papers report accuracy but not compute; Red AI is "rewarded inertia".
+                </span>
+            </li>
+            <li>
+                <strong data-zh="水比碳更隐形：">Water Is More Invisible Than Carbon:</strong>
+                <span data-zh="缺水地区建数据中心（印度班加罗尔地下水归零风险）没人做水影响评估。">
+                    Data centers are built in water-stressed areas (e.g. Bengaluru groundwater depletion risk) without water impact assessments.
+                </span>
+            </li>
+            <li>
+                <strong data-zh="全球南方不对称：">Global South Asymmetry:</strong>
+                <span data-zh="矿在刚果、制造在东南亚、电子垃圾在加纳、收益在硅谷。">
+                    Minerals in Congo, manufacturing in Southeast Asia, e-waste in Ghana, profits in Silicon Valley.
+                </span>
+            </li>
+            <li>
+                <strong data-zh="绿证洗白：">Certificate Greenwashing:</strong>
+                <span data-zh="年度平均绿电 ≠ 实时无碳，夜间训练仍烧煤。">
+                    Annual average green power ≠ real-time carbon-free; night training still burns coal.
+                </span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 七、趋势 -->
+    <section>
+        <h2 data-zh="趋势（2026–2030）">Trends (2026–2030)</h2>
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🧮</span>
+                <h3 data-zh="碳感知编译">Carbon-aware Compilation</h3>
+                <p data-zh="训练框架原生支持“等绿电再跑”。">
+                    Training frameworks natively support "wait for green power before running".
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">📒</span>
+                <h3 data-zh="Agent 资源账本">Agent Resource Ledger</h3>
+                <p data-zh="每个 Agent 工作流带 carbon budget，超支自动降级模型。">
+                    Each Agent workflow carries a carbon budget and auto-downgrades models when overspent.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🧱</span>
+                <h3 data-zh="存算一体 / 光子计算">Compute-in-memory / Photonics</h3>
+                <p data-zh="从硬件层砍数据搬运能耗（和边缘 AI 的存算一体同源）。">
+                    Cuts data-movement energy at the hardware layer (same root as Edge AI compute-in-memory).
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">♻️</span>
+                <h3 data-zh="可降解硬件 / 自供能计算">Degradable Hardware / Self-powered Compute</h3>
+                <p data-zh="Springer 综述点名的远期路线。">
+                    Long-term routes highlighted in Springer reviews.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🏜️</span>
+                <h3 data-zh="绿色 AI 产业化">Green AI Industrialization</h3>
+                <p data-zh="远景“戈壁使命”2030 建 5 GW 荒漠绿电算力；UNDP 统计 88 家绿色 AI 初创集中在电网边缘智能。">
+                    Envision's Gobi Mission targets 5 GW desert green-power compute by 2030; UNDP counts 88 green AI startups focused on grid-edge intelligence.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🌱</span>
+                <h3 data-zh="AI 帮 AI 减碳">AI Helping AI Decarbonize</h3>
+                <p data-zh="DeepMind 用 AI 调电网、GraphCast 替数值预报——IEA 广泛情景：2035 年终端减 14 亿吨 CO₂，是数据中心自身排放的 3 倍 +。">
+                    DeepMind uses AI for grid control and GraphCast replaces numerical forecasting—IEA wide scenario: 1.4 Gt CO₂ saved at end-use by 2035, over 3× data center emissions.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 八、收束整条脉络 -->
+    <section>
+        <h2 data-zh="收束整条脉络">Whole Thread Summary</h2>
+        <div class="green-chain">
+            <span>多模态<br><small data-zh="输入丰富 / 吃带宽">Rich input / bandwidth-heavy</small></span>
+            <span>→</span>
+            <span>Agent<br><small data-zh="执行闭环 / 吃调用">Execution / calls-heavy</small></span>
+            <span>→</span>
+            <span>AI4S<br><small data-zh="科学加速 / 吃超算">Science / HPC-heavy</small></span>
+            <span>→</span>
+            <span>人机协作<br><small data-zh="意图代劳 / 吃常驻推理">Intent / always-on inference</small></span>
+            <span>→</span>
+            <span>治理安全<br><small data-zh="护栏 / 也耗电">Guardrails / also energy</small></span>
+            <span>→</span>
+            <span>边缘 AI<br><small data-zh="算力下沉 / 省回传">On-device / less backhaul</small></span>
+            <span>→</span>
+            <span class="green-highlight">绿色 AI<br><small data-zh="能耗刹车 + 碳账本">Energy brake + carbon ledger</small></span>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="2026 共识">2026 Consensus</strong>
+            <p data-zh="前面五层决定 AI 能做什么，边缘 AI 决定在哪做，绿色 AI 决定“做这些事地球付不付得起”。效率不是环保加分项，是算力竞争力的分母——TOPS/W、token/J、gCO₂/request 会和准确率并列写在模型卡上。">
+                The first five layers decide what AI can do, Edge AI decides where it runs, and Green AI decides whether the planet can afford it. Efficiency is not an eco bonus but the denominator of compute competitiveness—TOPS/W, token/J and gCO₂/request will be listed alongside accuracy on model cards.
+            </p>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="future.html">
+                <span class="emoji">🔮</span>
+                <h3 data-zh="未来展望">Future</h3>
+                <p data-zh="回到未来展望，查看全部趋势入口。">Return to Future and see all trend entries.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="edge.html">
+                <span class="emoji">📱</span>
+                <h3 data-zh="边缘 AI">Edge AI</h3>
+                <p data-zh="端侧推理如何成为绿色 AI 的落地形态。">How on-device inference becomes a form of Green AI.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="agents.html">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="AI 代理">AI Agents</h3>
+                <p data-zh="为什么 Agent 需要资源预算与循环检测。">Why Agents need resource budgets and loop detection.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="quiz.html">
+                <span class="emoji">🎯</span>
+                <h3 data-zh="知识测试">Quiz</h3>
+                <p data-zh="用测验检验你对绿色 AI 的理解。">Test your understanding of Green AI.</p>
+                <span class="more" data-zh="测试 →">Test →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+
+<script>
+(function () {
+    const leverSelect = document.getElementById("green-lever");
+    const leverResult = document.getElementById("green-lever-result");
+    if (!leverSelect || !leverResult) return;
+
+    const data = {
+        model: {
+            zh: {
+                title: "模型层",
+                items: [
+                    "量化 FP16 → INT8 / INT4（显存压到 1/5，精度损约 2%）",
+                    "蒸馏：BERT 1.09 亿参数 → 学生模型 27× 压缩、59× 推理加速、单样本碳排降 98.7%",
+                    "MoE：总参 1T 但每 token 只激活 32B，能耗比 Dense 低一个量级",
+                    "小模型优先：Mistral Medium 2（7B）逼近 10× 参数模型，训练能耗仅 5%"
+                ]
+            },
+            en: {
+                title: "Model Layer",
+                items: [
+                    "Quantization FP16 → INT8 / INT4 (memory to 1/5, ~2% accuracy loss)",
+                    "Distillation: BERT 109M → student model 27× compression, 59× inference speedup, 98.7% lower carbon per sample",
+                    "MoE: 1T total parameters but only 32B activated per token, an order of magnitude lower energy than Dense",
+                    "Small-model-first: Mistral Medium 2 (7B) approaches a 10× larger model with only 5% training energy"
+                ]
+            }
+        },
+        inference: {
+            zh: {
+                title: "推理层",
+                items: [
+                    "投机解码（小模型起草、大模型验稿）省约 25% 推理能耗",
+                    "模型级联（FrugalGPT 类）：简单请求走小模型，难请求才升级，选定任务省 98% 成本",
+                    "早停 / 自适应推理：置信够就不跑满层数"
+                ]
+            },
+            en: {
+                title: "Inference Layer",
+                items: [
+                    "Speculative decoding (small model drafts, large model verifies) saves ~25% inference energy",
+                    "Model cascade (FrugalGPT-style): simple requests go to small models, hard ones escalate; saves 98% cost on selected tasks",
+                    "Early exit / adaptive inference: stop before running all layers when confidence is sufficient"
+                ]
+            }
+        },
+        agent: {
+            zh: {
+                title: "Agent 层（新前沿）",
+                items: [
+                    "Agent 把一个用户请求炸成几十次工具调用",
+                    "必须加步数预算、token 预算、循环检测",
+                    "子任务路由到最小可用模型"
+                ]
+            },
+            en: {
+                title: "Agent Layer (Frontier)",
+                items: [
+                    "One user request can explode into dozens of tool calls",
+                    "Must add step budgets, token budgets and loop detection",
+                    "Route subtasks to the smallest usable model"
+                ]
+            }
+        },
+        system: {
+            zh: {
+                title: "系统层",
+                items: [
+                    "碳感知调度：训练 / 批任务挪到电网绿电高峰时段（Google / Microsoft 已在用）",
+                    "液冷（直接到芯片 / 浸没）替风冷，降水耗；余热接区域供热",
+                    "PUE 从 1.5 → 1.1 以下，冰岛 / 挪威站点 PUE 1.03–1.15"
+                ]
+            },
+            en: {
+                title: "System Layer",
+                items: [
+                    "Carbon-aware scheduling: move training/batch jobs to grid green-power peaks (used by Google/Microsoft)",
+                    "Liquid cooling (direct-to-chip / immersion) replaces air cooling and reduces water use; waste heat feeds district heating",
+                    "PUE from 1.5 → below 1.1; Iceland/Norway sites reach PUE 1.03–1.15"
+                ]
+            }
+        },
+        energy: {
+            zh: {
+                title: "能源层",
+                items: [
+                    "绿电直连、隔墙售电、算电协同（中国“东数西算”+ 枢纽节点绿电占比 ≥80% 红线）",
+                    "小时级无碳匹配（CFE）替代年度平均绿证，防“晚上烧煤白天算绿”的洗白"
+                ]
+            },
+            en: {
+                title: "Energy Layer",
+                items: [
+                    "Direct green power, behind-the-meter sales and compute-grid coordination (China's East Data West Computing + ≥80% green power at hub nodes)",
+                    "Hourly carbon-free energy matching (CFE) replaces annual average certificates to prevent \"coal at night, green by day\" greenwashing"
+                ]
+            }
+        }
+    };
+
+    function render() {
+        const isZh = document.documentElement.lang === "zh-CN";
+        const item = data[leverSelect.value] ? (isZh ? data[leverSelect.value].zh : data[leverSelect.value].en) : null;
+        if (!item) return;
+
+        leverResult.innerHTML = `
+            <h3>${item.title}</h3>
+            <ul class="feature-list">
+                ${item.items.map(x => `<li>${x}</li>`).join("")}
+            </ul>
+        `;
+    }
+
+    leverSelect.addEventListener("change", render);
+    document.addEventListener("langchange", render);
+    render();
+})();
+</script>
+</body>
+</html>

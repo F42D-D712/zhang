@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History of AI | 人工智能发展历史</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" class="active" data-zh="发展历史">History</a>
+            <a href="applications.html" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="models.html" data-zh="模型选型">Models</a>
+            <a href="future.html" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">SECTION 02</span>
+    <h1 data-zh="人工智能发展历史">History of AI</h1>
+    <p data-zh="人工智能并非一蹴而就，它经历了起源、热潮、寒冬与复兴。下面按时代梳理关键节点，并介绍奠定神经网络基础的先驱们。">
+        AI did not appear overnight. It went through origins, booms, winters and revivals. Here are the key milestones by era, along with the pioneers who laid the foundation of neural networks.
+    </p>
+</section>
+
+<main>
+    <section id="pioneers">
+        <h2 data-zh="奠基者：从神经元到深度学习">Pioneers: From Neurons to Deep Learning</h2>
+        <p data-zh="从 1943 年的 M-P 神经元模型，到 1958 年的感知机，再到反向传播与深度学习，下面五位先驱塑造了人工智能的早期与当代。">
+            From the McCulloch–Pitts neuron model in 1943, to the perceptron in 1958, and on to backpropagation and deep learning, these five pioneers shaped both the early and modern eras of AI.
+        </p>
+
+        <div class="pioneer-grid">
+
+            <article class="pioneer-card">
+                <div class="pioneer-img-wrap">
+                    <img class="pioneer-img" src="mcculloch.jpg" alt="Warren McCulloch"
+                         data-name="沃伦·麦卡洛克"
+                         onerror="if(!this.dataset.triedPng){this.dataset.triedPng=1;this.src='mcculloch.png';}else{this.style.display='none';this.parentElement.classList.add('img-fallback');this.parentElement.setAttribute('data-name',this.dataset.name);}">
+                </div>
+                <div class="pioneer-body">
+                    <span class="pioneer-role" data-zh="神经生理学家 · 控制论先驱">Neurophysiologist · Cybernetics Pioneer</span>
+                    <h3 data-zh="沃伦·麦卡洛克">Warren McCulloch</h3>
+                    <p data-zh="提出“神经元可以被看作逻辑门”的思想，用二进制状态与逻辑运算模拟大脑神经活动，为人工神经网络奠定生物学与逻辑学基础。">
+                        Proposed the idea that neurons can be treated as logic gates, using binary states and logical operations to model brain activity, laying the biological and logical foundation for artificial neural networks.
+                    </p>
+                    <p class="pioneer-quote" data-zh="主要贡献：1943 年与皮茨共同提出 M-P 神经元模型。">
+                        Key contribution: co-created the McCulloch–Pitts neuron model in 1943.
+                    </p>
+                </div>
+            </article>
+
+            <article class="pioneer-card">
+                <div class="pioneer-img-wrap">
+                    <img class="pioneer-img" src="pitts.jpg" alt="Walter Pitts"
+                         data-name="沃尔特·皮茨"
+                         onerror="if(!this.dataset.triedPng){this.dataset.triedPng=1;this.src='pitts.png';}else{this.style.display='none';this.parentElement.classList.add('img-fallback');this.parentElement.setAttribute('data-name',this.dataset.name);}">
+                </div>
+                <div class="pioneer-body">
+                    <span class="pioneer-role" data-zh="数学家 · 神经网络先驱">Mathematician · Neural Network Pioneer</span>
+                    <h3 data-zh="沃尔特·皮茨">Walter Pitts</h3>
+                    <p data-zh="将神经元的工作方式抽象为严谨的数学模型，与合作者把神经活动转化为逻辑演算，开启了用计算理论解释大脑的先河。">
+                        Abstracted how neurons work into a rigorous mathematical model and, with his collaborator, turned neural activity into logical calculus, opening the way to explaining the brain with computation theory.
+                    </p>
+                    <p class="pioneer-quote" data-zh="主要贡献：为 M-P 模型提供数学基础，推动早期神经网络与自动机理论研究。">
+                        Key contribution: provided the mathematical basis for the M-P model and advanced early neural network and automata theory.
+                    </p>
+                </div>
+            </article>
+
+            <article class="pioneer-card">
+                <div class="pioneer-img-wrap">
+                    <img class="pioneer-img" src="turing.jpg" alt="Alan Turing"
+                         data-name="艾伦·图灵"
+                         onerror="if(!this.dataset.triedPng){this.dataset.triedPng=1;this.src='turing.png';}else{this.style.display='none';this.parentElement.classList.add('img-fallback');this.parentElement.setAttribute('data-name',this.dataset.name);}">
+                </div>
+                <div class="pioneer-body">
+                    <span class="pioneer-role" data-zh="数学家 · 计算机科学之父">Mathematician · Father of Computer Science</span>
+                    <h3 data-zh="艾伦·图灵">Alan Turing</h3>
+                    <p data-zh="提出图灵机模型与图灵测试，为“机器能否思考”给出了可操作的定义，是计算机科学与人工智能的共同源头。">
+                        Proposed the Turing machine model and the Turing Test, giving an operational definition to "can machines think," and serving as a common origin for computer science and AI.
+                    </p>
+                    <p class="pioneer-quote" data-zh="主要贡献：1936 年图灵机模型；1950 年图灵测试；被誉为“人工智能之父”。">
+                        Key contribution: Turing machine model (1936); Turing Test (1950); regarded as the father of AI.
+                    </p>
+                </div>
+            </article>
+
+            <article class="pioneer-card">
+                <div class="pioneer-img-wrap">
+                    <img class="pioneer-img" src="rosenblatt.jpg" alt="Frank Rosenblatt"
+                         data-name="弗兰克·罗森布拉特"
+                         onerror="if(!this.dataset.triedPng){this.dataset.triedPng=1;this.src='rosenblatt.png';}else{this.style.display='none';this.parentElement.classList.add('img-fallback');this.parentElement.setAttribute('data-name',this.dataset.name);}">
+                </div>
+                <div class="pioneer-body">
+                    <span class="pioneer-role" data-zh="心理学家 · 感知机发明者">Psychologist · Inventor of the Perceptron</span>
+                    <h3 data-zh="弗兰克·罗森布拉特">Frank Rosenblatt</h3>
+                    <p data-zh="1957 年发明感知机，这是第一个能通过算法从数据中学习的人工神经网络，被视为现代深度学习的先驱。">
+                        Invented the perceptron in 1957, the first artificial neural network that could learn from data via an algorithm, regarded as a precursor to modern deep learning.
+                    </p>
+                    <p class="pioneer-quote" data-zh="主要贡献：1957–1958 年提出感知机模型与学习算法。">
+                        Key contribution: proposed the perceptron model and learning algorithm in 1957–1958.
+                    </p>
+                </div>
+            </article>
+
+            <article class="pioneer-card">
+                <div class="pioneer-img-wrap">
+                    <img class="pioneer-img" src="hinton.jpg" alt="Geoffrey Hinton"
+                         data-name="杰弗里·辛顿"
+                         onerror="if(!this.dataset.triedPng){this.dataset.triedPng=1;this.src='hinton.png';}else{this.style.display='none';this.parentElement.classList.add('img-fallback');this.parentElement.setAttribute('data-name',this.dataset.name);}">
+                </div>
+                <div class="pioneer-body">
+                    <span class="pioneer-role" data-zh="计算机科学家 · 深度学习教父">Computer Scientist · Godfather of Deep Learning</span>
+                    <h3 data-zh="杰弗里·辛顿">Geoffrey Hinton</h3>
+                    <p data-zh="推动反向传播算法与深度神经网络的复兴，提出玻尔兹曼机等模型，使深度学习成为现代 AI 的核心技术。2024 年获诺贝尔物理学奖。">
+                        Drove the revival of backpropagation and deep neural networks, proposed models such as the Boltzmann machine, and made deep learning a core technology of modern AI. Awarded the 2024 Nobel Prize in Physics.
+                    </p>
+                    <p class="pioneer-quote" data-zh="主要贡献：反向传播、深度网络、玻尔兹曼机；2018 年图灵奖、2024 年诺贝尔物理学奖。">
+                        Key contribution: backpropagation, deep networks, Boltzmann machine; 2018 Turing Award, 2024 Nobel Prize in Physics.
+                    </p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section>
+        <h2 data-zh="关键时间线">Key Timeline</h2>
+        <div class="timeline">
+            <p class="era" data-zh="起源期 · 1943–1955">Origins · 1943–1955</p>
+            <article>
+                <h3>1943</h3>
+                <p data-zh="麦卡洛克与皮茨提出人工神经元模型，为神经网络奠定数学基础。">McCulloch and Pitts propose an artificial neuron model, laying the mathematical foundation for neural networks.</p>
+            </article>
+            <article>
+                <h3>1950</h3>
+                <p data-zh="艾伦·图灵发表《计算机器与智能》，提出著名的图灵测试。">Alan Turing publishes "Computing Machinery and Intelligence" and proposes the Turing Test.</p>
+            </article>
+
+            <p class="era" data-zh="黄金期 · 1956–1974">Golden Years · 1956–1974</p>
+            <article>
+                <h3>1956</h3>
+                <p data-zh="达特茅斯会议召开，“人工智能”一词正式确立，被视为 AI 的诞生之年。">The Dartmouth workshop is held and the term "artificial intelligence" is established. It is regarded as the founding year of AI.</p>
+            </article>
+            <article>
+                <h3>1958</h3>
+                <p data-zh="罗森布拉特提出感知机，这是最早的神经网络学习算法之一。">Rosenblatt introduces the perceptron, one of the earliest neural network learning algorithms.</p>
+            </article>
+            <article>
+                <h3>1966</h3>
+                <p data-zh="ELIZA 聊天程序问世，能够用简单规则模拟心理治疗师对话。">The ELIZA chatbot appears, simulating a psychotherapist with simple rules.</p>
+            </article>
+
+            <p class="era" data-zh="第一次寒冬 · 1974–1980">First AI Winter · 1974–1980</p>
+            <article>
+                <h3>1974</h3>
+                <p data-zh="由于期望过高与资金削减，AI 研究进入第一次寒冬。">Overinflated expectations and funding cuts push AI research into its first winter.</p>
+            </article>
+
+            <p class="era" data-zh="专家系统时代 · 1980–1987">Expert Systems · 1980–1987</p>
+            <article>
+                <h3>1980</h3>
+                <p data-zh="专家系统走向商业应用，企业开始用规则库解决专业问题。">Expert systems enter commercial use as companies apply rule bases to specialized problems.</p>
+            </article>
+            <article>
+                <h3>1986</h3>
+                <p data-zh="反向传播算法被广泛推广，多层神经网络的训练变得可行。">Backpropagation is widely popularized, making multi-layer neural networks trainable.</p>
+            </article>
+
+            <p class="era" data-zh="第二次寒冬 · 1987–1993">Second AI Winter · 1987–1993</p>
+            <article>
+                <h3>1987</h3>
+                <p data-zh="专用硬件市场崩溃，专家系统成本高企，AI 再次遇冷。">The specialized hardware market collapses and the high cost of expert systems cools AI again.</p>
+            </article>
+
+            <p class="era" data-zh="复兴与深度学习 · 1993–2012">Revival &amp; Deep Learning · 1993–2012</p>
+            <article>
+                <h3>1997</h3>
+                <p data-zh="IBM 深蓝击败国际象棋世界冠军卡斯帕罗夫。">IBM Deep Blue defeats world chess champion Garry Kasparov.</p>
+            </article>
+            <article>
+                <h3>2006</h3>
+                <p data-zh="辛顿等人推动深度置信网络，深度学习重新受到关注。">Hinton and colleagues promote deep belief networks, bringing deep learning back into focus.</p>
+            </article>
+            <article>
+                <h3>2011</h3>
+                <p data-zh="IBM Watson 在电视问答节目中获胜，Siri 随 iPhone 4S 发布。">IBM Watson wins a televised quiz show, and Siri launches with the iPhone 4S.</p>
+            </article>
+            <article>
+                <h3>2012</h3>
+                <p data-zh="AlexNet 在 ImageNet 竞赛中大幅领先，深度学习浪潮正式开启。">AlexNet wins ImageNet by a large margin, officially starting the deep learning wave.</p>
+            </article>
+
+            <p class="era" data-zh="生成式 AI 时代 · 2016 至今">Generative AI Era · 2016–present</p>
+            <article>
+                <h3>2016</h3>
+                <p data-zh="AlphaGo 击败围棋冠军李世石，强化学习引发广泛关注。">AlphaGo defeats Go champion Lee Sedol, drawing wide attention to reinforcement learning.</p>
+            </article>
+            <article>
+                <h3>2017</h3>
+                <p data-zh="Transformer 架构提出，成为后续大语言模型的核心基础。">The Transformer architecture is introduced and becomes the core foundation for later large language models.</p>
+            </article>
+            <article>
+                <h3>2020</h3>
+                <p data-zh="GPT-3 发布，展示大规模预训练模型的强大能力。">GPT-3 is released, showing the power of large-scale pretrained models.</p>
+            </article>
+            <article>
+                <h3>2022</h3>
+                <p data-zh="ChatGPT 发布，生成式人工智能进入大众视野。">ChatGPT launches, bringing generative AI into mainstream view.</p>
+            </article>
+            <article>
+                <h3>2023–2026</h3>
+                <p data-zh="多模态模型、AI 代理与行业落地加速，治理与安全成为核心议题。">Multimodal models, AI agents and industry adoption accelerate, while governance and safety become central topics.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="about.html">
+                <span class="emoji">🧠</span>
+                <h3 data-zh="认识 AI">About AI</h3>
+                <p data-zh="理解历史背后的核心概念与技术。">Understand the core concepts and techniques behind this history.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="future.html">
+                <span class="emoji">🔮</span>
+                <h3 data-zh="未来展望">Future</h3>
+                <p data-zh="历史之后，下一步可能走向哪里？">After this history, where might we go next?</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="quiz.html">
+                <span class="emoji">🎯</span>
+                <h3 data-zh="知识测试">Quiz</h3>
+                <p data-zh="测测你对关键年份的记忆。">Check your memory of the key years.</p>
+                <span class="more" data-zh="测试 →">Test →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

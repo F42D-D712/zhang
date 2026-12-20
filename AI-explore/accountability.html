@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accountability | 责任归属风险</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" data-zh="实际应用">Applications</a>
+            <a href="risks.html" class="active" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="models.html" data-zh="模型选型">Models</a>
+            <a href="future.html" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">RISKS · ACCOUNTABILITY</span>
+    <h1 data-zh="责任归属">Accountability</h1>
+    <p data-zh="出事之后，开发者说“模型有局限”、部署方说“按手册用的”、使用者说“信了 AI 的”——所有人都有份，但没有人负责，受害者求告无门，信任彻底破产。">
+        When things go wrong, developers blame model limits, deployers blame the manual, users blame AI—everyone has a share, no one is responsible, victims have no recourse, and trust collapses.
+    </p>
+</section>
+
+<main>
+    <!-- 核心判断 -->
+    <section>
+        <h2 data-zh="核心判断">Core Judgment</h2>
+        <div class="callout warn">
+            <strong data-zh="责任归属怕的是">What Accountability Risks Make Us Fear</strong>
+            <p data-zh="责任归属怕的是：出事之后，开发者说“模型有局限”、部署方说“按手册用的”、使用者说“信了 AI 的”——所有人都有份，但没有人负责，受害者求告无门，信任彻底破产。">
+                What accountability risks make us fear most: when things go wrong, developers blame model limits, deployers blame the manual, users blame AI—everyone has a share, no one is responsible, victims have no recourse, and trust collapses.
+            </p>
+        </div>
+    </section>
+
+    <!-- 一、三难困境 -->
+    <section>
+        <h2 data-zh="一、责任归属的“三难困境”">1. The Accountability Trilemma</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="角色">Role</th>
+                        <th data-zh="能担责吗？">Can Bear Liability?</th>
+                        <th data-zh="为什么难">Why It Is Hard</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="开发者">Developer</td>
+                        <td data-zh="不完全能">Not fully</td>
+                        <td data-zh="模型是概率生成，不是确定性程序；开发者无法预知所有输出。">Models are probabilistic, not deterministic programs; developers cannot foresee all outputs.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="部署方">Deployer</td>
+                        <td data-zh="部分能">Partially</td>
+                        <td data-zh="部署方控制使用场景，但不控制模型内部逻辑。">Deployers control usage scenarios but not internal model logic.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="使用者">User</td>
+                        <td data-zh="部分能">Partially</td>
+                        <td data-zh="使用者做最终决策，但如果被 AI 误导呢？">Users make final decisions—but what if they were misled by AI?</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="AI 本身">AI Itself</td>
+                        <td data-zh="不能">No</td>
+                        <td data-zh="法律主体资格争议巨大，主流立场：AI 不是人，不能担责。">Legal personhood is hugely contested; mainstream position: AI is not a person and cannot bear liability.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="核心矛盾">Core Contradiction</strong>
+            <p data-zh="技术链条越长、参与方越多，责任越容易被踢皮球——这就是“责任稀释效应”。">
+                The longer the technical chain and the more parties involved, the easier responsibility gets kicked around—the "responsibility dilution effect".
+            </p>
+        </div>
+    </section>
+
+    <!-- 二、行业责任困境 -->
+    <section>
+        <h2 data-zh="二、各行业的责任归属困境">2. Industry Accountability Dilemmas</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="行业">Industry</th>
+                        <th data-zh="责任困境">Dilemma</th>
+                        <th data-zh="现实案例">Real Case</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="app-healthcare.html" data-zh="医疗 AI">Healthcare AI</a></td>
+                        <td data-zh="AI 误诊 → 医生信了 AI → 患者死亡：算医生失职还是厂商缺陷？">AI misdiagnosis → doctor trusts AI → patient dies: doctor malpractice or vendor defect?</td>
+                        <td data-zh="多起 AI 辅助诊断漏诊诉讼，责任划分无定论。">Multiple lawsuits over AI-assisted missed diagnoses with no settled liability rule.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-transport.html" data-zh="交通 AI">Transportation AI</a></td>
+                        <td data-zh="自动驾驶出车祸：算车主（没接管）、车企（系统缺陷）、还是高精地图（数据错）？">Autonomous crash: driver (failed to take over), automaker (system defect) or HD map (bad data)?</td>
+                        <td data-zh="特斯拉 Autopilot 事故，诉讼拉锯数年。">Tesla Autopilot crashes dragged through years of litigation.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-banking.html" data-zh="金融 AI">Finance AI</a></td>
+                        <td data-zh="AI 投顾给出错误建议 → 客户亏损：算投顾签字人、算法提供商、还是数据供应商？">Bad robo-advice → client losses: signing advisor, algorithm vendor or data provider?</td>
+                        <td data-zh="欧盟 AI Act 要求高风险 AI“谁部署谁负责”。">EU AI Act requires "deployer responsibility" for high-risk AI.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-legal.html" data-zh="法律 AI">Legal AI</a></td>
+                        <td data-zh="律师引 AI 生成的假判例 → 被罚：算律师（没核实）还是工具提供商？">Lawyer cites AI fake cases → sanctioned: lawyer (failed to verify) or tool vendor?</td>
+                        <td data-zh="Mata 案：律师被罚 5000 美元，但 OpenAI 不担责。">Mata case: lawyer fined $5,000, OpenAI not liable.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-industry.html" data-zh="制造 AI">Manufacturing AI</a></td>
+                        <td data-zh="AI 排产参数错误 → 批量废品：算工艺工程师、AI 供应商、还是数据标注方？">Bad AI scheduling parameters → batch scrap: process engineer, AI vendor or data labeler?</td>
+                        <td data-zh="合同里通常写“AI 输出仅供参考”，供应商免责。">Contracts usually state "AI output is for reference only", exempting vendors.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-research.html" data-zh="科研 AI">Research AI</a></td>
+                        <td data-zh="AI 生成假数据发论文 → 学术不端：算作者、AI 工具、还是期刊审核？">AI-generated fake data in papers → misconduct: author, AI tool or journal review?</td>
+                        <td data-zh="COPE 指南：人对论文负全责，AI 不能当作者。">COPE guidelines: humans bear full responsibility; AI cannot be an author.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-entertainment.html" data-zh="娱乐 AI">Entertainment AI</a></td>
+                        <td data-zh="AI 生成内容侵权（版权 / 肖像）：算用户（输入提示词）、平台（提供工具）、还是模型方（训练数据）？">AI content infringement (copyright/likeness): user (prompt), platform (tool) or model vendor (training data)?</td>
+                        <td data-zh="全球数千起 AI 版权诉讼，尚无统一判决。">Thousands of AI copyright lawsuits globally, no unified ruling.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-security.html" data-zh="安防 AI">Security AI</a></td>
+                        <td data-zh="AI 误识别 → 错误抓捕：算警察（没核实）、算法厂商、还是采购方？">AI misidentification → wrongful arrest: police (no verification), algorithm vendor or procurer?</td>
+                        <td data-zh="美国多起误识逮捕案，和解金额数百万美元。">Several US wrongful-arrest cases settled for millions of dollars.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-support.html" data-zh="客服 AI">Support AI</a></td>
+                        <td data-zh="AI 说错退款政策 → 用户损失：算企业（部署方）、还是 AI 服务商？">AI misstates refund policy → user loss: enterprise (deployer) or AI service provider?</td>
+                        <td data-zh="服务协议通常把责任推给用户“请核实”。">Service agreements often push liability to users: "please verify".</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-agriculture.html" data-zh="农业 AI">Agriculture AI</a></td>
+                        <td data-zh="AI 处方错误 → 绝收：算农户（没复核）、平台、还是气象数据方？">Wrong AI prescription → crop failure: farmer (no review), platform or weather data provider?</td>
+                        <td data-zh="小农户维权能力极弱。">Smallholders have extremely weak ability to seek redress.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 三、五大核心难题 -->
+    <section>
+        <h2 data-zh="三、责任归属的五大核心难题">3. Five Core Accountability Challenges</h2>
+
+        <div class="paradigm-stack">
+            <div class="paradigm-item">
+                <strong data-zh="1. 因果关系断裂">1. Broken Causality</strong>
+                <p data-zh="传统产品责任：缺陷 → 损害，因果链清晰。AI 责任：训练数据偏见 + 模型黑箱 + 部署环境 + 使用者行为 → 损害，因果链太长、太复杂，无法简单归因。">
+                    Traditional product liability: defect → harm, a clear causal chain. AI liability: biased training data + black-box model + deployment environment + user behavior → harm—too long and complex to attribute simply.
+                </p>
+            </div>
+
+            <div class="paradigm-item">
+                <strong data-zh="2. 合同免责条款泛滥">2. Proliferation of Disclaimer Clauses</strong>
+                <p data-zh="几乎所有 AI 服务协议都写：“本工具输出仅供参考，不构成专业建议，用户需自行核实。”这等于把责任全部甩给用户——但用户（尤其是普通人）根本没有核实能力。">
+                    Nearly all AI service agreements state: "Output is for reference only, not professional advice; users must verify." This dumps all liability on users—who, especially laypeople, have no ability to verify.
+                </p>
+            </div>
+
+            <div class="paradigm-item">
+                <strong data-zh="3. 跨国管辖冲突">3. Cross-border Jurisdiction Conflicts</strong>
+                <p data-zh="模型在 A 国训练、在 B 国部署、用户是 C 国人、损害发生在 D 国。各国法律不同：欧盟 AI Act 走“风险分级 + 严格责任”，美国走“产品责任 + 过失”，中国走“谁使用谁负责 + 平台责任”。管辖权争夺让受害者维权成本极高。">
+                    Model trained in Country A, deployed in Country B, user from Country C, harm in Country D. Laws differ: EU AI Act uses risk tiers + strict liability, US uses product liability + negligence, China uses user accountability + platform responsibility. Jurisdictional fights make redress extremely costly for victims.
+                </p>
+            </div>
+
+            <div class="paradigm-item">
+                <strong data-zh="4. 集体损害 vs 个体追责">4. Collective Harm vs. Individual Claims</strong>
+                <p data-zh="AI 偏见对某个群体的系统性歧视：没有单一受害者能起诉，因为每个人都只受到一点点伤害。假信息大规模传播：无法追溯每一个转发者的责任。">
+                    Systemic bias against a group: no single victim can sue because each person suffers only a little. Mass misinformation: impossible to trace every sharer.
+                </p>
+            </div>
+
+            <div class="paradigm-item fourth">
+                <strong data-zh="5. 责任与创新的平衡">5. Balancing Liability and Innovation</strong>
+                <p data-zh="责任太重 → 企业不敢部署 AI → 创新停滞。责任太轻 → 受害者无处索赔 → 信任崩塌。这是全球立法者最头疼的“Goldilocks 问题”：责任要“刚刚好”。">
+                    Too much liability → firms fear deploying AI → innovation stalls. Too little liability → victims cannot claim → trust collapses. This is legislators' "Goldilocks problem": liability must be "just right".
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 四、与整条脉络的咬合 -->
+    <section>
+        <h2 data-zh="四、与整条脉络的咬合">4. Integration with the Tech Stack</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="前序层">Layer</th>
+                        <th data-zh="责任归属风险的影子">Accountability Manifestation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="multimodal.html" data-zh="多模态 AI">Multimodal AI</a></td>
+                        <td data-zh="多模态输入 → 输出链路更长 → 归因更难（到底是图像理解错了还是文本理解错了？）。">Multimodal input → longer output chain → harder attribution (did image or text understanding fail?).</td>
+                    </tr>
+                    <tr>
+                        <td><a href="agents.html" data-zh="AI 代理">AI Agents</a></td>
+                        <td data-zh="多 Agent 链式调用 → A 的输出喂给 B → 出错时算谁的？">Multi-Agent chains → A's output feeds B → whose fault when it fails?</td>
+                    </tr>
+                    <tr>
+                        <td><a href="collaboration.html" data-zh="人机协作">Human-AI Collaboration</a></td>
+                        <td data-zh="“人终审”是责任锚点，但如果人被 AI 误导 → 终审形同虚设。">"Human final review" is the accountability anchor, but if humans are misled by AI, final review becomes nominal.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="governance.html" data-zh="治理与安全">Governance &amp; Safety</a></td>
+                        <td data-zh="责任归属是治理安全的终极落脚点：所有风险最终都要有人担责。">Accountability is the ultimate endpoint of governance: every risk must eventually have someone liable.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="edge.html" data-zh="边缘 AI">Edge AI</a></td>
+                        <td data-zh="端侧推理数据不出设备 → 出事时云端厂商说“我看不到数据，不担责”。">On-device inference keeps data local → when incidents occur, cloud vendors say "we can't see the data, not our liability".</td>
+                    </tr>
+                    <tr>
+                        <td><a href="green.html" data-zh="绿色 AI">Green AI</a></td>
+                        <td data-zh="能耗超标 → 算模型方的（设计太耗电）还是部署方的（没做优化）？">Energy overruns → model vendor (inefficient design) or deployer (no optimization)?</td>
+                    </tr>
+                    <tr>
+                        <td><a href="quantum.html" data-zh="AI 与量子">AI &amp; Quantum</a></td>
+                        <td data-zh="远期：量子计算破解加密 → 损失算量子硬件商、软件商、还是用户没升级？">Long-term: quantum breaks encryption → loss on quantum hardware vendors, software vendors or users who failed to upgrade?</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 五、与前面所有风险的关系 -->
+    <section>
+        <h2 data-zh="五、责任归属 vs 前面所有风险的关系">5. Accountability vs. All Previous Risks</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="风险">Risk</th>
+                        <th data-zh="最终都会落到责任归属">Ultimately Lands on Accountability</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="privacy.html" data-zh="数据隐私">Data Privacy</a></td>
+                        <td data-zh="泄露了 → 谁赔？">Leaked → who compensates?</td>
+                    </tr>
+                    <tr>
+                        <td><a href="bias.html" data-zh="算法偏见">Algorithmic Bias</a></td>
+                        <td data-zh="歧视了 → 谁改？">Discriminated → who fixes it?</td>
+                    </tr>
+                    <tr>
+                        <td><a href="misinfo.html" data-zh="错误信息">Misinformation</a></td>
+                        <td data-zh="骗人了 → 谁负责？">Deceived people → who is responsible?</td>
+                    </tr>
+                    <tr>
+                        <td><a href="dependence.html" data-zh="过度依赖">Over-reliance</a></td>
+                        <td data-zh="人废了 → 谁兜底？">People degraded → who backstops?</td>
+                    </tr>
+                    <tr>
+                        <td><a href="threat.html" data-zh="安全与滥用">Security &amp; Misuse</a></td>
+                        <td data-zh="被攻击了 → 谁防御？">Attacked → who defends?</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="最终审判庭">Ultimate Court</strong>
+            <p data-zh="责任归属是所有风险的“最终审判庭”——如果责任不清，前面所有治理措施都变成“没有牙齿的老虎”。">
+                Accountability is the "ultimate court" for all risks—if liability is unclear, every previous governance measure becomes a tiger without teeth.
+            </p>
+        </div>
+    </section>
+
+    <!-- 收束 -->
+    <section>
+        <h2 data-zh="一句话收束">Closing Thought</h2>
+        <div class="callout warn">
+            <p data-zh="责任归属怕的是：出事之后，开发者说“模型有局限”、部署方说“按手册用的”、使用者说“信了 AI 的”——所有人都有份，但没有人负责，受害者求告无门，信任彻底破产。">
+                What accountability risks make us fear most: when things go wrong, developers blame model limits, deployers blame the manual, users blame AI—everyone has a share, no one is responsible, victims have no recourse, and trust collapses.
+            </p>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="risks.html">
+                <span class="emoji">⚖️</span>
+                <h3 data-zh="优点与风险">Pros &amp; Risks</h3>
+                <p data-zh="返回风险总览，查看隐私、偏见、错误信息、就业、依赖、能耗、滥用等议题。">Back to the risk overview for privacy, bias, misinformation, jobs, dependence, energy and misuse.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="governance.html">
+                <span class="emoji">🛡️</span>
+                <h3 data-zh="治理与安全">Governance &amp; Safety</h3>
+                <p data-zh="合规框架、审计留痕与人工终审如何落实责任。">How compliance, audit trails and human sign-off operationalize accountability.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="collaboration.html">
+                <span class="emoji">🤝</span>
+                <h3 data-zh="人机协作">Human-AI Collaboration</h3>
+                <p data-zh="“人终审”为何既是责任锚点，也可能形同虚设。">Why human final review is both the accountability anchor and potentially nominal.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="quiz.html">
+                <span class="emoji">🎯</span>
+                <h3 data-zh="知识测试">Quiz</h3>
+                <p data-zh="用测验检验你对 AI 责任归属风险的理解。">Test your understanding of AI accountability risks.</p>
+                <span class="more" data-zh="测试 →">Test →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

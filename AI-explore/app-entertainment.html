@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entertainment AI | 娱乐与内容人工智能</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" class="active" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="models.html" data-zh="模型选型">Models</a>
+            <a href="future.html" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">APPLICATION · 08 · ENTERTAINMENT</span>
+    <h1 data-zh="娱乐与内容">Entertainment</h1>
+    <p data-zh="覆盖游戏、影视短剧、音乐音频、社交虚拟人、互动叙事、UGC 工具与线下沉浸娱乐：娱乐是 AI 最卷、最前沿也最容易翻车的试验场。">
+        Covering games, film &amp; short dramas, music &amp; audio, social avatars, interactive narrative, UGC tools and offline immersive entertainment: entertainment is AI's most competitive, frontier—and risk-prone—playground.
+    </p>
+</section>
+
+<main>
+    <!-- 概览与指标 -->
+    <section>
+        <h2 data-zh="领域概述">Overview</h2>
+        <p data-zh="娱乐行业对新鲜感、实时互动与内容产量要求极高。AI 既用于后台推荐与审核，也用于前端 NPC、虚拟人、生成式内容与玩家共创。核心趋势是“AI Native 游戏 / 内容”：从立项就以 AI 生成内容和驱动角色为原点，而不是传统产品加插件。">
+            Entertainment demands constant novelty, real-time interaction and massive content volume. AI serves both back-end recommendation/moderation and front-end NPCs, avatars, generative content and user co-creation. The core trend is "AI-native" games/content—built around AI generation and character-driven interaction from day one, not bolted on later.
+        </p>
+
+        <div class="stats">
+            <div class="stat">
+                <strong>数十万 → 万元</strong>
+                <span data-zh="AI 短剧制作成本下降">AI short-drama cost drop</span>
+            </div>
+            <div class="stat">
+                <strong>月 → 天</strong>
+                <span data-zh="AI 短剧生产周期压缩">Production cycle compression</span>
+            </div>
+            <div class="stat">
+                <strong>千万级</strong>
+                <span data-zh="Character.AI 月活">Character.AI monthly active users</span>
+            </div>
+            <div class="stat">
+                <strong>~10 kWh</strong>
+                <span data-zh="1 小时视频生成能耗">Energy for 1 hour of video generation</span>
+            </div>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="核心定位">Core Position</strong>
+            <p data-zh="AI 把“创作”从专业技能变成“表达意图”，把人从基础执行中解放出来；但版权、深度伪造与成瘾风险也在这里被放到最大。">
+                AI turns creation from a specialized skill into expressing intent and frees people from basic execution—while copyright, deepfake and addiction risks are also amplified here.
+            </p>
+        </div>
+    </section>
+
+    <!-- 一、游戏 -->
+    <section>
+        <h2 data-zh="一、游戏（娱乐 AI 最卷、最前沿）">1. Games (Most Competitive, Most Frontier)</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="场景">Scenario</th>
+                        <th data-zh="AI 在做什么">What AI Does</th>
+                        <th data-zh="代表进展">Representative Progress</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="NPC 智能化">Smart NPCs</td>
+                        <td data-zh="LLM 驱动非线性对话，玩家自由聊，NPC 有记忆 / 性格 / 目标。">LLM-driven non-linear dialogue with free conversation; NPCs have memory, personality and goals.</td>
+                        <td data-zh="《逆水寒》AI NPC 自由对话；《西部世界》式模拟。">Justice Online AI NPC free dialogue; Westworld-style simulations.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="程序化内容生成（PCG）">Procedural Content (PCG)</td>
+                        <td data-zh="地形 / 关卡 / 任务 / 道具 / 剧情分支自动生成。">Auto-generates terrain, levels, quests, items and story branches.</td>
+                        <td data-zh="育碧 Ghostwriter 写 NPC 对白；Minecraft 式 AI 扩展。">Ubisoft Ghostwriter writes NPC dialogue; Minecraft-style AI expansion.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="2D → 3D / 原画 → 模型">2D → 3D / Concept → Model</td>
+                        <td data-zh="概念图自动转可编辑低模 + 贴图。">Auto-converts concept art to editable low-poly models with textures.</td>
+                        <td>Tripo, Rodin, Meshy</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="动作与动画">Motion &amp; Animation</td>
+                        <td data-zh="视频 / 动捕 → 骨骼动画，免去动捕棚；AI 补帧 / 平滑。">Video/mocap → skeletal animation without a capture studio; AI frame interpolation and smoothing.</td>
+                        <td>Move AI, DeepMotion</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="数值平衡">Balance Tuning</td>
+                        <td data-zh="AI 模拟百万局对战，自动调参防失衡。">Simulates millions of matches to auto-tune parameters and prevent imbalance.</td>
+                        <td data-zh="腾讯 / 网易内部工具">Tencent/NetEase internal tools</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="AI 队友 / 对手">AI Teammates / Opponents</td>
+                        <td data-zh="自适应难度，模仿玩家风格。">Adaptive difficulty and player-style imitation.</td>
+                        <td data-zh="《CS2》反作弊 + Bot；《王者荣耀》绝悟。">CS2 anti-cheat + bots; Honor of Kings JueWu.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="AIGC + UGC">AIGC + UGC</td>
+                        <td data-zh="玩家用自然语言生成游戏内道具 / 关卡 / 任务。">Players generate in-game items, levels and quests with natural language.</td>
+                        <td data-zh="Roblox 推 AI 创作工具；蛋仔派对 UGC。">Roblox AI creation tools; Eggy Party UGC.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="测试与 QA">Testing &amp; QA</td>
+                        <td data-zh="AI 自动跑测试用例、找 Bug。">AI runs test cases and finds bugs automatically.</td>
+                        <td data-zh="米哈游 / 腾讯内部 AI 测试">miHoYo/Tencent internal AI testing</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="趋势">Trend</strong>
+            <p data-zh="AI Native 游戏——从立项就是“AI 生成内容 + AI 驱动角色 + 玩家共创”，不是传统游戏加 AI 插件。">
+                AI-native games: built from day one around AI-generated content, AI-driven characters and player co-creation—not traditional games with AI plugins.
+            </p>
+        </div>
+    </section>
+
+    <!-- 二、影视与短剧 -->
+    <section>
+        <h2 data-zh="二、影视与短剧">2. Film, TV &amp; Short Dramas</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="环节">Stage</th>
+                        <th data-zh="AI 应用">AI Application</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="剧本">Script</td>
+                        <td data-zh="梗概 → 分场 → 对白；分析爆款结构（节奏 / 爽点 / 情感曲线）。">Synopsis → scenes → dialogue; analyzes hit structures (pacing, payoffs, emotional curves).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="AI 短剧">AI Short Dramas</td>
+                        <td data-zh="全流程 AI 生成（剧本 → 分镜 → 视频 → 配音 → 剪辑），成本从数十万 → 万元级，周期从月 → 天。">End-to-end AI generation (script → storyboard → video → voice → edit), cutting cost from hundreds of thousands to tens of thousands and cycle from months to days.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="视觉特效">VFX</td>
+                        <td data-zh="智能抠像、去穿帮、补帧、老片修复、AI 扩展画面（Runway / Topaz）。">Smart rotoscoping, rig removal, frame interpolation, restoration and AI outpainting (Runway/Topaz).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="虚拟制作">Virtual Production</td>
+                        <td data-zh="LED 墙实时渲染 + AI 扩展场景（Unreal + AI）。">LED wall real-time rendering + AI scene extension (Unreal + AI).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="配音 / 口型">Dubbing / Lip-sync</td>
+                        <td data-zh="多语种配音 + 自动对口型（HeyGen、ElevenLabs），演员不用重录。">Multilingual dubbing + auto lip-sync (HeyGen, ElevenLabs) without re-shooting actors.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="预告 / 海报">Trailers / Posters</td>
+                        <td data-zh="自动剪辑高光片段、生成多版海报测受众反应。">Auto-cuts highlight clips and generates multiple poster versions to test audience response.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="互动剧">Interactive Drama</td>
+                        <td data-zh="观众选择分支 → AI 实时生成后续剧情（Netflix Bandersnatch 升级版）。">Audience choices → AI generates subsequent plot in real time (upgraded Bandersnatch).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p data-zh="国内现状：AI 短剧平台爆发（抖音 / 快手 / 红果），AI 漫剧（漫画转视频）成新赛道。">
+            China landscape: AI short-drama platforms surge (Douyin, Kuaishou, Hongguo), and AI comic-to-video becomes a new track.
+        </p>
+    </section>
+
+    <!-- 三、音乐与音频 -->
+    <section>
+        <h2 data-zh="三、音乐与音频">3. Music &amp; Audio</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="场景">Scenario</th>
+                        <th data-zh="AI 在做什么">What AI Does</th>
+                        <th data-zh="代表工具">Representative Tools</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="作曲">Composition</td>
+                        <td data-zh="输入风格 / 情绪 / BPM → 生成旋律 / 和声 / 编曲。">Style/mood/BPM input → melody, harmony and arrangement.</td>
+                        <td>Suno, Udio, Boomy</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="音效">Sound Effects</td>
+                        <td data-zh="文字描述 → 环境音 / 拟音 / 特殊音效。">Text descriptions → ambient/foley/special sound effects.</td>
+                        <td>ElevenLabs Sound, Stable Audio</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="母带">Mastering</td>
+                        <td data-zh="自动均衡 / 压缩 / 立体声加宽。">Automated EQ, compression and stereo widening.</td>
+                        <td>LANDR, eMastered</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="人声分离">Stem Separation</td>
+                        <td data-zh="一首歌拆成干声 / 伴奏 / 各乐器轨。">Splits a song into vocals, accompaniment and instrument stems.</td>
+                        <td>Moises, LALAL.AI</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="语音合成">Speech Synthesis</td>
+                        <td data-zh="克隆声音 / 多语种 / 情感化 TTS。">Voice cloning, multilingual and emotional TTS.</td>
+                        <td>ElevenLabs, Resemble</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="AI 歌手 / 虚拟偶像">AI Singers / Virtual Idols</td>
+                        <td data-zh="永不塌房的虚拟歌手，AI 生成歌曲 + MV。">Virtual singers that never scandalize, with AI-generated songs and MVs.</td>
+                        <td data-zh="初音未来（传统）→ 星瞳 / AYAYI（AI 原生）">Hatsune Miku (traditional) → Xingtong/AYAYI (AI-native)</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="音乐教育">Music Education</td>
+                        <td data-zh="实时纠错、智能陪练、自动生成练习曲。">Real-time correction, smart practice partners and auto-generated etudes.</td>
+                        <td>Simply Piano, Yousician</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 四、社交与虚拟人 -->
+    <section>
+        <h2 data-zh="四、社交与虚拟人">4. Social &amp; Virtual Humans</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="场景">Scenario</th>
+                        <th data-zh="AI 在做什么">What AI Does</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="AI 陪伴 / 情感聊天">AI Companions / Emotional Chat</td>
+                        <td data-zh="Character.AI、星野、筑梦岛——用户和 AI 角色长期对话，角色有记忆 / 人设 / 关系链。">Character.AI, Xingye, Zhumengdao—long-term conversations with characters that have memory, personas and relationship graphs.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="虚拟偶像直播">Virtual Idol Livestreams</td>
+                        <td data-zh="AI 驱动虚拟主播实时互动、唱歌、跳舞，24 小时不停播。">AI drives virtual streamers to interact, sing and dance live 24/7.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="AI 社交匹配">AI Social Matching</td>
+                        <td data-zh="分析兴趣 / 聊天风格 → 推荐聊伴（Tinder 式升级）。">Analyzes interests and chat styles → recommends companions (an upgraded Tinder).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="数字分身">Digital Doubles</td>
+                        <td data-zh="用户上传照片 / 视频 → 生成自己的数字人，用于短视频 / 直播。">Users upload photos/videos → personal digital human for short videos and livestreams.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="AI 剧本杀 / 狼人杀">AI Murder Mystery / Werewolf</td>
+                        <td data-zh="AI 扮演玩家，随时开局，难度可调。">AI plays participants, starts games on demand and adjusts difficulty.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="规模数据">Scale</strong>
+            <p data-zh="Character.AI 月活千万级；国内星野 / 筑梦岛日活百万级。">
+                Character.AI has tens of millions of monthly actives; Xingye/Zhumengdao reach millions of daily actives domestically.
+            </p>
+        </div>
+    </section>
+
+    <!-- 五、互动叙事与沉浸式体验 -->
+    <section>
+        <h2 data-zh="五、互动叙事与沉浸式体验">5. Interactive Narrative &amp; Immersive Experience</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">📖</span>
+                <h3 data-zh="AI Dungeon">AI Dungeon</h3>
+                <p data-zh="文字冒险游戏，玩家输入任意行动，AI 实时生成剧情（GPT 驱动）。">
+                    Text adventure where players input any action and AI generates the plot in real time (GPT-driven).
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🕵️</span>
+                <h3 data-zh="AI 剧本杀 / 密室">AI Murder Mystery / Escape Rooms</h3>
+                <p data-zh="NPC 由 AI 扮演，玩家自由对话推进剧情，不再走固定脚本。">
+                    AI plays NPCs; players advance the plot through free conversation instead of fixed scripts.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🥽</span>
+                <h3 data-zh="VR / AR + AI">VR / AR + AI</h3>
+                <p data-zh="AI 生成虚拟世界内容，玩家探索；AI 实时调整难度 / 剧情。">
+                    AI generates virtual world content for players to explore and adjusts difficulty/plot in real time.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🌙</span>
+                <h3 data-zh="AI 讲故事">AI Storytelling</h3>
+                <p data-zh="儿童睡前故事个性化生成（角色用孩子名字、场景按喜好定制）。">
+                    Personalized bedtime stories for children (characters named after the child, scenes tailored to preferences).
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 六、UGC 与创作工具 -->
+    <section>
+        <h2 data-zh="六、UGC 与创作工具（降低创作门槛）">6. UGC &amp; Creation Tools</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="工具类型">Tool Type</th>
+                        <th data-zh="代表">Representative</th>
+                        <th data-zh="作用">Purpose</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="AI 视频生成">AI Video Generation</td>
+                        <td>Sora, 可灵, 即梦, Runway</td>
+                        <td data-zh="文生视频 / 图生视频">Text-to-video / image-to-video</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="AI 图片生成">AI Image Generation</td>
+                        <td>Midjourney, SD, 即梦</td>
+                        <td data-zh="文生图 / 风格迁移">Text-to-image / style transfer</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="AI 剪辑">AI Editing</td>
+                        <td>剪映 AI, Adobe Premiere AI</td>
+                        <td data-zh="自动粗剪 / 字幕 / 调色">Auto rough cut / subtitles / color grading</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="AI 直播">AI Livestreaming</td>
+                        <td data-zh="数字人直播（24 小时无人直播）">Digital human livestreaming (24/7 unattended)</td>
+                        <td data-zh="电商 / 娱乐直播降本">Cost reduction for e-commerce/entertainment live</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="AI 表情包 / 贴纸">AI Stickers / Memes</td>
+                        <td data-zh="上传照片 → 生成动态表情">Upload photo → dynamic stickers</td>
+                        <td data-zh="社交传播">Social sharing</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="核心逻辑">Core Logic</strong>
+            <p data-zh="把“创作”从专业技能变成“表达意图”——和前面“人机协作”的意图级协作完全同构。">
+                Turn "creation" from a specialized skill into "expressing intent"—isomorphic to intent-level collaboration in Human-AI Collaboration.
+            </p>
+        </div>
+    </section>
+
+    <!-- 七、线下沉浸娱乐 -->
+    <section>
+        <h2 data-zh="七、线下沉浸娱乐">7. Offline Immersive Entertainment</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">💡</span>
+                <h3 data-zh="AI 灯光秀">AI Light Shows</h3>
+                <p data-zh="根据音乐 / 人群情绪实时调整灯光 / 激光。">
+                    Adjusts lights and lasers in real time based on music and crowd mood.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🎢</span>
+                <h3 data-zh="AI 主题乐园">AI Theme Parks</h3>
+                <p data-zh="NPC 由 AI 驱动，游客自由互动（迪士尼专利）。">
+                    AI-driven NPCs interact freely with guests (Disney patents).
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🔐</span>
+                <h3 data-zh="AI 密室逃脱">AI Escape Rooms</h3>
+                <p data-zh="环境感知玩家行为，动态调整剧情 / 机关。">
+                    Senses player behavior and dynamically adjusts plot and mechanisms.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🎤</span>
+                <h3 data-zh="AI 演唱会">AI Concerts</h3>
+                <p data-zh="虚拟歌手全息演唱会（初音 / 星瞳），AI 实时生成视觉效果。">
+                    Holographic virtual singer concerts (Miku/Xingtong) with real-time AI visuals.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 八、与整条脉络的咬合 -->
+    <section>
+        <h2 data-zh="八、与整条脉络的咬合">8. Thread into the Knowledge Map</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="前序层">Layer</th>
+                        <th data-zh="娱乐里的影子">In Entertainment</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="multimodal.html" data-zh="多模态 AI">Multimodal AI</a></td>
+                        <td data-zh="文生视频 / 图生视频 / 音频生成 / 语音克隆，全靠跨模态。">Text-to-video, image-to-video, audio generation and voice cloning all rely on cross-modality.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="agents.html" data-zh="AI 代理">AI Agents</a></td>
+                        <td data-zh="NPC Agent、剧本杀 DM Agent、虚拟偶像 Agent、创作 Agent。">NPC Agents, murder-mystery DM Agents, virtual idol Agents and creation Agents.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="collaboration.html" data-zh="人机协作">Human-AI Collaboration</a></td>
+                        <td data-zh="人定创意方向，AI 发散 + 执行，人精修定稿。">Humans set creative direction; AI expands and executes; humans refine and finalize.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="governance.html" data-zh="治理与安全">Governance &amp; Safety</a></td>
+                        <td data-zh="版权争议（训练数据权属、AI 生成内容版权）、深度伪造（换脸 / 声音克隆）、成瘾治理（AI 陪伴过度依赖）。">Copyright disputes, deepfakes (face/voice cloning) and addiction governance (over-reliance on AI companions).</td>
+                    </tr>
+                    <tr>
+                        <td><a href="edge.html" data-zh="边缘 AI">Edge AI</a></td>
+                        <td data-zh="端侧实时风格迁移、本地 AI 修图 / 剪辑、游戏端侧 AI NPC。">On-device real-time style transfer, local AI photo/video editing and on-device game NPCs.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="green.html" data-zh="绿色 AI">Green AI</a></td>
+                        <td data-zh="视频生成是能耗黑洞（1 小时视频 ~10 kWh），需要蒸馏 / 量化 / 小模型。">Video generation is an energy black hole (~10 kWh per hour), requiring distillation, quantization and small models.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="quantum.html" data-zh="AI 与量子">AI &amp; Quantum</a></td>
+                        <td data-zh="远期：游戏 AI 路径规划 / QUBO（接 QART 层）。">Long-term: game AI path planning / QUBO (linking to QART).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 九、娱乐 AI 的特殊性 -->
+    <section>
+        <h2 data-zh="九、娱乐 AI 的特殊性（最不设限也最容易翻车）">9. What Makes Entertainment AI Special</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="矛盾">Contradiction</th>
+                        <th data-zh="说明">Explanation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="版权灰色地带">Copyright Gray Zone</td>
+                        <td data-zh="AI 训练用了谁的作品？AI 翻唱算不算侵权？全球法律还在撕。">Whose works were used in training? Is AI cover singing infringement? Global law is still fighting over it.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="深度伪造滥用">Deepfake Misuse</td>
+                        <td data-zh="换脸 / 声音克隆 → 诈骗 / 色情 / 政治操纵，治理难度极高。">Face swaps and voice cloning → fraud, pornography and political manipulation; extremely hard to govern.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="成瘾性">Addiction</td>
+                        <td data-zh="AI 陪伴太懂你 → 青少年过度依赖 → 社交能力退化，各国开始立法限制。">AI companions understand you too well → teen over-reliance → social skill degradation; countries begin legislating limits.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="审美同质化">Aesthetic Homogenization</td>
+                        <td data-zh="大家都用同一套模型 → 产出越来越像，失去独特性。">Everyone uses the same models → outputs converge and lose uniqueness.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="虚假信息">Misinformation</td>
+                        <td data-zh="AI 生成假视频 / 假新闻，娱乐化包装后传播力极强。">AI-generated fake videos/news wrapped in entertainment spread extremely fast.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="创作者失业">Creator Displacement</td>
+                        <td data-zh="原画 / 配音 / 剪辑等基础岗位被压缩，需要往上游走（创意 / 叙事 / 品味）。">Entry roles like concept art, voice acting and editing are compressed; creators must move upstream to ideas, narrative and taste.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="一句话收束">Closing Thought</strong>
+            <p data-zh="娱乐 AI 越会“讨好你”，越需要制度与个人自律来防止沉迷、伪造与版权失序；技术提供无限内容，但判断什么值得看、值得做，仍然只能靠人。">
+                The more entertainment AI pleases you, the more institutional and personal discipline is needed to prevent addiction, forgery and copyright chaos. Technology offers infinite content, but deciding what is worth watching and making still rests with humans.
+            </p>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="applications.html">
+                <span class="emoji">🗂️</span>
+                <h3 data-zh="全部应用">All Applications</h3>
+                <p data-zh="返回十二个领域总览。">Back to the overview.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="app-creativity.html">
+                <span class="emoji">🎨</span>
+                <h3 data-zh="创意设计">Creativity</h3>
+                <p data-zh="生成式内容生产的工具与工作流。">Tools and workflows for generative content.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="agents.html">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="AI 代理">AI Agents</h3>
+                <p data-zh="互动 NPC 与虚拟主播背后的 Agent 机制。">Agent mechanisms behind interactive NPCs and virtual streamers.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="governance.html">
+                <span class="emoji">🛡️</span>
+                <h3 data-zh="治理与安全">Governance &amp; Safety</h3>
+                <p data-zh="版权、深度伪造与成瘾治理边界。">Boundaries for copyright, deepfakes and addiction governance.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

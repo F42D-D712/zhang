@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking &amp; FinTech AI | 金融科技人工智能</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" class="active" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="models.html" data-zh="模型选型">Models</a>
+            <a href="future.html" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">APPLICATION · 05 · BANKING &amp; FINTECH</span>
+    <h1 data-zh="金融科技">Banking &amp; FinTech</h1>
+    <p data-zh="覆盖银行信贷风控反洗钱、证券资管投研 Agent、保险核保理赔、支付身份、监管科技与中后台运营：金融 AI 的核心不是“更快”，而是“错误成本不对称”下的可解释、可审计与人工终审。">
+        Covering banking credit/risk/AML, securities &amp; asset management Agents, insurance underwriting/claims, payments &amp; identity, RegTech and back-office operations: financial AI is not merely about speed, but explainability, auditability and human sign-off under asymmetric error costs.
+    </p>
+</section>
+
+<main>
+    <!-- 概览与指标 -->
+    <section>
+        <h2 data-zh="领域概述">Overview</h2>
+        <p data-zh="金融是高价值、高风险、强监管、低延迟的场景。AI 在客服、文档、中后台可以大胆提效；但在信贷授信、投顾、交易和反洗钱等核心链路，必须叠加事实校验、可解释性与人工终审。">
+            Finance is high-value, high-risk, heavily regulated and latency-sensitive. AI can aggressively boost efficiency in support, documents and back office; in credit underwriting, advisory, trading and AML core paths, it must be combined with fact verification, explainability and human final sign-off.
+        </p>
+
+        <div class="stats">
+            <div class="stat">
+                <strong>310</strong>
+                <span data-zh="网商银行“3 分钟申、1 秒到、0 人工”">MYbank: 3-min apply, 1-sec credit, 0 manual</span>
+            </div>
+            <div class="stat">
+                <strong>万亿+</strong>
+                <span data-zh="工行审贷助手辅助审批金额">ICBC loan assistant approval volume</span>
+            </div>
+            <div class="stat">
+                <strong>4.2 天</strong>
+                <span data-zh="债券违约提前预警时间">Bond default early warning lead time</span>
+            </div>
+            <div class="stat">
+                <strong>80%</strong>
+                <span data-zh="平安 AI 坐席占比">Ping An AI agent share</span>
+            </div>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="核心定位">Core Position</strong>
+            <p data-zh="金融 AI 不是通用聊天机器人的简单套壳：核心授信与交易链路必须满足可解释、低延迟、数据不出域与全周期审计。">
+                Financial AI is not a thin wrapper over general chatbots: core credit and trading paths must satisfy explainability, low latency, data residency and full-lifecycle audit.
+            </p>
+        </div>
+    </section>
+
+    <!-- 一、银行 -->
+    <section>
+        <h2 data-zh="一、银行：信贷、风控、反洗钱最成熟">1. Banking: Credit, Risk &amp; AML (Most Mature)</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="场景">Scenario</th>
+                        <th data-zh="AI 应用与代表进展">AI Application &amp; Progress</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="智能信贷">Smart Credit</td>
+                        <td data-zh="多源数据（开票 / 流水 / 税务 / 供应链 / 设备行为）做小微秒批；网商“310”（3 分钟申、1 秒到、0 人工）是标杆；工行审贷助手辅助审批金额超万亿。">Multi-source data (invoices, cash flow, tax, supply chain, device behavior) enables instant SME credit; MYbank's "310" (3-min apply, 1-sec approval, 0 manual) is a benchmark; ICBC's loan assistant supports over ¥1 trillion in approvals.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="反欺诈">Anti-Fraud</td>
+                        <td data-zh="图神经网络 + 行为序列实时判异常，毫秒级拦截；蚂蚁消金场景化提额不良率低 20%。">GNN + behavioral sequences detect anomalies in real time with millisecond interception; Ant Consumer Finance's contextual limit increases reduce NPL by 20%.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="反洗钱（AML）">AML</td>
+                        <td data-zh="富国“反洗钱专家团 Agent”多角色协同出报告；浙商银行优化可疑交易监测模型。">Wells Fargo's AML expert-agent team collaborates across roles to generate reports; Zheshang Bank optimizes suspicious transaction monitoring models.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="客服 / 数字员工">Support &amp; Digital Staff</td>
+                        <td data-zh="工行“工小财”累计服务 2200 万+ 次；平安 2025 年 23 万员工使用内部智能体平台，AI 坐席占比 80%。">ICBC's "GongXiaoCai" served 22M+ times; Ping An has 230k employees on internal agent platforms in 2025, with AI agents accounting for 80% of seats.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 二、证券与资管 -->
+    <section>
+        <h2 data-zh="二、证券与资管：投研 Agent 化最猛">2. Securities &amp; Asset Management: Agent-Driven Research</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">📊</span>
+                <h3 data-zh="智能投研">Smart Research</h3>
+                <p data-zh="中欧“行业景气度 Agent”覆盖近 300 细分行业，全行业看板 2 小时刷新；东方证券“繁微”用户 3.5 万+；招商“小研 Work”把研究拆成可调用技能模块。">
+                    China Europe's industry-cycle Agent covers nearly 300 sub-sectors with a 2-hour dashboard refresh; Orient Securities' "Fanwei" has 35k+ users; CMS's "XiaoYan Work" breaks research into callable skill modules.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🧭</span>
+                <h3 data-zh="智能投顾">Robo-Advisory</h3>
+                <p data-zh="九方“AI 灵犀”做盘前—盘中—盘后全周期多智能体；国泰海通君弘智投月留存 &gt;90%。">
+                    Jiufang's "AI Lingxi" runs full-cycle pre-market, intraday and post-market multi-agents; Guotai Haitong's Junhong smart advisory retains &gt;90% monthly.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">⚡</span>
+                <h3 data-zh="量化 / 算法交易">Quant / Algo Trading</h3>
+                <p data-zh="LLM 读新闻财报做情绪因子，强化学习做订单执行降滑点；中信建投“信谛听”用自然语言生成策略 + 回测。">
+                    LLMs extract sentiment factors from news/earnings while RL optimizes order execution to cut slippage; CSC's "XinDiTing" turns natural language into strategies and backtests.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🛡️</span>
+                <h3 data-zh="合规风控">Compliance &amp; Risk</h3>
+                <p data-zh="长江“江豚引擎”扫 12.6 万份公告 / 舆情，债券违约前均提前 4.2 天预警，二季度拦 3 单避损 8.4 亿；中金 AI 巡检识别 37 类异常交易。">
+                    Changjiang's "Finless Porpoise Engine" scans 126k filings and sentiment items, warning 4.2 days before bond defaults and blocking 3 deals in Q2 to avoid ¥840M losses; CICC AI inspection detects 37 types of abnormal trades.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 三、保险 -->
+    <section>
+        <h2 data-zh="三、保险：核保理赔 + 代理人赋能">3. Insurance: Underwriting, Claims &amp; Agent Enablement</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">📝</span>
+                <h3 data-zh="智能核保 / 理赔">Smart Underwriting / Claims</h3>
+                <p data-zh="安联 Project Nemo 小额理赔压到 1 天内；极融“声纹 + 大模型”双轨风控，虚假凭证识别 100%，质检覆盖 3%→10%。">
+                    Allianz Project Nemo cuts small claims to within 1 day; Jirong's "voiceprint + LLM" dual-track risk control achieves 100% fake-document detection and raises QA coverage from 3% to 10%.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="代理人副驾">Agent Copilot</h3>
+                <p data-zh="腾讯 WorkBuddy 金融版 80+ 专家技能；众安信科 1200+ 智能体、50+ 超级助理，毛利从 13.7% 拉到 37%。">
+                    Tencent WorkBuddy Finance offers 80+ expert skills; ZhongAn Tech runs 1,200+ agents and 50+ super assistants, lifting gross margin from 13.7% to 37%.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🚗</span>
+                <h3 data-zh="反欺诈">Anti-Fraud</h3>
+                <p data-zh="车险人伤、健康险病历图文交叉核验。">
+                    Cross-verification of auto injury claims and health insurance medical records/imaging.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 四、支付与身份 -->
+    <section>
+        <h2 data-zh="四、支付与身份">4. Payments &amp; Identity</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🖐️</span>
+                <h3 data-zh="生物识别 + 视觉">Biometrics &amp; Vision</h3>
+                <p data-zh="刷掌、远场声纹、活体检测；支付链路实时风控（Visa 日析 5 亿笔）。">
+                    Palm payments, far-field voiceprints and liveness detection; real-time payment risk control (Visa analyzes 500M transactions daily).
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🌐</span>
+                <h3 data-zh="跨境支付">Cross-Border Payments</h3>
+                <p data-zh="AI 做制裁名单模糊匹配、贸易背景单证（提单 / 发票 / 物流）交叉核验。">
+                    AI performs fuzzy sanctions-list matching and cross-checks trade documents (bills of lading, invoices, logistics).
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 五、监管科技 -->
+    <section>
+        <h2 data-zh="五、监管科技（RegTech）——治理安全层的金融镜像">5. RegTech: Finance Mirror of Governance &amp; Safety</h2>
+
+        <p data-zh="央行 / 金监总局已把 AI 金融应用纳入“分类分级 + 谁使用谁负责 + 模型全周期管理”：">
+            The PBOC and NFRA have placed AI financial applications under tiered classification, user accountability and full-lifecycle model governance:
+        </p>
+
+        <div class="paradigm-stack">
+            <div class="paradigm-item">
+                <strong data-zh="2025-12《银行业保险业数字金融高质量发展实施方案》">2025-12 Implementation Plan for High-Quality Digital Finance in Banking &amp; Insurance</strong>
+                <p data-zh="明确数字金融与 AI 应用的推进路径与治理要求。">Sets the roadmap and governance requirements for digital finance and AI adoption.</p>
+            </div>
+            <div class="paradigm-item">
+                <strong data-zh="2026-06《关于银行业保险业人工智能安全开发应用的指导意见》">2026-06 Guidance on Safe AI Development &amp; Application in Banking &amp; Insurance</strong>
+                <p data-zh="强调安全开发、风险隔离、人工干预与全周期管理。">Emphasizes safe development, risk isolation, human intervention and lifecycle management.</p>
+            </div>
+            <div class="paradigm-item fourth">
+                <strong data-zh="监管侧自己也在用 AI">Regulators Also Use AI</strong>
+                <p data-zh="穿透式监管、非法金融活动早预警、非现场检查智能化。">Penetrating supervision, early warning of illegal financial activities and intelligent off-site inspections.</p>
+            </div>
+        </div>
+
+        <h3 class="sub-title" data-zh="硬约束">Hard Constraints</h3>
+        <ul class="feature-list">
+            <li><strong data-zh="数据分类分级：">Data Classification:</strong> <span data-zh="不同敏感级别对应不同存储、调用与出境规则。">Different sensitivity tiers map to distinct storage, access and cross-border rules.</span></li>
+            <li><strong data-zh="防模型漂移：">Model Drift Prevention:</strong> <span data-zh="持续监控分布变化与效果衰减，触发重训或下线。">Continuously monitor distribution shifts and performance decay to trigger retraining or retirement.</span></li>
+            <li><strong data-zh="抗攻击评估：">Adversarial Evaluation:</strong> <span data-zh="针对提示注入、数据投毒与对抗样本做专项测试。">Dedicated testing against prompt injection, data poisoning and adversarial samples.</span></li>
+            <li><strong data-zh="重要节点人工干预机制：">Human Intervention at Key Nodes:</strong> <span data-zh="高风险授信、大额交易与异常处置必须保留人工终审。">High-risk credit, large transactions and anomaly handling must retain human final review.</span></li>
+            <li><strong data-zh="防算法歧视：">Anti-Discrimination:</strong> <span data-zh="审查特征与结果公平性，避免对特定群体的系统性排斥。">Audit features and outcomes for fairness to avoid systematic exclusion of groups.</span></li>
+        </ul>
+    </section>
+
+    <!-- 六、中后台运营 -->
+    <section>
+        <h2 data-zh="六、中后台运营">6. Middle &amp; Back-Office Operations</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">📄</span>
+                <h3 data-zh="RPA + 文档 AI">RPA + Document AI</h3>
+                <p data-zh="对账、报表、印鉴校核、合同抽取、投行尽调（摩根 COIN 类把错误率 3%→0.01%）。">
+                    Reconciliation, reporting, seal verification, contract extraction and investment banking due diligence (JPMorgan COIN-style systems cut error rates from 3% to 0.01%).
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🛠️</span>
+                <h3 data-zh="IT 运维">IT Operations</h3>
+                <p data-zh="代码生成、自动测试、故障诊断（接边缘 AI / 绿色 AI 里的 MLOps 层）。">
+                    Code generation, automated testing and fault diagnosis (connecting to the MLOps layer in Edge AI / Green AI).
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 七、与整条脉络的咬合 -->
+    <section>
+        <h2 data-zh="七、与整条脉络的咬合">7. Thread into the Knowledge Map</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="前序层">Layer</th>
+                        <th data-zh="金融里的影子">In Finance</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="multimodal.html" data-zh="多模态 AI">Multimodal AI</a></td>
+                        <td data-zh="财报图表 + 录音 + 卫星图 + 舆情文本联合建模。">Joint modeling of earnings charts, call recordings, satellite imagery and sentiment text.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="agents.html" data-zh="AI 代理">AI Agents</a></td>
+                        <td data-zh="投研 Agent 团、反洗钱专家团、投顾全周期智能体。">Research agent teams, AML expert teams and full-cycle advisory agents.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="collaboration.html" data-zh="人机协作">Human-AI Collaboration</a></td>
+                        <td data-zh="招商国际明确“AI 出稿，持牌分析师签字担责”。">CMB International explicitly states: "AI drafts, licensed analysts sign and bear responsibility."</td>
+                    </tr>
+                    <tr>
+                        <td><a href="governance.html" data-zh="治理与安全">Governance &amp; Safety</a></td>
+                        <td data-zh="谁使用谁负责、模型漂移监控、人工干预节点、可解释性。">User accountability, model drift monitoring, human intervention nodes and explainability.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="edge.html" data-zh="边缘 AI">Edge AI</a></td>
+                        <td data-zh="柜台 / ATM / 网点盒子跑活体 + 声纹本地推理。">Branch counters, ATMs and outlet boxes run local liveness and voiceprint inference.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="green.html" data-zh="绿色 AI">Green AI</a></td>
+                        <td data-zh="量化超算中心（长江 2.3 亿亿次/秒）能耗账要算。">Energy accounting for quant supercomputing centers (Changjiang at 230 PFLOPS).</td>
+                    </tr>
+                    <tr>
+                        <td><a href="quantum.html" data-zh="AI 与量子">AI &amp; Quantum</a></td>
+                        <td data-zh="远期：组合优化 / QUBO、蒙特卡洛加速（接 QART 层）。">Long-term: portfolio optimization / QUBO and Monte Carlo acceleration (linking to QART).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 八、金融 AI 的特殊性 -->
+    <section>
+        <h2 data-zh="八、金融 AI 的特殊性（别拿通用 AI 逻辑套）">8. What Makes Financial AI Special</h2>
+
+        <ul class="feature-list">
+            <li>
+                <strong data-zh="错误成本不对称：">Asymmetric Error Costs:</strong>
+                <span data-zh="客服答错是体验问题，投顾 / 信贷答错是合规 + 赔付问题 → 必须 RAG 事实校验 + 人工终审。">A wrong support answer hurts experience; a wrong advisory or credit answer creates compliance and payout liability → requires RAG fact verification + human final review.</span>
+            </li>
+            <li>
+                <strong data-zh="可解释性硬要求：">Hard Explainability Requirements:</strong>
+                <span data-zh="SHAP、规则透明、审计日志，黑箱模型进不了核心授信。">SHAP values, transparent rules and audit logs; black-box models cannot enter core credit underwriting.</span>
+            </li>
+            <li>
+                <strong data-zh="低延迟：">Low Latency:</strong>
+                <span data-zh="反欺诈 / 算法交易毫秒级，推理要量化 + 边缘化。">Anti-fraud and algo trading need millisecond response, requiring quantization and edge deployment.</span>
+            </li>
+            <li>
+                <strong data-zh="数据不出域：">Data Residency:</strong>
+                <span data-zh="联邦学习 + 隐私计算破数据孤岛（微众、网商都在用）。">Federated learning + privacy computing break data silos (used by WeBank and MYbank).</span>
+            </li>
+            <li>
+                <strong data-zh="幻觉 = 系统性风险：">Hallucination = Systemic Risk:</strong>
+                <span data-zh="Agent 自主下单若被提示注入误导，风险传导比传统金融快一个量级。">If an autonomous trading Agent is misled by prompt injection, risk propagates an order of magnitude faster than in traditional finance.</span>
+            </li>
+        </ul>
+
+        <div class="callout warn">
+            <strong data-zh="一句话收束">Closing Thought</strong>
+            <p data-zh="金融 AI 的底线不是“像人一样会说”，而是“每一笔决策都可解释、可追溯、可追责”。AI 可以负责出稿与初筛，但持牌机构与专业人员必须承担最终签字与合规责任。">
+                The bottom line for financial AI is not "talking like a human", but "every decision is explainable, traceable and accountable". AI can draft and pre-screen, but licensed institutions and professionals must own final sign-off and compliance responsibility.
+            </p>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="applications.html">
+                <span class="emoji">🗂️</span>
+                <h3 data-zh="全部应用">All Applications</h3>
+                <p data-zh="返回十二个领域总览。">Back to the overview.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="app-legal.html">
+                <span class="emoji">⚖️</span>
+                <h3 data-zh="法律">Legal</h3>
+                <p data-zh="合同与监管文件的进一步延伸。">Further into contracts and regulatory documents.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="governance.html">
+                <span class="emoji">🛡️</span>
+                <h3 data-zh="治理与安全">Governance &amp; Safety</h3>
+                <p data-zh="金融场景的审计、漂移监控与安全边界。">Audit, drift monitoring and security boundaries in finance.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="agents.html">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="AI 代理">AI Agents</h3>
+                <p data-zh="投研 Agent、反洗钱专家团与工具调用权限。">Research agents, AML expert teams and tool-calling permissions.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

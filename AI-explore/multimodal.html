@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimodal AI | 多模态人工智能</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="future.html" class="active" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">FUTURE · DEEP DIVE</span>
+    <h1 data-zh="多模态 AI">Multimodal AI</h1>
+    <p data-zh="能够同时处理、理解和生成多种类型数据的人工智能系统，是人工智能领域的核心发展方向。">
+        AI systems that can simultaneously process, understand and generate multiple types of data—a core direction of artificial intelligence.
+    </p>
+</section>
+
+<main>
+    <!-- 一、定义与模态 -->
+    <section>
+        <h2 data-zh="什么是多模态 AI？">What is Multimodal AI?</h2>
+        <p data-zh="多模态 AI（Multimodal AI）指的是能够同时处理、理解和生成多种类型数据（模态）的人工智能系统。这里的“模态”可以理解为信息的来源或形式。">
+            Multimodal AI refers to AI systems that can simultaneously process, understand and generate multiple types of data (modalities). A "modality" can be understood as the source or form of information.
+        </p>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">📝</span>
+                <h3 data-zh="文本">Text</h3>
+                <p data-zh="文字、代码、文档、对话。">Words, code, documents and conversation.</p>
+            </article>
+            <article class="card">
+                <span class="emoji">🖼️</span>
+                <h3 data-zh="图像">Image</h3>
+                <p data-zh="照片、图表、设计稿、医学影像。">Photos, charts, design drafts and medical imaging.</p>
+            </article>
+            <article class="card">
+                <span class="emoji">🎵</span>
+                <h3 data-zh="音频">Audio</h3>
+                <p data-zh="语音、音乐、环境音。">Speech, music and ambient sound.</p>
+            </article>
+            <article class="card">
+                <span class="emoji">🎬</span>
+                <h3 data-zh="视频">Video</h3>
+                <p data-zh="动态画面与声音的组合。">Dynamic visuals combined with sound.</p>
+            </article>
+            <article class="card">
+                <span class="emoji">📡</span>
+                <h3 data-zh="传感器数据">Sensor Data</h3>
+                <p data-zh="雷达、红外、触觉反馈等。">Radar, infrared, tactile feedback and more.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 二、为什么需要 -->
+    <section>
+        <h2 data-zh="为什么需要多模态 AI？">Why Do We Need Multimodal AI?</h2>
+        <p data-zh="现实世界本身就是多模态的。人类感知世界时，会同时看、听、触摸、阅读，大脑自动将不同感官信息融合理解。">
+            The real world is inherently multimodal. When humans perceive the world, we see, hear, touch and read at the same time, and the brain automatically fuses these sensory inputs.
+        </p>
+        <p data-zh="传统 AI 往往是“单模态”的——比如只能处理文本的模型（早期 NLP 模型）或只能识别图像的模型（早期 CV 模型）。">
+            Traditional AI is often "unimodal"—for example, early NLP models that only process text or early CV models that only recognize images.
+        </p>
+
+        <div class="callout">
+            <strong data-zh="核心目标">Core Goal</strong>
+            <p data-zh="多模态 AI 的目标是让机器像人一样，跨模态地理解世界，从而解决更复杂的任务。">
+                The goal of multimodal AI is to let machines understand the world across modalities like humans do, so they can solve more complex tasks.
+            </p>
+        </div>
+    </section>
+
+    <!-- 单模态 vs 多模态 -->
+    <section>
+        <h2 data-zh="单模态 vs 多模态">Unimodal vs Multimodal</h2>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="对比维度">Dimension</th>
+                        <th data-zh="单模态 AI">Unimodal AI</th>
+                        <th data-zh="多模态 AI">Multimodal AI</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="输入形式">Input</td>
+                        <td data-zh="只接受一种类型，如仅文本或仅图像。">Only one type, such as text only or image only.</td>
+                        <td data-zh="同时接受文本、图像、音频、视频等多种输入。">Accepts text, image, audio, video and more at the same time.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="信息理解">Understanding</td>
+                        <td data-zh="只理解单一模态的语义。">Understands semantics within a single modality.</td>
+                        <td data-zh="把不同模态关联起来，相互补充验证。">Links different modalities and cross-checks them.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="输出能力">Output</td>
+                        <td data-zh="通常输出与输入相同模态的内容。">Usually outputs content in the same modality as input.</td>
+                        <td data-zh="可跨模态输出，如图生文、文生图、文生视频。">Can output across modalities, e.g. image-to-text, text-to-image, text-to-video.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="典型任务">Typical Tasks</td>
+                        <td data-zh="文本分类、图像识别、语音转文字。">Text classification, image recognition, speech-to-text.</td>
+                        <td data-zh="看图问答、视频理解、多模态对话、具身控制。">Visual Q&amp;A, video understanding, multimodal dialogue, embodied control.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="优势">Strength</td>
+                        <td data-zh="结构简单、成本低、易训练。">Simple structure, low cost, easy to train.</td>
+                        <td data-zh="更接近人类感知，能处理复杂真实场景。">Closer to human perception and better at complex real-world scenarios.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 工作流程 -->
+    <section>
+        <h2 data-zh="多模态系统如何工作？">How a Multimodal System Works</h2>
+        <div class="steps">
+            <div class="step">
+                <span class="step-num">1</span>
+                <h3 data-zh="多源输入">Multi-source Input</h3>
+                <p data-zh="同时接收文本、图像、语音、视频或传感器信号。">Receives text, images, speech, video or sensor signals simultaneously.</p>
+            </div>
+            <div class="step">
+                <span class="step-num">2</span>
+                <h3 data-zh="模态编码">Modality Encoding</h3>
+                <p data-zh="不同编码器把各自模态转成特征向量或 token。">Separate encoders turn each modality into feature vectors or tokens.</p>
+            </div>
+            <div class="step">
+                <span class="step-num">3</span>
+                <h3 data-zh="对齐与融合">Alignment &amp; Fusion</h3>
+                <p data-zh="在时间与语义上对齐，并融合为统一表示。">Aligns in time and semantics, then fuses them into a shared representation.</p>
+            </div>
+            <div class="step">
+                <span class="step-num">4</span>
+                <h3 data-zh="推理与决策">Reasoning</h3>
+                <p data-zh="大模型结合多模态上下文进行理解、推理与规划。">A large model reasons and plans using the multimodal context.</p>
+            </div>
+            <div class="step">
+                <span class="step-num">5</span>
+                <h3 data-zh="多形态输出">Multi-form Output</h3>
+                <p data-zh="生成文字、图像、语音、视频或动作指令。">Generates text, images, speech, video or action commands.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心能力 -->
+    <section>
+        <h2 data-zh="核心能力">Core Capabilities</h2>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="能力类型">Capability</th>
+                        <th data-zh="说明">Description</th>
+                        <th data-zh="示例">Example</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="跨模态理解">Cross-modal Understanding</td>
+                        <td data-zh="将一种模态的信息与另一种关联起来。">Links information from one modality to another.</td>
+                        <td data-zh="看图说话（图像→文本）、语音转文字（音频→文本）。">Image captioning (image→text), speech-to-text (audio→text).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="跨模态生成">Cross-modal Generation</td>
+                        <td data-zh="根据一种模态生成另一种模态的内容。">Generates content in one modality from another.</td>
+                        <td data-zh="文生图（DALL·E、Midjourney）、文生视频（Sora）、文生音频。">Text-to-image (DALL·E, Midjourney), text-to-video (Sora), text-to-audio.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="多模态推理">Multimodal Reasoning</td>
+                        <td data-zh="结合多种信息源进行逻辑判断。">Performs logical judgment by combining multiple sources.</td>
+                        <td data-zh="医疗诊断中结合 CT 影像 + 病历文本 + 基因数据综合判断。">Medical diagnosis combining CT scans, medical records and genomic data.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="多模态对话">Multimodal Dialogue</td>
+                        <td data-zh="在对话中灵活处理多种输入。">Flexibly handles multiple input types in conversation.</td>
+                        <td data-zh="上传一张冰箱照片，问“这些食材能做什么菜？”。">Upload a fridge photo and ask "What can I cook with these ingredients?".</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 主流技术架构 -->
+    <section>
+        <h2 data-zh="主流技术架构">Main Technical Architectures</h2>
+        <div class="arch-grid">
+            <div class="arch-card">
+                <h3 data-zh="双塔结构">Two-Tower</h3>
+                <div class="arch-diagram">
+                    <div class="arch-row">
+                        <span class="arch-node">Text</span>
+                        <span class="arch-node">Image</span>
+                    </div>
+                    <div class="arch-arrow">↓ 独立编码器</div>
+                    <div class="arch-row">
+                        <span class="arch-node shared">共享向量空间</span>
+                    </div>
+                    <div class="arch-arrow">↓ 相似度匹配</div>
+                    <span class="arch-node result" data-zh="检索结果">Retrieval</span>
+                </div>
+                <p data-zh="分别编码不同模态，再映射到同一向量空间进行匹配。常用于跨模态检索（如用文字搜图片）。">
+                    Encodes different modalities separately, then maps them into a shared vector space for matching. Common in cross-modal retrieval.
+                </p>
+            </div>
+
+            <div class="arch-card">
+                <h3 data-zh="融合结构">Fusion-based</h3>
+                <div class="arch-diagram">
+                    <div class="arch-row">
+                        <span class="arch-node">Text</span>
+                        <span class="arch-node">Vision</span>
+                        <span class="arch-node">Audio</span>
+                    </div>
+                    <div class="arch-arrow">↓ 特征拼接 / 交叉注意力</div>
+                    <div class="arch-row">
+                        <span class="arch-node shared">Transformer</span>
+                    </div>
+                    <div class="arch-arrow">↓</div>
+                    <span class="arch-node result" data-zh="联合表示">Joint Representation</span>
+                </div>
+                <p data-zh="在早期或中期就将不同模态的特征拼接或融合，一起送入 Transformer 等模型。代表：CLIP、Flamingo、GPT-4V。">
+                    Concatenates or fuses features early or mid-way, then feeds them into models like Transformers. Examples: CLIP, Flamingo, GPT-4V.
+                </p>
+            </div>
+
+            <div class="arch-card">
+                <h3 data-zh="统一建模">Unified Model</h3>
+                <div class="arch-diagram">
+                    <div class="arch-row">
+                        <span class="arch-node">Text tokens</span>
+                        <span class="arch-node">Image tokens</span>
+                        <span class="arch-node">Audio tokens</span>
+                    </div>
+                    <div class="arch-arrow">↓ 统一 Token 序列</div>
+                    <div class="arch-row">
+                        <span class="arch-node shared">单一多模态大模型</span>
+                    </div>
+                    <div class="arch-arrow">↓ 任意模态输出</div>
+                    <span class="arch-node result" data-zh="文本 / 图像 / 语音 / 视频">Text / Image / Audio / Video</span>
+                </div>
+                <p data-zh="将所有模态统一表示为 token 序列，用同一个大模型处理。代表：Gemini 1.5、GPT-4o。">
+                    Represents all modalities as token sequences and processes them with a single large model. Examples: Gemini 1.5, GPT-4o.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 代表模型演进 -->
+    <section>
+        <h2 data-zh="代表性多模态模型">Representative Multimodal Models</h2>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="年份">Year</th>
+                        <th data-zh="模型">Model</th>
+                        <th data-zh="机构">Organization</th>
+                        <th data-zh="特点">Highlights</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2021</td>
+                        <td>CLIP</td>
+                        <td>OpenAI</td>
+                        <td data-zh="图文对比学习，建立文本与图像的共享向量空间。">Contrastive image-text learning that builds a shared vector space for text and images.</td>
+                    </tr>
+                    <tr>
+                        <td>2022</td>
+                        <td>Flamingo</td>
+                        <td>DeepMind</td>
+                        <td data-zh="少样本多模态理解，支持图文交错输入。">Few-shot multimodal understanding with interleaved image and text input.</td>
+                    </tr>
+                    <tr>
+                        <td>2023</td>
+                        <td>GPT-4V</td>
+                        <td>OpenAI</td>
+                        <td data-zh="强大的视觉理解与多模态对话能力。">Strong visual understanding and multimodal dialogue.</td>
+                    </tr>
+                    <tr>
+                        <td>2024</td>
+                        <td>Sora</td>
+                        <td>OpenAI</td>
+                        <td data-zh="文生视频，生成较长且连贯的动态画面。">Text-to-video generation with longer, coherent dynamic scenes.</td>
+                    </tr>
+                    <tr>
+                        <td>2024</td>
+                        <td>Gemini 1.5 Pro</td>
+                        <td>Google DeepMind</td>
+                        <td data-zh="超长上下文，原生多模态统一处理。">Very long context with native multimodal processing.</td>
+                    </tr>
+                    <tr>
+                        <td>2024</td>
+                        <td>GPT-4o</td>
+                        <td>OpenAI</td>
+                        <td data-zh="端到端实时语音、视觉与文本交互。">End-to-end real-time voice, vision and text interaction.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- ===== 模态转换实验室（已扩展具体应用方向） ===== -->
+    <section>
+        <h2 data-zh="模态转换实验室">Modality Lab</h2>
+        <p data-zh="选择输入模态和输出模态，查看对应的具体应用方向、典型场景与代表模型。">
+            Pick an input modality and an output modality to see specific application directions, typical scenarios and representative models.
+        </p>
+
+        <div class="lab-box">
+            <div class="lab-controls">
+                <label>
+                    <span data-zh="输入模态">Input</span>
+                    <select id="lab-in">
+                        <option value="text" data-zh="文本">Text</option>
+                        <option value="image" data-zh="图像">Image</option>
+                        <option value="audio" data-zh="音频">Audio</option>
+                        <option value="video" data-zh="视频">Video</option>
+                        <option value="sensor" data-zh="传感器">Sensor</option>
+                    </select>
+                </label>
+
+                <label>
+                    <span data-zh="输出模态">Output</span>
+                    <select id="lab-out">
+                        <option value="text" data-zh="文本">Text</option>
+                        <option value="image" data-zh="图像">Image</option>
+                        <option value="audio" data-zh="音频">Audio</option>
+                        <option value="video" data-zh="视频">Video</option>
+                        <option value="action" data-zh="动作/控制">Action / Control</option>
+                    </select>
+                </label>
+            </div>
+
+            <div class="lab-result" id="lab-result"></div>
+        </div>
+    </section>
+
+    <!-- 典型应用场景 -->
+    <section>
+        <h2 data-zh="典型应用场景">Typical Application Scenarios</h2>
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="智能助手">Smart Assistants</h3>
+                <p data-zh="同时看懂屏幕、听懂语音、理解文档，成为真正的“个人 AI 助理”。">
+                    Understands the screen, hears speech and reads documents at the same time.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🚗</span>
+                <h3 data-zh="自动驾驶">Autonomous Driving</h3>
+                <p data-zh="融合摄像头、激光雷达、毫米波雷达、高精地图数据。">
+                    Fuses cameras, LiDAR, millimeter-wave radar and high-precision map data.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🏥</span>
+                <h3 data-zh="医疗健康">Healthcare</h3>
+                <p data-zh="结合医学影像、电子病历、基因组学进行辅助诊断。">
+                    Combines medical imaging, electronic medical records and genomics for assisted diagnosis.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🎨</span>
+                <h3 data-zh="内容创作">Content Creation</h3>
+                <p data-zh="一句话生成带画面、配音、字幕的短视频。">
+                    Generates short videos with visuals, voiceover and subtitles from a single sentence.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🏭</span>
+                <h3 data-zh="工业质检">Industrial Inspection</h3>
+                <p data-zh="同时分析产品图像 + 传感器振动数据 + 温度数据，检测异常。">
+                    Analyzes product images, sensor vibration data and temperature data together.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🦾</span>
+                <h3 data-zh="机器人">Robotics</h3>
+                <p data-zh="视觉 + 触觉 + 语音 + 环境感知，实现更自然的人机交互。">
+                    Vision, touch, speech and environmental perception for natural interaction.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 当前挑战 -->
+    <section>
+        <h2 data-zh="当前挑战">Current Challenges</h2>
+        <ul class="feature-list">
+            <li>
+                <strong data-zh="数据对齐：">Data Alignment:</strong>
+                <span data-zh="不同模态的数据在时间、语义上如何精确对齐（如视频中某帧画面对应哪段语音）。">
+                    How to precisely align data from different modalities in time and semantics.
+                </span>
+            </li>
+            <li>
+                <strong data-zh="模态冲突：">Modality Conflict:</strong>
+                <span data-zh="当不同模态传递矛盾信息时，模型如何判断和取舍。">
+                    How the model judges and decides when modalities convey contradictory information.
+                </span>
+            </li>
+            <li>
+                <strong data-zh="计算成本：">Computing Cost:</strong>
+                <span data-zh="多模态模型参数量和训练数据量巨大，推理成本高。">
+                    Huge parameter counts and training data lead to high inference costs.
+                </span>
+            </li>
+            <li>
+                <strong data-zh="幻觉问题：">Hallucination:</strong>
+                <span data-zh="跨模态生成时更容易产生“一本正经胡说八道”的情况。">
+                    Cross-modal generation is more prone to confident but fabricated outputs.
+                </span>
+            </li>
+            <li>
+                <strong data-zh="评估困难：">Evaluation Difficulty:</strong>
+                <span data-zh="如何客观评价一个多模态系统的综合能力。">
+                    How to objectively evaluate the overall capability of a multimodal system.
+                </span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 发展趋势 -->
+    <section>
+        <h2 data-zh="发展趋势">Development Trends</h2>
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🧬</span>
+                <h3 data-zh="原生多模态">Native Multimodality</h3>
+                <p data-zh="从“拼接”走向“原生多模态”：从预训练阶段就统一学习所有模态。">
+                    Moving from stitching to native multimodality: learning all modalities together from pretraining.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">⚡</span>
+                <h3 data-zh="实时多模态交互">Real-time Interaction</h3>
+                <p data-zh="端到端的低延迟语音 + 视觉 + 文本对话。">
+                    End-to-end low-latency speech, vision and text conversation.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🦿</span>
+                <h3 data-zh="具身智能">Embodied AI</h3>
+                <p data-zh="多模态 AI 与物理世界结合，让机器人真正“感知-思考-行动”。">
+                    Combining multimodal AI with the physical world so robots can perceive, think and act.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🛠️</span>
+                <h3 data-zh="多模态 Agent">Multimodal Agents</h3>
+                <p data-zh="能自主调用工具、浏览网页、操作软件的 AI 助手。">
+                    AI assistants that call tools, browse the web and operate software.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="future.html">
+                <span class="emoji">🔮</span>
+                <h3 data-zh="未来展望">Future</h3>
+                <p data-zh="回到未来展望，查看其他趋势。">Return to Future and explore other trends.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="about.html">
+                <span class="emoji">🧠</span>
+                <h3 data-zh="认识 AI">About AI</h3>
+                <p data-zh="复习机器学习、NLP 与计算机视觉基础。">Review the basics of ML, NLP and computer vision.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="quiz.html">
+                <span class="emoji">🎯</span>
+                <h3 data-zh="知识测试">Quiz</h3>
+                <p data-zh="用测验检验你对多模态 AI 的理解。">Test your understanding of multimodal AI.</p>
+                <span class="more" data-zh="测试 →">Test →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+
+<script>
+(function () {
+    const labIn = document.getElementById("lab-in");
+    const labOut = document.getElementById("lab-out");
+    const labResult = document.getElementById("lab-result");
+
+    if (!labIn || !labOut || !labResult) return;
+
+    const tasks = {
+        "text->text": {
+            title: { zh: "文本生成与推理", en: "Text Generation & Reasoning" },
+            apps: {
+                zh: ["对话问答与知识检索", "代码生成与调试", "文章写作、摘要与翻译", "逻辑推理与多步规划"],
+                en: ["Conversational Q&A and knowledge retrieval", "Code generation and debugging", "Article writing, summarization and translation", "Logical reasoning and multi-step planning"]
+            },
+            models: "ChatGPT / Claude / DeepSeek / Gemini"
+        },
+        "text->image": {
+            title: { zh: "文生图（Text-to-Image）", en: "Text-to-Image" },
+            apps: {
+                zh: ["海报、插画与概念设计", "电商主图与产品渲染", "游戏与影视概念图", "风格迁移与图像编辑"],
+                en: ["Posters, illustrations and concept design", "E-commerce visuals and product rendering", "Game and film concept art", "Style transfer and image editing"]
+            },
+            models: "DALL·E 3 / Midjourney / Stable Diffusion / Imagen 3"
+        },
+        "text->audio": {
+            title: { zh: "文生音频 / 语音合成", en: "Text-to-Audio / Speech Synthesis" },
+            apps: {
+                zh: ["有声书与播客配音", "多语言语音播报", "背景音乐与音效生成", "虚拟人语音驱动"],
+                en: ["Audiobook and podcast voiceover", "Multilingual speech broadcasting", "Background music and sound effect generation", "Virtual human voice driving"]
+            },
+            models: "ElevenLabs / Suno / Udio / AudioLDM"
+        },
+        "text->video": {
+            title: { zh: "文生视频（Text-to-Video）", en: "Text-to-Video" },
+            apps: {
+                zh: ["短视频脚本一键成片", "广告创意与分镜预演", "动画与影视预可视化", "教学演示视频生成"],
+                en: ["One-click short video from scripts", "Ad creatives and storyboard previews", "Animation and film pre-visualization", "Instructional demo video generation"]
+            },
+            models: "Sora / Runway Gen-3 / 可灵 / Luma Dream Machine"
+        },
+        "text->action": {
+            title: { zh: "文本指令控制智能体或机器人", en: "Text Instruction to Agent / Robot Control" },
+            apps: {
+                zh: ["Agent 自主操作软件与浏览器", "机器人任务规划与执行", "自动化办公工作流", "智能家居与 IoT 指令控制"],
+                en: ["Agents operating software and browsers autonomously", "Robot task planning and execution", "Automated office workflows", "Smart home and IoT command control"]
+            },
+            models: "Claude Computer Use / OpenAI Operator / AutoGPT / RT-2"
+        },
+
+        "image->text": {
+            title: { zh: "看图说话 / 视觉问答", en: "Image Captioning / Visual Q&A" },
+            apps: {
+                zh: ["图像描述与无障碍朗读", "OCR 文字识别与票据解析", "图表与报表数据解读", "医疗影像辅助报告与缺陷说明"],
+                en: ["Image captioning and accessibility narration", "OCR and receipt/document parsing", "Chart and report interpretation", "Medical imaging assistant reports and defect descriptions"]
+            },
+            models: "GPT-4V / Claude 3.5 Sonnet / Qwen-VL / Gemini 1.5"
+        },
+        "image->image": {
+            title: { zh: "图像编辑与风格迁移", en: "Image Editing & Style Transfer" },
+            apps: {
+                zh: ["局部重绘与物体移除", "超分辨率与老照片修复", "背景替换与电商换装", "风格化与艺术滤镜"],
+                en: ["Inpainting and object removal", "Super-resolution and old photo restoration", "Background replacement and virtual try-on", "Stylization and artistic filters"]
+            },
+            models: "Photoshop Firefly / ControlNet / Real-ESRGAN / Stable Diffusion Inpaint"
+        },
+        "image->audio": {
+            title: { zh: "图像配乐 / 场景音效生成", en: "Image-to-Audio / Scene Sound Generation" },
+            apps: {
+                zh: ["根据画面自动生成环境音效", "图片内容配音与解说", "为视觉无障碍生成听觉描述", "漫画/幻灯片自动配乐"],
+                en: ["Generating ambient sound from visuals", "Voiceover and narration for images", "Audio descriptions for visual accessibility", "Auto-scoring for comics and slides"]
+            },
+            models: "AudioGen / MusicGen / MMAudio"
+        },
+        "image->video": {
+            title: { zh: "图生视频（Image-to-Video）", en: "Image-to-Video" },
+            apps: {
+                zh: ["静态照片动态化", "产品展示动画与广告", "数字人形象驱动", "首帧续写与镜头运动"],
+                en: ["Animating still photos", "Product showcase animations and ads", "Digital human avatar driving", "First-frame continuation and camera motion"]
+            },
+            models: "Runway Gen-3 I2V / 可灵图生视频 / Luma / Pika"
+        },
+        "image->action": {
+            title: { zh: "视觉驱动的机器人动作规划", en: "Vision-driven Robot Action Planning" },
+            apps: {
+                zh: ["机械臂视觉抓取与装配", "自动驾驶障碍物识别与避让", "无人机视觉导航", "仓储分拣机器人"],
+                en: ["Robotic arm visual grasping and assembly", "Autonomous driving obstacle avoidance", "Drone visual navigation", "Warehouse sorting robots"]
+            },
+            models: "RT-2 / OpenVLA / LeRobot / VLA 模型"
+        },
+
+        "audio->text": {
+            title: { zh: "语音识别 / 音频转文字", en: "Speech Recognition / Audio-to-Text" },
+            apps: {
+                zh: ["会议实时转写与纪要", "视频字幕自动生成", "客服语音质检与情绪分析", "语音指令识别"],
+                en: ["Real-time meeting transcription and minutes", "Automatic video subtitle generation", "Customer service voice QA and sentiment analysis", "Voice command recognition"]
+            },
+            models: "Whisper / FunASR / SenseVoice"
+        },
+        "audio->image": {
+            title: { zh: "声音生成画面 / 音频可视化", en: "Audio-to-Image / Audio Visualization" },
+            apps: {
+                zh: ["音乐情绪到视觉画面的映射", "频谱/声纹艺术可视化", "播客封面与动态海报", "节奏卡点素材生成"],
+                en: ["Mapping music emotion to visuals", "Spectrum/voiceprint artistic visualization", "Podcast covers and dynamic posters", "Beat-synced asset generation"]
+            },
+            models: "Audio2Image / 声化可视化工具"
+        },
+        "audio->audio": {
+            title: { zh: "语音翻译、降噪、音乐生成", en: "Speech Translation, Denoising, Music Generation" },
+            apps: {
+                zh: ["实时同声传译与配音", "AI 降噪、人声分离", "音乐作曲、编曲与翻唱", "语音克隆与变声"],
+                en: ["Real-time interpretation and dubbing", "AI denoising and vocal separation", "Music composition, arrangement and cover singing", "Voice cloning and voice conversion"]
+            },
+            models: "ElevenLabs Dubbing / Demucs / Suno / RVC"
+        },
+        "audio->video": {
+            title: { zh: "配音与口型同步视频生成", en: "Dubbing & Lip-synced Video Generation" },
+            apps: {
+                zh: ["语音驱动数字人口型", "虚拟主播播报", "MV 与歌词动画生成", "多语言视频配音替换"],
+                en: ["Speech-driven digital human lip-sync", "Virtual anchor broadcasting", "MV and lyric animation generation", "Multilingual video dubbing replacement"]
+            },
+            models: "SadTalker / HeyGen / Wav2Lip / Hedra"
+        },
+        "audio->action": {
+            title: { zh: "语音指令控制设备/机器人", en: "Voice Control for Devices / Robots" },
+            apps: {
+                zh: ["语音控制机械臂与智能家居", "车载语音交互与导航", "语音驱动的 Agent 任务执行", "无障碍辅助控制"],
+                en: ["Voice control of robot arms and smart home", "In-car voice interaction and navigation", "Voice-driven Agent task execution", "Accessibility assistive control"]
+            },
+            models: "Voice-to-Action Agent / 智能语音控制框架"
+        },
+
+        "video->text": {
+            title: { zh: "视频理解 / 视频摘要", en: "Video Understanding / Summarization" },
+            apps: {
+                zh: ["长视频自动摘要与章节切分", "电影解说与字幕生成", "监控异常事件描述", "教学视频问答与知识点提取"],
+                en: ["Long-video summarization and chaptering", "Movie commentary and subtitle generation", "Surveillance anomaly description", "Educational video Q&A and key-point extraction"]
+            },
+            models: "Gemini 1.5 Pro / GPT-4o / VideoLLaMA / Qwen2-VL"
+        },
+        "video->image": {
+            title: { zh: "视频关键帧与封面生成", en: "Video Keyframe & Cover Generation" },
+            apps: {
+                zh: ["视频封面与缩略图生成", "关键帧抽取与精彩镜头", "视频转漫画/海报", "分镜截图提取"],
+                en: ["Video cover and thumbnail generation", "Keyframe extraction and highlight shots", "Video-to-comic/poster", "Storyboard screenshot extraction"]
+            },
+            models: "关键帧提取 / Video-to-Image 生成"
+        },
+        "video->audio": {
+            title: { zh: "视频配音 / 音效生成", en: "Video Dubbing / Sound Generation" },
+            apps: {
+                zh: ["自动配乐与环境拟音", "视频多语言配音", "口型同步语音翻译", "无声视频自动补音效"],
+                en: ["Auto scoring and ambient foley", "Multilingual video dubbing", "Lip-synced speech translation", "Auto sound effects for silent videos"]
+            },
+            models: "MMAudio / V2A / ElevenLabs Dubbing"
+        },
+        "video->video": {
+            title: { zh: "视频编辑与风格重绘", en: "Video Editing & Style Transfer" },
+            apps: {
+                zh: ["视频超分与插帧", "风格重绘与动漫化", "物体擦除与背景替换", "长视频续写与镜头编辑"],
+                en: ["Video super-resolution and frame interpolation", "Style transfer and anime-ization", "Object removal and background replacement", "Long-video continuation and shot editing"]
+            },
+            models: "Runway / Sora / Topaz Video AI / RIFE"
+        },
+        "video->action": {
+            title: { zh: "视频驱动的动作识别与规划", en: "Video-driven Action Recognition & Planning" },
+            apps: {
+                zh: ["人体动作识别与姿态分析", "机器人模仿学习", "自动驾驶轨迹预测", "体育动作评估"],
+                en: ["Human action recognition and pose analysis", "Robot imitation learning", "Autonomous driving trajectory prediction", "Sports motion evaluation"]
+            },
+            models: "VideoMAE / OpenVLA / VLA 模型"
+        },
+
+        "sensor->text": {
+            title: { zh: "传感器数据解释与告警", en: "Sensor Data Explanation & Alerts" },
+            apps: {
+                zh: ["工业设备故障诊断报告", "环境/气象监测分析", "可穿戴健康数据摘要", "交通流量与异常告警"],
+                en: ["Industrial equipment fault diagnosis reports", "Environmental/weather monitoring analysis", "Wearable health data summaries", "Traffic flow and anomaly alerts"]
+            },
+            models: "TimeGPT / Chronos / IoT 分析 Agent"
+        },
+        "sensor->image": {
+            title: { zh: "传感器成像与重建", en: "Sensor-to-Image & Reconstruction" },
+            apps: {
+                zh: ["激光雷达点云成像", "红外热成像渲染", "医学超声/CT 图像重建", "雷达 SAR 成像"],
+                en: ["LiDAR point-cloud imaging", "Infrared thermal rendering", "Medical ultrasound/CT reconstruction", "Radar SAR imaging"]
+            },
+            models: "NeRF / 3DGS / 点云渲染 / 医学图像重建"
+        },
+        "sensor->audio": {
+            title: { zh: "传感器数据音频化告警", en: "Sensor-to-Audio Alerts" },
+            apps: {
+                zh: ["设备异常声音报警", "数据声化（Data Sonification）", "盲人避障提示音", "工业监控听觉提示"],
+                en: ["Equipment anomaly sound alerts", "Data sonification", "Obstacle alerts for the visually impaired", "Industrial monitoring audio cues"]
+            },
+            models: "声化算法 / 异常检测告警系统"
+        },
+        "sensor->video": {
+            title: { zh: "传感器数据生成视频/可视化", en: "Sensor-to-Video Visualization" },
+            apps: {
+                zh: ["自动驾驶 BEV 鸟瞰可视化", "数字孪生实时监控画面", "点云动态视频", "工业产线可视化"],
+                en: ["Autonomous driving BEV visualization", "Digital twin real-time monitoring", "Dynamic point-cloud video", "Industrial production line visualization"]
+            },
+            models: "3DGS / NeRF / 数字孪生引擎"
+        },
+        "sensor->action": {
+            title: { zh: "自动驾驶与机器人控制", en: "Autonomous Driving & Robot Control" },
+            apps: {
+                zh: ["自动驾驶闭环控制", "机器人触觉/力控抓取", "无人机飞行控制", "工业过程闭环控制"],
+                en: ["Autonomous driving closed-loop control", "Robot tactile/force-controlled grasping", "Drone flight control", "Industrial closed-loop process control"]
+            },
+            models: "ROS 2 / SLAM / MPC + RL 控制策略"
+        }
+    };
+
+    function render() {
+        const isZh = document.documentElement.lang === "zh-CN";
+        const key = labIn.value + "->" + labOut.value;
+        const task = tasks[key];
+
+        if (!task) {
+            labResult.innerHTML = `<p class="lab-empty">${isZh ? "暂无直接转换组合，通常需要中间模态转换。" : "No direct conversion yet; an intermediate modality is usually needed."}</p>`;
+            return;
+        }
+
+        const inText = labIn.options[labIn.selectedIndex].text;
+        const outText = labOut.options[labOut.selectedIndex].text;
+        const title = isZh ? task.title.zh : task.title.en;
+        const apps = isZh ? task.apps.zh : task.apps.en;
+        const intro = isZh
+            ? `从「${inText}」到「${outText}」的具体应用方向：`
+            : `Specific application directions from "${inText}" to "${outText}":`;
+        const appsLabel = isZh ? "应用方向" : "Application Directions";
+        const modelLabel = isZh ? "代表模型 / 技术" : "Representative Models / Tech";
+
+        labResult.innerHTML = `
+            <h3>${title}</h3>
+            <p>${intro}</p>
+            <p><strong>${appsLabel}:</strong></p>
+            <ul class="feature-list">
+                ${apps.map(x => `<li>${x}</li>`).join("")}
+            </ul>
+            <p style="margin-top:10px;"><strong>${modelLabel}:</strong> ${task.models}</p>
+        `;
+    }
+
+    labIn.addEventListener("change", render);
+    labOut.addEventListener("change", render);
+    document.addEventListener("langchange", render);
+
+    render();
+})();
+</script>
+</body>
+</html>

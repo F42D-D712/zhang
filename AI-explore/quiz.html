@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz | 知识测试</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="models.html" data-zh="模型选型">Models</a>
+            <a href="future.html" data-zh="未来展望">Future</a>
+            <a href="quiz.html" class="active" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">SECTION 06</span>
+    <h1 data-zh="知识测试">Knowledge Quiz</h1>
+    <p data-zh="15 道题覆盖本网站的核心内容。每题作答后会显示正确答案，结束后可查看错题回顾与最高分。">
+        15 questions covering the core content of this site. Each answer reveals the correct one, and at the end you can review mistakes and see your best score.
+    </p>
+</section>
+
+<main>
+    <section>
+        <div class="quiz-box">
+            <div class="progress-bar">
+                <div id="q-progress-fill" class="progress-fill"></div>
+            </div>
+            <p id="q-progress"></p>
+            <h3 id="q-text"></h3>
+            <div id="q-answers" class="answers"></div>
+            <p id="q-result" class="feedback"></p>
+            <p id="q-score"></p>
+            <div id="q-review" class="quiz-review"></div>
+            <button id="q-restart" data-zh="重新开始">Restart Quiz</button>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="about.html">
+                <span class="emoji">🧠</span>
+                <h3 data-zh="认识 AI">About AI</h3>
+                <p data-zh="复习 AI 的定义、类型与工作原理。">Review AI definitions, types and how it works.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="history.html">
+                <span class="emoji">📜</span>
+                <h3 data-zh="发展历史">History</h3>
+                <p data-zh="再核对一遍关键年份与事件。">Re-check the key years and events.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="faq.html">
+                <span class="emoji">❓</span>
+                <h3 data-zh="常见问题">FAQ</h3>
+                <p data-zh="看看你还有哪些疑问没有解决。">See which questions are still open for you.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+<script src="quiz.js"></script>
+</body>
+</html>

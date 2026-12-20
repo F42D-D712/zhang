@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Agents | AI 代理</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="future.html" class="active" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">FUTURE · DEEP DIVE</span>
+    <h1 data-zh="AI 代理">AI Agents</h1>
+    <p data-zh="能够感知环境、自主规划、调用工具、执行动作以达成目标的智能系统。它不再只是“你问它答”的被动模型，而是可以主动做事的 AI 实体。">
+        Intelligent systems that perceive the environment, plan autonomously, call tools and act to achieve goals. They are no longer passive question-answering models, but active AI entities that can get things done.
+    </p>
+</section>
+
+<main>
+    <!-- 一、定义与类比 -->
+    <section>
+        <h2 data-zh="什么是 AI 代理？">What is an AI Agent?</h2>
+        <p data-zh="AI Agent（人工智能代理）是一种能够感知环境、自主规划、调用工具、执行动作以达成目标的智能系统。">
+            An AI Agent is an intelligent system that can perceive its environment, plan autonomously, invoke tools and take actions to achieve a goal.
+        </p>
+
+        <div class="callout">
+            <strong data-zh="简单类比">Simple Analogy</strong>
+            <p data-zh="大语言模型（LLM）像“大脑”，AI Agent 则是“大脑 + 手脚 + 工具箱”——不仅能想，还能动手完成任务。">
+                A large language model (LLM) is like a "brain", while an AI Agent is "brain + hands and feet + toolbox"—it can not only think, but also act to complete tasks.
+            </p>
+        </div>
+    </section>
+
+    <!-- 二、核心特征 -->
+    <section>
+        <h2 data-zh="核心特征">Core Characteristics</h2>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="特征">Feature</th>
+                        <th data-zh="说明">Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="自主性">Autonomy</td>
+                        <td data-zh="无需人类逐步指令，能自行拆解目标、制定计划并执行。">Breaks down goals, makes plans and executes them without step-by-step human instructions.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="感知能力">Perception</td>
+                        <td data-zh="接收文本、图像、文件、API 数据、环境状态等多模态输入。">Accepts multimodal inputs such as text, images, files, API data and environment states.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="规划与推理">Planning &amp; Reasoning</td>
+                        <td data-zh="将复杂任务分解为子步骤，动态调整策略（Chain of Thought / Tree of Thought）。">Decomposes complex tasks into sub-steps and dynamically adjusts strategy (CoT / ToT).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="工具调用">Tool Calling</td>
+                        <td data-zh="调用外部工具：搜索引擎、代码解释器、数据库、API、软件操作等。">Calls external tools: search engines, code interpreters, databases, APIs and software operations.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="记忆系统">Memory System</td>
+                        <td data-zh="短期记忆（上下文窗口）+ 长期记忆（向量数据库存储历史经验）。">Short-term memory (context window) + long-term memory (vector database of past experience).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="迭代反思">Iterative Reflection</td>
+                        <td data-zh="执行后评估结果，失败则自我修正、重试。">Evaluates results after execution and self-corrects or retries on failure.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 三、基本架构 -->
+    <section>
+        <h2 data-zh="基本架构">Basic Architecture</h2>
+        <div class="agent-flow">
+            <div class="agent-node goal">
+                <span data-zh="用户目标 / 任务">User Goal / Task</span>
+            </div>
+            <div class="agent-arrow">▼</div>
+
+            <div class="agent-node">
+                <h3 data-zh="规划模块（Planner）">Planner</h3>
+                <p data-zh="拆解任务、制定步骤 · ReAct / CoT / ToT">Task decomposition, step planning · ReAct / CoT / ToT</p>
+            </div>
+            <div class="agent-arrow">▼</div>
+
+            <div class="agent-node">
+                <h3 data-zh="记忆模块（Memory）">Memory</h3>
+                <p data-zh="短期上下文 + 长期向量库">Short-term context + long-term vector store</p>
+            </div>
+            <div class="agent-arrow">▼</div>
+
+            <div class="agent-node">
+                <h3 data-zh="工具模块（Tools）">Tools</h3>
+                <p data-zh="搜索 / 代码 / API / 文件 / 浏览器">Search / Code / API / Files / Browser</p>
+            </div>
+            <div class="agent-arrow">▼</div>
+
+            <div class="agent-node">
+                <h3 data-zh="执行模块（Action）">Action</h3>
+                <p data-zh="调用工具、输出结果">Invoke tools and produce results</p>
+            </div>
+            <div class="agent-arrow">▼</div>
+
+            <div class="agent-node reflect">
+                <h3 data-zh="反思模块（Reflect）">Reflect</h3>
+                <p data-zh="评估结果、修正策略，形成闭环">Evaluate results, adjust strategy and close the loop</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 四、主流 Agent 范式 -->
+    <section>
+        <h2 data-zh="主流 Agent 范式">Main Agent Paradigms</h2>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="范式">Paradigm</th>
+                        <th data-zh="核心思路">Core Idea</th>
+                        <th data-zh="代表框架 / 产品">Representative</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>ReAct</td>
+                        <td data-zh="交替进行“推理（Reason）→ 行动（Act）”，边想边做。">Alternates between Reason and Act, thinking while doing.</td>
+                        <td>LangChain Agent</td>
+                    </tr>
+                    <tr>
+                        <td>Plan-and-Execute</td>
+                        <td data-zh="先完整规划，再逐步执行。">Plan fully first, then execute step by step.</td>
+                        <td>Plan-and-Solve</td>
+                    </tr>
+                    <tr>
+                        <td>Reflexion</td>
+                        <td data-zh="执行后自我反思，将错误经验存入记忆，下次避免。">Reflects after execution and stores lessons in memory to avoid repeating mistakes.</td>
+                        <td>Reflexion</td>
+                    </tr>
+                    <tr>
+                        <td>Multi-Agent</td>
+                        <td data-zh="多个 Agent 分工协作（如一个规划、一个执行、一个审核）。">Multiple agents collaborate with different roles, such as planning, executing and reviewing.</td>
+                        <td>AutoGen, MetaGPT, CrewAI</td>
+                    </tr>
+                    <tr>
+                        <td>Computer Use</td>
+                        <td data-zh="直接操控电脑界面（鼠标/键盘/屏幕）完成任务。">Directly operates the computer interface (mouse/keyboard/screen) to complete tasks.</td>
+                        <td>Claude Computer Use, OpenAI Operator</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 五、交互式：Agent 任务模拟器 -->
+    <section>
+        <h2 data-zh="Agent 工作流模拟">Agent Workflow Simulator</h2>
+        <p data-zh="选择一个典型任务，查看 Agent 如何通过规划、工具调用、执行与反思完成任务。">
+            Choose a typical task to see how an Agent completes it through planning, tool calling, execution and reflection.
+        </p>
+
+        <div class="lab-box">
+            <div class="lab-controls">
+                <label>
+                    <span data-zh="选择任务场景">Scenario</span>
+                    <select id="agent-scenario">
+                        <option value="research" data-zh="智能研究助手">Research Assistant</option>
+                        <option value="coding" data-zh="代码 Agent">Coding Agent</option>
+                        <option value="office" data-zh="自动化办公">Office Automation</option>
+                        <option value="support" data-zh="客服 Agent">Customer Support</option>
+                        <option value="data" data-zh="数据分析 Agent">Data Analysis</option>
+                    </select>
+                </label>
+            </div>
+
+            <div class="lab-result" id="agent-result"></div>
+        </div>
+    </section>
+
+    <!-- 六、典型应用场景 -->
+    <section>
+        <h2 data-zh="典型应用场景">Typical Application Scenarios</h2>
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🔎</span>
+                <h3 data-zh="智能研究助手">Research Assistant</h3>
+                <p data-zh="自动搜索资料 → 阅读论文 → 整理摘要 → 生成报告。">Searches materials → reads papers → summarizes → generates a report.</p>
+            </article>
+            <article class="card">
+                <span class="emoji">💻</span>
+                <h3 data-zh="代码 Agent">Coding Agent</h3>
+                <p data-zh="理解需求 → 写代码 → 运行测试 → 调试修复 → 提交 PR。">Understands requirements → writes code → runs tests → debugs → submits a PR.</p>
+            </article>
+            <article class="card">
+                <span class="emoji">📋</span>
+                <h3 data-zh="自动化办公">Office Automation</h3>
+                <p data-zh="读取邮件 → 分析日程 → 回复消息 → 生成 PPT/Excel。">Reads emails → analyzes schedules → replies → generates slides and spreadsheets.</p>
+            </article>
+            <article class="card">
+                <span class="emoji">🎧</span>
+                <h3 data-zh="客服 Agent">Customer Support</h3>
+                <p data-zh="理解用户意图 → 查询数据库 → 调用业务 API → 完成退款/下单。">Understands intent → queries database → calls business APIs → completes refunds or orders.</p>
+            </article>
+            <article class="card">
+                <span class="emoji">📊</span>
+                <h3 data-zh="数据分析 Agent">Data Analysis</h3>
+                <p data-zh="连接数据库 → 自动写 SQL → 生成可视化图表 → 输出洞察。">Connects to databases → writes SQL → generates charts → delivers insights.</p>
+            </article>
+            <article class="card">
+                <span class="emoji">👥</span>
+                <h3 data-zh="多 Agent 协作">Multi-Agent Collaboration</h3>
+                <p data-zh="产品经理 Agent + 设计师 Agent + 工程师 Agent 协同完成项目。">Product manager, designer and engineer agents collaborate on a project.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 七、与多模态 AI 的关系 -->
+    <section>
+        <h2 data-zh="与多模态 AI 的关系">Relationship with Multimodal AI</h2>
+        <p data-zh="AI Agent 和多模态 AI 是互补关系：">
+            AI Agents and Multimodal AI are complementary:
+        </p>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="维度">Dimension</th>
+                        <th data-zh="多模态 AI">Multimodal AI</th>
+                        <th data-zh="AI Agent">AI Agent</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="核心能力">Core Ability</td>
+                        <td data-zh="理解和生成多种模态的信息。">Understands and generates multiple modalities.</td>
+                        <td data-zh="自主规划、调用工具、执行任务。">Plans autonomously, calls tools and executes tasks.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="关系">Role</td>
+                        <td data-zh="提供感知和生成能力（眼睛、嘴巴）。">Provides perception and generation (eyes, mouth).</td>
+                        <td data-zh="提供决策和执行框架（大脑、手脚）。">Provides decision and execution framework (brain, hands).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="结合效果">Combined Effect</td>
+                        <td data-zh="Agent 通过多模态看懂屏幕、理解文件、生成图表，能力大幅增强。">Agents see the screen, read files and create charts via multimodality, greatly expanding capability.</td>
+                        <td data-zh="多模态 Agent 既能“看懂”世界，又能“动手”做事。">Multimodal Agents can both understand the world and act on it.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="前沿方向">Frontier</strong>
+            <p data-zh="多模态 Agent 是当前最前沿的方向——既能“看懂”世界，又能“动手”做事。">
+                Multimodal Agents are a cutting-edge direction—able to both understand the world and act on it.
+            </p>
+            <p><a href="multimodal.html" data-zh="查看多模态 AI 专题 →">View Multimodal AI deep dive →</a></p>
+        </div>
+    </section>
+
+    <!-- 八、当前挑战 -->
+    <section>
+        <h2 data-zh="当前挑战">Current Challenges</h2>
+        <ul class="feature-list">
+            <li>
+                <strong data-zh="可靠性：">Reliability:</strong>
+                <span data-zh="Agent 容易在中间步骤出错，且错误会累积（幻觉链式放大）。">
+                    Agents can fail at intermediate steps, and errors accumulate through hallucination chains.
+                </span>
+            </li>
+            <li>
+                <strong data-zh="成本控制：">Cost Control:</strong>
+                <span data-zh="多步推理 + 多次工具调用，token 消耗和延迟都很高。">
+                    Multi-step reasoning and repeated tool calls lead to high token consumption and latency.
+                </span>
+            </li>
+            <li>
+                <strong data-zh="安全边界：">Security Boundaries:</strong>
+                <span data-zh="Agent 拥有执行权限（发邮件、删文件、转账），需要严格的权限控制。">
+                    Agents may hold execution permissions (sending email, deleting files, transferring money), requiring strict permission control.
+                </span>
+            </li>
+            <li>
+                <strong data-zh="长程规划：">Long-horizon Planning:</strong>
+                <span data-zh="复杂任务需要几十步甚至上百步，保持连贯性仍是难题。">
+                    Complex tasks require dozens or hundreds of steps, and maintaining coherence remains hard.
+                </span>
+            </li>
+            <li>
+                <strong data-zh="评估体系：">Evaluation:</strong>
+                <span data-zh="不像问答有标准答案，Agent 任务的“完成度”很难量化评估。">
+                    Unlike Q&amp;A with standard answers, the completion quality of Agent tasks is hard to quantify.
+                </span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 九、热门开发框架 -->
+    <section>
+        <h2 data-zh="热门开发框架（2025–2026）">Popular Frameworks (2025–2026)</h2>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="框架">Framework</th>
+                        <th data-zh="特点">Highlights</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>LangGraph</td>
+                        <td data-zh="基于图结构的 Agent 工作流，支持循环、状态管理。">Graph-based agent workflows with loops and state management.</td>
+                    </tr>
+                    <tr>
+                        <td>AutoGen</td>
+                        <td data-zh="微软出品，专注多 Agent 对话协作。">By Microsoft, focused on multi-agent conversational collaboration.</td>
+                    </tr>
+                    <tr>
+                        <td>CrewAI</td>
+                        <td data-zh="角色扮演式多 Agent，适合业务流程自动化。">Role-playing multi-agent framework suited to business process automation.</td>
+                    </tr>
+                    <tr>
+                        <td>OpenAI Agents SDK</td>
+                        <td data-zh="OpenAI 官方 Agent 框架，内置工具调用和 Handoff 机制。">OpenAI's official agent framework with built-in tool calling and handoff mechanisms.</td>
+                    </tr>
+                    <tr>
+                        <td>Claude Agent SDK</td>
+                        <td data-zh="Anthropic 推出的 Agent 开发工具，强调安全约束。">Anthropic's agent development toolkit emphasizing safety constraints.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 十、发展趋势 -->
+    <section>
+        <h2 data-zh="发展趋势">Development Trends</h2>
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🚀</span>
+                <h3 data-zh="从对话式走向行动式">From Chat to Action</h3>
+                <p data-zh="用户给目标，Agent 自己搞定全流程。">Users give a goal, and the Agent handles the whole workflow.</p>
+            </article>
+            <article class="card">
+                <span class="emoji">🖥️</span>
+                <h3 data-zh="Agent + 浏览器 / 电脑操控">Agent + Browser / Computer Use</h3>
+                <p data-zh="直接操作软件界面，无需 API 对接。">Directly operates software interfaces without API integration.</p>
+            </article>
+            <article class="card">
+                <span class="emoji">🏢</span>
+                <h3 data-zh="多 Agent 社会">Multi-Agent Society</h3>
+                <p data-zh="数十个 Agent 分工协作，形成“AI 公司”。">Dozens of Agents collaborate to form an "AI company".</p>
+            </article>
+            <article class="card">
+                <span class="emoji">📚</span>
+                <h3 data-zh="Agentic RAG">Agentic RAG</h3>
+                <p data-zh="Agent 主动决定何时检索、检索什么、如何利用检索结果。">The Agent decides when to retrieve, what to retrieve and how to use the results.</p>
+            </article>
+            <article class="card">
+                <span class="emoji">📱</span>
+                <h3 data-zh="端侧 Agent">On-device Agent</h3>
+                <p data-zh="轻量化 Agent 运行在手机 / PC 本地，保护隐私、降低延迟。">Lightweight Agents run locally on phones or PCs for privacy and lower latency.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="future.html">
+                <span class="emoji">🔮</span>
+                <h3 data-zh="未来展望">Future</h3>
+                <p data-zh="回到未来展望，查看其他趋势。">Return to Future and explore other trends.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="multimodal.html">
+                <span class="emoji">🖼️</span>
+                <h3 data-zh="多模态 AI">Multimodal AI</h3>
+                <p data-zh="了解 Agent 如何获得“眼睛和嘴巴”。">Learn how Agents gain eyes and a mouth.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="quiz.html">
+                <span class="emoji">🎯</span>
+                <h3 data-zh="知识测试">Quiz</h3>
+                <p data-zh="用测验检验你对 AI Agent 的理解。">Test your understanding of AI Agents.</p>
+                <span class="more" data-zh="测试 →">Test →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+
+<script>
+(function () {
+    const select = document.getElementById("agent-scenario");
+    const result = document.getElementById("agent-result");
+    if (!select || !result) return;
+
+    const scenarios = {
+        research: {
+            zh: {
+                title: "智能研究助手",
+                steps: [
+                    "规划：拆解“调研某主题并生成报告”为检索、筛选、阅读、总结、写作五步。",
+                    "工具：调用搜索引擎与论文数据库，获取候选资料。",
+                    "执行：阅读并提取关键观点，整理成结构化笔记。",
+                    "反思：检查引用是否可靠，补充缺失信息，再输出报告。"
+                ]
+            },
+            en: {
+                title: "Research Assistant",
+                steps: [
+                    "Plan: break down 'research a topic and write a report' into search, filter, read, summarize and write.",
+                    "Tools: call search engines and paper databases to gather candidates.",
+                    "Action: read and extract key points into structured notes.",
+                    "Reflect: verify citations, fill gaps and then output the report."
+                ]
+            }
+        },
+        coding: {
+            zh: {
+                title: "代码 Agent",
+                steps: [
+                    "规划：理解需求并拆分为接口设计、实现、测试、修复。",
+                    "工具：调用代码解释器、测试框架与版本控制。",
+                    "执行：编写代码、运行测试，定位失败用例。",
+                    "反思：根据报错修复代码，重新测试后提交 PR。"
+                ]
+            },
+            en: {
+                title: "Coding Agent",
+                steps: [
+                    "Plan: understand requirements and split into API design, implementation, testing and fixes.",
+                    "Tools: call code interpreter, test framework and version control.",
+                    "Action: write code, run tests and locate failing cases.",
+                    "Reflect: fix based on errors, retest and submit a PR."
+                ]
+            }
+        },
+        office: {
+            zh: {
+                title: "自动化办公",
+                steps: [
+                    "规划：读取邮件与日程，识别需要回复和汇总的事项。",
+                    "工具：调用邮箱、日历和文档生成工具。",
+                    "执行：起草回复、整理待办、生成 PPT/Excel。",
+                    "反思：检查时间冲突与遗漏，确认后发送。"
+                ]
+            },
+            en: {
+                title: "Office Automation",
+                steps: [
+                    "Plan: read emails and schedules, identify items needing replies and summaries.",
+                    "Tools: call email, calendar and document tools.",
+                    "Action: draft replies, organize todos and generate slides or spreadsheets.",
+                    "Reflect: check conflicts and omissions, then send after confirmation."
+                ]
+            }
+        },
+        support: {
+            zh: {
+                title: "客服 Agent",
+                steps: [
+                    "规划：理解用户意图，判断是咨询、退款还是下单。",
+                    "工具：查询订单数据库，调用业务 API。",
+                    "执行：完成退款或下单操作，并生成回复。",
+                    "反思：核对结果与用户诉求是否一致，必要时升级人工。"
+                ]
+            },
+            en: {
+                title: "Customer Support",
+                steps: [
+                    "Plan: understand intent and classify as inquiry, refund or order.",
+                    "Tools: query the order database and call business APIs.",
+                    "Action: complete the refund or order and generate a reply.",
+                    "Reflect: verify the result matches the request and escalate to a human if needed."
+                ]
+            }
+        },
+        data: {
+            zh: {
+                title: "数据分析 Agent",
+                steps: [
+                    "规划：明确分析问题，决定需要哪些表和指标。",
+                    "工具：连接数据库，调用 SQL 与可视化工具。",
+                    "执行：自动写 SQL、运行查询、生成图表。",
+                    "反思：检查数据异常与口径，输出结论和洞察。"
+                ]
+            },
+            en: {
+                title: "Data Analysis",
+                steps: [
+                    "Plan: clarify the analysis question and decide which tables and metrics are needed.",
+                    "Tools: connect to databases and call SQL and visualization tools.",
+                    "Action: write SQL, run queries and generate charts.",
+                    "Reflect: check anomalies and definitions, then output conclusions and insights."
+                ]
+            }
+        }
+    };
+
+    function render() {
+        const isZh = document.documentElement.lang === "zh-CN";
+        const data = scenarios[select.value];
+        if (!data) return;
+        const item = isZh ? data.zh : data.en;
+
+        result.innerHTML = `
+            <h3>${item.title}</h3>
+            <ol class="agent-steps">
+                ${item.steps.map(s => `<li>${s}</li>`).join("")}
+            </ol>
+        `;
+    }
+
+    select.addEventListener("change", render);
+    document.addEventListener("langchange", render);
+    render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About AI | 认识人工智能</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" class="active" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="models.html" data-zh="模型选型">Models</a>
+            <a href="future.html" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">SECTION 01</span>
+    <h1 data-zh="认识人工智能">About AI</h1>
+    <p data-zh="从定义、能力到机器学习的工作原理，快速建立对人工智能的整体理解。">
+        From definitions and capabilities to how machine learning works, build a clear mental model of AI.
+    </p>
+</section>
+
+<main>
+    <section>
+        <h2 data-zh="什么是人工智能？">What is Artificial Intelligence?</h2>
+        <p data-zh="人工智能是让计算机执行通常需要人类智能才能完成的任务的技术，例如学习、识别、推理和解决问题。它不是一个单一程序，而是一整套方法，包括数据、算法与算力。">
+            Artificial intelligence is technology that enables computers to perform tasks that typically require human intelligence, such as learning, recognition, reasoning and problem-solving. It is not a single program but a family of methods built on data, algorithms and computing power.
+        </p>
+
+        <div class="callout">
+            <strong data-zh="图灵测试">Turing Test</strong>
+            <p data-zh="1950 年，艾伦·图灵提出：如果一台机器在对话中让人无法分辨它是人还是机器，就可以认为它具备某种智能。今天的大语言模型让这一设想变得前所未有的现实，但“像人说话”并不等于真正理解。">
+                In 1950, Alan Turing proposed that if a machine can converse without being reliably distinguished from a human, it can be said to exhibit intelligence. Today's large language models make this idea more realistic than ever, but talking like a human is not the same as truly understanding.
+            </p>
+        </div>
+
+        <h3 class="sub-title" data-zh="AI 的六大能力">Six Core Capabilities</h3>
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🧠</span>
+                <h3 data-zh="机器学习">Machine Learning</h3>
+                <p data-zh="让计算机从数据中学习规律，而不是靠人写死规则。">Computers learn patterns from data instead of relying on hand-written rules.</p>
+            </article>
+            <article class="card">
+                <span class="emoji">💬</span>
+                <h3 data-zh="自然语言处理">Natural Language Processing</h3>
+                <p data-zh="理解和生成人类语言，用于翻译、问答、写作与总结。">Understands and generates human language for translation, Q&amp;A, writing and summarization.</p>
+            </article>
+            <article class="card">
+                <span class="emoji">👁️</span>
+                <h3 data-zh="计算机视觉">Computer Vision</h3>
+                <p data-zh="识别图像与视频中的物体、人脸、文字和场景。">Recognizes objects, faces, text and scenes in images and videos.</p>
+            </article>
+            <article class="card">
+                <span class="emoji">🎙️</span>
+                <h3 data-zh="语音识别">Speech Recognition</h3>
+                <p data-zh="把语音转成文字，并支持语音合成与实时翻译。">Turns speech into text and supports speech synthesis and live translation.</p>
+            </article>
+            <article class="card">
+                <span class="emoji">📚</span>
+                <h3 data-zh="专家系统">Expert Systems</h3>
+                <p data-zh="把领域专家的知识编码成规则，用于诊断与决策。">Encodes expert knowledge as rules for diagnosis and decision-making.</p>
+            </article>
+            <article class="card">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="机器人技术">Robotics</h3>
+                <p data-zh="让机器感知环境、规划动作并在现实世界中执行任务。">Lets machines perceive their environment, plan actions and act in the physical world.</p>
+            </article>
+        </div>
+    </section>
+
+    <section>
+        <h2 data-zh="人工智能的三种类型">Three Types of AI</h2>
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🎯</span>
+                <h3 data-zh="窄人工智能">Narrow AI</h3>
+                <p data-zh="专注于单一任务，例如语音助手、推荐系统和图像识别。我们日常使用的几乎都是窄 AI。">
+                    Focused on a single task, such as voice assistants, recommendation systems and image recognition. Almost all AI we use today is narrow AI.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🌐</span>
+                <h3 data-zh="通用人工智能">General AI (AGI)</h3>
+                <p data-zh="能在多种任务上达到人类水平，并迁移学习经验。目前仍是研究目标。">
+                    Would match humans across many tasks and transfer knowledge between them. Still a research goal.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🚀</span>
+                <h3 data-zh="超人工智能">Superintelligence</h3>
+                <p data-zh="在所有领域都远超人类智能，目前只存在于设想和讨论中。">
+                    Would far exceed human intelligence in every field. Currently only hypothetical.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <section>
+        <h2 data-zh="机器学习的主要类型">Types of Machine Learning</h2>
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🏷️</span>
+                <h3 data-zh="监督学习">Supervised Learning</h3>
+                <p data-zh="使用带标签的数据训练模型，例如识别垃圾邮件或预测房价。">
+                    Trains on labeled data, such as detecting spam or predicting house prices.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🔍</span>
+                <h3 data-zh="无监督学习">Unsupervised Learning</h3>
+                <p data-zh="在没有标签的数据中发现隐藏的模式、聚类与结构。">
+                    Finds hidden patterns, clusters and structure in unlabeled data.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🎮</span>
+                <h3 data-zh="强化学习">Reinforcement Learning</h3>
+                <p data-zh="通过奖励与惩罚不断试错，学习在环境中取得最大回报的策略。">
+                    Learns a policy that maximizes reward through trial and error with rewards and penalties.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🌗</span>
+                <h3 data-zh="半监督学习">Semi-supervised Learning</h3>
+                <p data-zh="结合少量标注数据与大量未标注数据，降低标注成本。">
+                    Combines a small amount of labeled data with a large amount of unlabeled data to reduce labeling cost.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <section>
+        <h2 data-zh="AI 是如何工作的？">How Does AI Work?</h2>
+        <div class="steps">
+            <div class="step">
+                <span class="step-num">1</span>
+                <h3 data-zh="收集数据">Collect Data</h3>
+                <p data-zh="数据是人工智能的燃料，数量与质量共同决定模型上限。">Data is the fuel of AI; quantity and quality together set the limit.</p>
+            </div>
+            <div class="step">
+                <span class="step-num">2</span>
+                <h3 data-zh="清洗与标注">Clean &amp; Label</h3>
+                <p data-zh="去除噪声、统一格式，并为部分数据打上标签。">Remove noise, unify formats and label part of the data.</p>
+            </div>
+            <div class="step">
+                <span class="step-num">3</span>
+                <h3 data-zh="训练模型">Train a Model</h3>
+                <p data-zh="模型从数据中学习规律，通过不断调整参数降低误差。">The model learns patterns from data and reduces error by adjusting parameters.</p>
+            </div>
+            <div class="step">
+                <span class="step-num">4</span>
+                <h3 data-zh="评估与调优">Evaluate &amp; Tune</h3>
+                <p data-zh="在验证集上测试效果，调整结构与超参数。">Test on a validation set and tune architecture and hyperparameters.</p>
+            </div>
+            <div class="step">
+                <span class="step-num">5</span>
+                <h3 data-zh="部署与预测">Deploy &amp; Predict</h3>
+                <p data-zh="把模型用于真实场景，并持续收集反馈进行迭代。">Run the model in real scenarios and keep collecting feedback to iterate.</p>
+            </div>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="关于神经网络">About Neural Networks</strong>
+            <p data-zh="深度学习使用多层神经网络，每一层从数据中提取更抽象的特征。层数越多，模型能表达的关系越复杂，但也需要更多数据和算力。">
+                Deep learning uses multi-layer neural networks, where each layer extracts more abstract features. More layers allow more complex relationships, but also require more data and computing power.
+            </p>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="history.html">
+                <span class="emoji">📜</span>
+                <h3 data-zh="发展历史">History</h3>
+                <p data-zh="从图灵测试到生成式 AI 的完整时间线。">A full timeline from the Turing Test to generative AI.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="applications.html">
+                <span class="emoji">🚀</span>
+                <h3 data-zh="实际应用">Applications</h3>
+                <p data-zh="看看这些能力在真实世界中如何落地。">See how these capabilities land in the real world.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="quiz.html">
+                <span class="emoji">🎯</span>
+                <h3 data-zh="知识测试">Quiz</h3>
+                <p data-zh="用 15 道题检验你刚刚学到的内容。">Test what you just learned with 15 questions.</p>
+                <span class="more" data-zh="测试 →">Test →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

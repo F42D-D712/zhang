@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Misinformation | 错误信息风险</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" data-zh="实际应用">Applications</a>
+            <a href="risks.html" class="active" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="models.html" data-zh="模型选型">Models</a>
+            <a href="future.html" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">RISKS · MISINFORMATION</span>
+    <h1 data-zh="错误信息">Misinformation</h1>
+    <p data-zh="AI 让“造假”变得零成本、规模化、以假乱真。当假新闻、假视频、假数据充斥信息空间，整个社会将失去共同的真实基础。">
+        AI makes fabrication zero-cost, scalable and indistinguishable from reality. When fake news, fake videos and fake data flood the information space, society loses its shared basis of truth.
+    </p>
+</section>
+
+<main>
+    <!-- 核心判断 -->
+    <section>
+        <h2 data-zh="核心判断">Core Judgment</h2>
+        <div class="callout warn">
+            <strong data-zh="真实基础">Shared Basis of Truth</strong>
+            <p data-zh="错误信息怕的是：AI 让“造假”变得零成本、规模化、以假乱真，当假新闻、假视频、假数据充斥信息空间，整个社会将失去共同的真实基础——没有真实，信任崩塌，一切决策都建立在流沙之上。">
+                What misinformation makes us fear most: AI makes fabrication zero-cost, scalable and indistinguishable from reality. When fake news, videos and data flood the information space, society loses its shared basis of truth—without truth, trust collapses and every decision rests on shifting sand.
+            </p>
+        </div>
+    </section>
+
+    <!-- 一、三大源头 -->
+    <section>
+        <h2 data-zh="一、错误信息的三大源头">1. Three Sources of Misinformation</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="源头">Source</th>
+                        <th data-zh="说明">Explanation</th>
+                        <th data-zh="典型表现">Typical Manifestation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="模型幻觉">Model Hallucination</td>
+                        <td data-zh="模型基于概率生成“听起来对但实际错”的内容。">Models generate probabilistically plausible but factually wrong content.</td>
+                        <td data-zh="编造法条、假新闻、不存在的论文引用。">Fabricated statutes, fake news and nonexistent citations.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="深度伪造（Deepfake）">Deepfake</td>
+                        <td data-zh="AI 生成逼真的假视频 / 音频 / 图像。">AI generates realistic fake videos, audio and images.</td>
+                        <td data-zh="换脸诈骗、伪造领导人讲话、虚假色情内容。">Face-swap fraud, forged leader speeches and fake explicit content.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="信息操纵">Information Manipulation</td>
+                        <td data-zh="人为利用 AI 批量生产虚假信息，用于舆论操控。">Deliberate mass production of false information with AI for opinion manipulation.</td>
+                        <td data-zh="水军机器人、AI 写稿制造热点、选择性伪造证据。">Bot armies, AI-written trending posts and selectively forged evidence.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="关键区别">Key Distinction</strong>
+            <p data-zh="幻觉是无意的错，深度伪造是有意的骗，信息操纵是系统性的恶——三者叠加，让“眼见为实、耳听为凭”彻底失效。">
+                Hallucination is unintentional error, deepfake is intentional deception and information manipulation is systemic malice—together they destroy "seeing is believing, hearing is trusting".
+            </p>
+        </div>
+    </section>
+
+    <!-- 二、各行业风险 -->
+    <section>
+        <h2 data-zh="二、错误信息在各行业的风险">2. Industry-Specific Risks</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="行业">Industry</th>
+                        <th data-zh="错误信息表现">Manifestation</th>
+                        <th data-zh="后果">Consequence</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="app-healthcare.html" data-zh="医疗 AI">Healthcare AI</a></td>
+                        <td data-zh="编造治疗方案、假药推荐、错误诊断。">Fabricated treatment plans, fake drug recommendations and wrong diagnoses.</td>
+                        <td data-zh="延误治疗、直接致死。">Delayed treatment and direct loss of life.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-education.html" data-zh="教育 AI">Education AI</a></td>
+                        <td data-zh="编造历史事件、错误公式、虚假参考文献。">Fabricated historical events, wrong formulas and fake references.</td>
+                        <td data-zh="学生学到假知识，认知被污染。">Students learn false knowledge; cognition is polluted.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-banking.html" data-zh="金融 AI">Finance AI</a></td>
+                        <td data-zh="编造财报数据、虚假研报、假政策解读。">Fabricated earnings data, fake research and misread policies.</td>
+                        <td data-zh="误导投资、市场波动、巨额亏损。">Misled investment, market volatility and huge losses.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-legal.html" data-zh="法律 AI">Legal AI</a></td>
+                        <td data-zh="编造不存在的法条 / 判例（Mata 案）。">Fabricated statutes/cases (Mata case).</td>
+                        <td data-zh="律师被罚、案件败诉、司法公正受损。">Sanctioned lawyers, lost cases and damaged judicial fairness.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-research.html" data-zh="科研 AI">Research AI</a></td>
+                        <td data-zh="编造实验数据、假论文、虚假结论。">Fabricated experimental data, fake papers and false conclusions.</td>
+                        <td data-zh="误导整个领域、浪费科研经费。">Misleading entire fields and wasting research funding.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="新闻 / 媒体">News / Media</td>
+                        <td data-zh="AI 写稿编造事件、假采访、合成图片。">AI-written fabricated events, fake interviews and synthetic images.</td>
+                        <td data-zh="舆论混乱、公信力崩塌。">Public confusion and collapse of credibility.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-entertainment.html" data-zh="娱乐 AI">Entertainment AI</a></td>
+                        <td data-zh="伪造明星视频 / 声音用于诈骗或色情。">Fake celebrity videos/voices for fraud or pornography.</td>
+                        <td data-zh="名誉侵害、财产损失。">Reputational harm and financial loss.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-security.html" data-zh="安防 AI">Security AI</a></td>
+                        <td data-zh="伪造监控画面、篡改证据。">Forged surveillance footage and tampered evidence.</td>
+                        <td data-zh="冤案、司法腐败。">Wrongful convictions and judicial corruption.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-transport.html" data-zh="交通 AI">Transportation AI</a></td>
+                        <td data-zh="伪造路况 / 信号信息误导自动驾驶。">Forged road/signal information misleading autonomous driving.</td>
+                        <td data-zh="车祸风险。">Crash risk.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-industry.html" data-zh="制造 AI">Manufacturing AI</a></td>
+                        <td data-zh="伪造工艺参数、错误质检结论。">Fabricated process parameters and wrong QA conclusions.</td>
+                        <td data-zh="废批次、停产。">Scrapped batches and production stoppages.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-agriculture.html" data-zh="农业 AI">Agriculture AI</a></td>
+                        <td data-zh="错误气象预警、假病虫害判断。">Wrong weather alerts and false pest/disease judgments.</td>
+                        <td data-zh="误喷农药、误收作物。">Wrong spraying and wrong harvesting.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-support.html" data-zh="客服 AI">Support AI</a></td>
+                        <td data-zh="说错退款政策、编造公司规则。">Misstated refund policies and fabricated company rules.</td>
+                        <td data-zh="品牌危机、用户流失。">Brand crisis and user churn.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-creativity.html" data-zh="创意 AI">Creative AI</a></td>
+                        <td data-zh="生成看似真实但虚假的新闻图片 / 视频。">Generating realistic fake news images/videos.</td>
+                        <td data-zh="误导公众认知。">Misleading public perception.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 三、错误信息 vs 数据隐私 vs 算法偏见 -->
+    <section>
+        <h2 data-zh="三、错误信息 vs 数据隐私 vs 算法偏见">3. Misinformation vs. Privacy vs. Bias</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="维度">Dimension</th>
+                        <th data-zh="数据隐私">Data Privacy</th>
+                        <th data-zh="算法偏见">Algorithmic Bias</th>
+                        <th data-zh="错误信息">Misinformation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="伤害方式">Harm Mode</td>
+                        <td data-zh="信息泄露 → 个体被侵犯。">Leakage → individuals violated.</td>
+                        <td data-zh="系统性误判 → 群体被歧视。">Systemic misjudgment → groups discriminated against.</td>
+                        <td data-zh="虚假内容 → 认知被污染。">False content → cognition polluted.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="可见性">Visibility</td>
+                        <td data-zh="泄露事件易发现。">Breaches easily noticed.</td>
+                        <td data-zh="偏见高度隐蔽。">Bias highly hidden.</td>
+                        <td data-zh="假信息真假难辨，发现难。">Hard to tell true from false; hard to detect.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="受害者">Victims</td>
+                        <td data-zh="具体个人。">Specific individuals.</td>
+                        <td data-zh="整个群体。">Entire groups.</td>
+                        <td data-zh="全社会（从个人到国家）。">Society as a whole (individuals to nations).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="传播速度">Spread Speed</td>
+                        <td data-zh="一次性泄露。">One-time leak.</td>
+                        <td data-zh="缓慢积累。">Slow accumulation.</td>
+                        <td data-zh="病毒式传播，秒级扩散。">Viral spread in seconds.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="修复难度">Remediation</td>
+                        <td data-zh="删数据 / 赔偿。">Delete data / compensation.</td>
+                        <td data-zh="结构性改造。">Structural reform.</td>
+                        <td data-zh="辟谣永远追不上传谣。">Debunking never catches up with spreading.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 四、AI时代错误信息的特殊性 -->
+    <section>
+        <h2 data-zh="四、AI 时代错误信息的特殊性（为什么比传统假新闻更可怕）">4. Why AI-era Misinformation Is Worse</h2>
+
+        <ul class="feature-list">
+            <li>
+                <strong data-zh="以假乱真度极高：">Extremely Realistic:</strong>
+                <span data-zh="Sora 级视频生成、ElevenLabs 级语音克隆，普通人无法肉眼 / 耳辨真伪。">Sora-level video generation and ElevenLabs-level voice cloning are indistinguishable to ordinary eyes and ears.</span>
+            </li>
+            <li>
+                <strong data-zh="规模化生产：">Scaled Production:</strong>
+                <span data-zh="一个人 + AI 可以在一天内生产上万条虚假内容，成本趋近于零。">One person + AI can produce tens of thousands of fake items per day at near-zero cost.</span>
+            </li>
+            <li>
+                <strong data-zh="个性化投放：">Personalized Targeting:</strong>
+                <span data-zh="AI 根据用户画像定制不同版本的假信息，精准投喂，辟谣难度指数级上升。">AI tailors different fake narratives to user profiles, making debunking exponentially harder.</span>
+            </li>
+            <li>
+                <strong data-zh="多模态交叉验证：">Multimodal Cross-validation:</strong>
+                <span data-zh="假文字 + 假图片 + 假视频互相印证，形成“证据链”，更具迷惑性。">Fake text, images and video corroborate each other into a deceptive "evidence chain".</span>
+            </li>
+            <li>
+                <strong data-zh="自动化传播：">Automated Distribution:</strong>
+                <span data-zh="AI 机器人自动转发、评论、制造热搜，人工运营团队根本追不上。">AI bots auto-forward, comment and manufacture trends faster than human teams can respond.</span>
+            </li>
+            <li>
+                <strong data-zh="认知免疫失效：">Cognitive Immunity Failure:</strong>
+                <span data-zh="长期接触 AI 生成的“合理谎言”，公众逐渐丧失辨别能力，进入“后真相”状态。">Long-term exposure to plausible AI lies erodes public discernment, leading to a post-truth state.</span>
+            </li>
+            <li>
+                <strong data-zh="自我强化循环：">Self-reinforcing Loop:</strong>
+                <span data-zh="假信息被模型抓取 → 喂回训练数据 → 模型学会生成更逼真的假信息 → 更多假信息流入现实。">Fake info is scraped → fed back into training data → models learn to produce more convincing fakes → more fake info enters reality.</span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 五、与整条脉络的咬合 -->
+    <section>
+        <h2 data-zh="五、与整条脉络的咬合">5. Integration with the Tech Stack</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="前序层">Layer</th>
+                        <th data-zh="错误信息风险的影子">Misinformation Risk Manifestation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="multimodal.html" data-zh="多模态 AI">Multimodal AI</a></td>
+                        <td data-zh="文生图 / 文生视频 / 语音克隆是深度伪造的技术底座。">Text-to-image/video and voice cloning are the technical foundation of deepfakes.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="agents.html" data-zh="AI 代理">AI Agents</a></td>
+                        <td data-zh="智能体自主搜索 + 生成 + 发布，错误信息被自动化放大。">Agents autonomously search, generate and publish, amplifying misinformation automatically.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="collaboration.html" data-zh="人机协作">Human-AI Collaboration</a></td>
+                        <td data-zh="人盲目信任 AI 输出 → 错误信息被“人”签字确认、转发扩散。">Blind human trust in AI → misinformation gets human sign-off and viral sharing.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="governance.html" data-zh="治理与安全">Governance &amp; Safety</a></td>
+                        <td data-zh="AI 生成内容标识（水印）、事实核查、平台责任是治理核心。">AI content labeling (watermarks), fact-checking and platform liability are core governance tasks.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="edge.html" data-zh="边缘 AI">Edge AI</a></td>
+                        <td data-zh="端侧本地生成假内容，绕过云端审核，监管盲区。">On-device generation of fake content bypasses cloud moderation, creating regulatory blind spots.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="green.html" data-zh="绿色 AI">Green AI</a></td>
+                        <td data-zh="检测假信息需要额外算力（事实核查模型），增加能耗。">Detecting fakes requires extra compute (fact-checking models), increasing energy use.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="quantum.html" data-zh="AI 与量子">AI &amp; Quantum</a></td>
+                        <td data-zh="远期：量子加速可能让假信息生成 / 传播更快（双刃剑）。">Long-term: quantum acceleration may speed up fake-content generation/distribution (a double-edged sword).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 收束 -->
+    <section>
+        <h2 data-zh="一句话收束">Closing Thought</h2>
+        <div class="callout warn">
+            <p data-zh="对抗 AI 错误信息，不能只靠更聪明的检测模型，而要靠“来源可追溯、内容带标识、平台担责任、公众有媒介素养”的整套免疫系统。">
+                Fighting AI misinformation cannot rely only on smarter detection models; it requires an immune system of traceable provenance, labeled content, platform accountability and public media literacy.
+            </p>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="risks.html">
+                <span class="emoji">⚖️</span>
+                <h3 data-zh="优点与风险">Pros &amp; Risks</h3>
+                <p data-zh="返回风险总览，查看隐私、偏见与责任等议题。">Back to the risk overview for privacy, bias and accountability.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="privacy.html">
+                <span class="emoji">🔒</span>
+                <h3 data-zh="数据隐私">Data Privacy</h3>
+                <p data-zh="深度伪造与错误信息背后的隐私数据来源。">The privacy data sources behind deepfakes and misinformation.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="bias.html">
+                <span class="emoji">⚖️</span>
+                <h3 data-zh="算法偏见">Algorithmic Bias</h3>
+                <p data-zh="推荐算法如何放大偏见与信息茧房。">How recommendation algorithms amplify bias and filter bubbles.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="governance.html">
+                <span class="emoji">🛡️</span>
+                <h3 data-zh="治理与安全">Governance &amp; Safety</h3>
+                <p data-zh="内容标识、水印、平台责任与事实核查机制。">Content labeling, watermarks, platform liability and fact-checking.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

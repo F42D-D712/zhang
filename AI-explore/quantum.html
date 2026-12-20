@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI &amp; Quantum | AI 与量子计算</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="future.html" class="active" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">FUTURE · QUANTUM LAYER</span>
+    <h1 data-zh="AI 与量子计算">AI &amp; Quantum Computing</h1>
+    <p data-zh="量子计算不会“取代”经典 AI，未来十年是 CPU + GPU + QPU 异构协同。分清 Q4AI 与 AI4Q 两个方向，才能看清真正的生产力与期权。">
+        Quantum computing will not "replace" classical AI; the next decade is CPU + GPU + QPU heterogeneous collaboration. Distinguishing Q4AI from AI4Q clarifies what is already productive and what remains an option.
+    </p>
+</section>
+
+<main>
+    <!-- 一、两个方向 -->
+    <section>
+        <h2 data-zh="两个方向，别混：Q4AI 与 AI4Q">Two Directions: Q4AI vs. AI4Q</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">⚛️</span>
+                <h3 data-zh="Q4AI（Quantum for AI）">Q4AI (Quantum for AI)</h3>
+                <p data-zh="用量子算力加速机器学习：量子核方法、变分量子线路 VQC、量子神经网络 QNN、量子退火做优化。">
+                    Uses quantum computing to accelerate machine learning: quantum kernel methods, variational quantum circuits (VQC), quantum neural networks (QNN) and quantum annealing for optimization.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🧠</span>
+                <h3 data-zh="AI4Q（AI for Quantum）">AI4Q (AI for Quantum)</h3>
+                <p data-zh="用经典 AI 管量子硬件：自动校准、噪声建模、量子纠错解码、电路编译、脉冲控制。">
+                    Uses classical AI to manage quantum hardware: automatic calibration, noise modeling, quantum error-correction decoding, circuit compilation and pulse control.
+                </p>
+            </article>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="当前产业共识">Current Industry Consensus</strong>
+            <p data-zh="AI4Q 已经“1+1>2”，是实打实的生产力；Q4AI 仍缺可验证的端到端量子优势，更像期权。">
+                AI4Q already delivers "1+1>2" and is real productivity; Q4AI still lacks verifiable end-to-end quantum advantage and is more like an option.
+            </p>
+        </div>
+    </section>
+
+    <!-- 二、AI4Q -->
+    <section>
+        <h2 data-zh="AI4Q：AI 正在把量子机“开起来”">AI4Q: AI Is Driving Quantum Machines</h2>
+        <p data-zh="这是 2024–2026 最实的进展：AI 现在是量子控制栈里“不可或缺的控制层”，不是外挂。">
+            This is the most solid progress in 2024–2026: AI is now an indispensable control layer in the quantum stack, not an add-on.
+        </p>
+
+        <div class="paradigm-stack">
+            <div class="paradigm-item">
+                <strong data-zh="自动校准">Automatic Calibration</strong>
+                <p data-zh="中科院物理所 / 北京量子院在百余量子比特规模做“无人驾驶式”校准，超导频率漂移、中性原子激光参数漂移由 Agent 在线调。">
+                    CAS Institute of Physics / Beijing Academy of Quantum Information Sciences perform "self-driving" calibration at 100+ qubits; superconducting frequency drift and neutral-atom laser drift are tuned online by Agents.
+                </p>
+            </div>
+            <div class="paradigm-item">
+                <strong data-zh="量子纠错解码">Quantum Error Correction Decoding</strong>
+                <p data-zh="Google AlphaQubit 类 Transformer 解码器，在 Sycamore 上比张量网络解码错误少 6%、比相关匹配少 30%，训练用 2500 万模拟纠错轮 + 真实数据。">
+                    Transformer decoders like Google AlphaQubit achieve 6% fewer errors than tensor-network decoding and 30% fewer than correlated matching on Sycamore, trained on 25M simulated QEC rounds plus real data.
+                </p>
+            </div>
+            <div class="paradigm-item">
+                <strong data-zh="电路生成">Circuit Generation</strong>
+                <p data-zh="Quantinuum + NVIDIA 的 GenQAI，用生成式 AI 直接吐化学问题的量子电路，在 Helios 离子阱上验过（丙咪嗪分子）。">
+                    Quantinuum + NVIDIA's GenQAI uses generative AI to directly output quantum circuits for chemistry problems, validated on the Helios trapped-ion system (imipramine molecule).
+                </p>
+            </div>
+            <div class="paradigm-item">
+                <strong data-zh="软硬协同">Software–Hardware Co-design</strong>
+                <p data-zh="NVIDIA NVQLink 把 GPU 超算和 QPU 用低延迟链路绑一起，CUDA-Q 里写 CPU + GPU + QPU 混合程序。">
+                    NVIDIA NVQLink tightly couples GPU supercomputers and QPUs with low-latency links; CUDA-Q supports CPU + GPU + QPU hybrid programs.
+                </p>
+            </div>
+            <div class="paradigm-item">
+                <strong data-zh="量子态层析">Quantum State Tomography</strong>
+                <p data-zh="神经量子态 tomography 把多比特测量次数降几个数量级。">
+                    Neural quantum state tomography reduces multi-qubit measurement counts by orders of magnitude.
+                </p>
+            </div>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="一句话">One Sentence</strong>
+            <p data-zh="没有 AI，容错量子计算的时间表还要往后拖；AI 现在是量子控制栈里“不可或缺的控制层”，不是外挂。">
+                Without AI, the fault-tolerant quantum timeline would slip further; AI is now an indispensable control layer in the quantum stack, not an add-on.
+            </p>
+        </div>
+    </section>
+
+    <!-- 三、Q4AI -->
+    <section>
+        <h2 data-zh="Q4AI：量子帮 AI，目前到哪了">Q4AI: Where Quantum Helps AI Today</h2>
+
+        <h3 class="sub-title" data-zh="真有信号的窄场景">Narrow Scenarios with Real Signals</h3>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="方向">Direction</th>
+                        <th data-zh="进展与边界">Progress &amp; Boundaries</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="变分量子算法 / 量子核">VQA / Quantum Kernels</td>
+                        <td data-zh="MNIST 子集上量子核分类精度 99.21%、参数比 CNN 少约 8 倍；但只在精选数据上好。">
+                            Quantum kernel classification reaches 99.21% on an MNIST subset with ~8× fewer parameters than CNN; however, it works only on curated data.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td data-zh="混合架构插拔">Hybrid Architecture Plug-in</td>
+                        <td data-zh="Multiverse + 多伦多把 32 个 8-qubit PQC 头塞进 Qwen3-30B-A3B 的 8 个 Transformer 块，参数少 16.33%，困惑度差 &lt;1%——但消融显示关掉纠缠门反而更好，说明目前赢在“低秩压缩”不是“量子纠缠”。">
+                            Multiverse + Toronto inserted 32 8-qubit PQC heads into 8 Transformer blocks of Qwen3-30B-A3B, reducing parameters by 16.33% with &lt;1% perplexity gap—but ablations show turning off entangling gates works better, indicating the gain comes from low-rank compression rather than quantum entanglement.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td data-zh="推理路径优化">Inference Path Optimization</td>
+                        <td data-zh="深圳 AIRS 的 QART 用相干光伊辛机（CIM）把 Agent 多步推理转成 QUBO 求解，DeepSeek / GLM 系 12 组配对测试 11 组提升，平均 +24%。">
+                            Shenzhen AIRS's QART maps multi-step Agent reasoning to QUBO solved by a coherent Ising machine (CIM); 11 of 12 paired tests on DeepSeek/GLM models improved, averaging +24%.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td data-zh="训练期用量子、部署回经典">Quantum in Training, Classical in Deployment</td>
+                        <td data-zh="QPAT 框架（2026-11 arXiv）训练时用量子先验，上线后纯经典推理，时序 / 图像 / 文本 6 个基准 MSE 降 18.86%、错误率降 20.47%、F1 升 12.51%——目前最像“能落地”的 Q4AI 路径。">
+                            QPAT (arXiv 2026-11) uses quantum priors during training and pure classical inference after launch; across 6 time-series/image/text benchmarks, MSE drops 18.86%, error rate drops 20.47% and F1 rises 12.51%—currently the most deployable Q4AI path.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td data-zh="强化学习">Reinforcement Learning</td>
+                        <td data-zh="8-qubit VQC 替 PPO 特征提取器，MiniGrid 上 303 个可训参数打平 1000 参数经典基线（无噪声仿真）。">
+                            An 8-qubit VQC replaces the PPO feature extractor; on MiniGrid, 303 trainable parameters match a 1,000-parameter classical baseline (noise-free simulation).
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="别信的叙事">Narratives Not to Trust</strong>
+            <ul class="feature-list">
+                <li data-zh="“量子让大模型训练快上万倍”——目前无真机端到端证据。">"Quantum makes LLM training 10,000× faster"—no end-to-end evidence on real hardware yet.</li>
+                <li data-zh="“量子 Transformer 替代经典 Transformer”——没有可证明的量子语言模型范式。">"Quantum Transformers replace classical Transformers"—no provable quantum language model paradigm exists.</li>
+                <li data-zh="多数 QML 论文赢在合成数据 / 玩具集，一上真实高维数据就被数据加载 I/O 墙吃掉加速。">Most QML papers win on synthetic/toy datasets; on real high-dimensional data, data-loading I/O walls eat the speedup.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 四、四道硬墙 -->
+    <section>
+        <h2 data-zh="为什么 Q4AI 卡住（四道硬墙）">Why Q4AI Is Stuck (Four Hard Walls)</h2>
+
+        <div class="paradigm-stack">
+            <div class="paradigm-item">
+                <strong data-zh="I/O 墙 / QRAM 没着落">I/O Wall / QRAM Unresolved</strong>
+                <p data-zh="把经典大数据装进量子态本身可能比算还贵，振幅编码虽指数省比特但制备难。">
+                    Loading classical big data into quantum states may cost more than computing itself; amplitude encoding saves qubits exponentially but is hard to prepare.
+                </p>
+            </div>
+            <div class="paradigm-item">
+                <strong data-zh="贫瘠高原（barren plateaus）">Barren Plateaus</strong>
+                <p data-zh="比特数一多，梯度指数衰减，VQC 训不动。">
+                    As qubit count grows, gradients vanish exponentially and VQCs become untrainable.
+                </p>
+            </div>
+            <div class="paradigm-item">
+                <strong data-zh="NISQ 噪声 + 线路深度限制">NISQ Noise &amp; Depth Limits</strong>
+                <p data-zh="门错误 1e-3~1e-2，深线路直接淹掉信号；容错还没到。">
+                    Gate errors of 1e-3–1e-2 drown signals in deep circuits; fault tolerance has not arrived.
+                </p>
+            </div>
+            <div class="paradigm-item fourth">
+                <strong data-zh="去量子化（dequantization）威胁">Dequantization Threat</strong>
+                <p data-zh="不少“量子加速”后来被经典算法追平，优势证明极难。">
+                    Many claimed "quantum speedups" were later matched by classical algorithms; proving advantage is extremely hard.
+                </p>
+            </div>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="硬件侧也没收敛">Hardware Has Not Converged Either</strong>
+            <p data-zh="超导、离子阱、中性原子、光量子、自旋、拓扑六条路并存；Quantinuum Helios 双门保真 99.921%，中性原子已做到 3000 原子相干、国内 11000 原子阵列——但“能访问、能用、能赚钱”三件事还差得远。">
+                Six hardware paths coexist: superconducting, trapped-ion, neutral-atom, photonic, spin and topological. Quantinuum Helios reaches 99.921% two-qubit gate fidelity; neutral atoms achieve 3,000-atom coherence and domestic arrays reach 11,000 atoms—but accessible, usable and profitable are still far off.
+            </p>
+        </div>
+    </section>
+
+    <!-- 五、和前几条线的咬合 -->
+    <section>
+        <h2 data-zh="和前几条线的咬合">Integration with Previous Topics</h2>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="前序话题">Topic</th>
+                        <th data-zh="与量子的接口">Quantum Interface</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="multimodal.html" data-zh="多模态 AI">Multimodal AI</a></td>
+                        <td data-zh="量子核 / 张量网络适合高维特征映射，但多模态原始数据进量子态 = 加载灾难，短期只能做“末层混合”。">
+                            Quantum kernels/tensor networks suit high-dimensional feature mapping, but raw multimodal data into quantum states is a loading disaster; short-term only last-layer hybrids make sense.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="agents.html" data-zh="AI Agent">AI Agents</a></td>
+                        <td data-zh="Agent 多步规划 → QUBO / 伊辛机求解（QART 类）是目前最顺的 Q4AI 切口；AI4Q 里 Agent 已接管量子实验室托管。">
+                            Multi-step Agent planning → QUBO/Ising solving (QART-like) is the smoothest Q4AI entry; in AI4Q, Agents already run quantum lab hosting.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="science.html" data-zh="AI 与科学">AI for Science</a></td>
+                        <td data-zh="量子 + AI 最肥的土：分子基态、mRNA 折叠（Moderna + IBM 在 Heron 上跑 60nt）、蛋白质 - 配体 12635 原子模拟。">
+                            The richest soil for quantum + AI: molecular ground states, mRNA folding (Moderna + IBM ran 60nt on Heron) and 12,635-atom protein–ligand simulation.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="collaboration.html" data-zh="人机协作">Human-AI Collaboration</a></td>
+                        <td data-zh="科学家 + 量子 Agent：人定物理问题，Agent 生成电路、调校准、解码纠错。">
+                            Scientists + quantum Agents: humans define physical problems; Agents generate circuits, tune calibration and decode errors.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="governance.html" data-zh="治理与安全">Governance &amp; Safety</a></td>
+                        <td data-zh="量子威胁现有密码（Shor）→ 后量子密码迁移是 AI 系统新合规项；量子云 API 也进 Agent 工具链权限管控。">
+                            Quantum threatens current cryptography (Shor) → post-quantum migration becomes a new AI compliance item; quantum cloud APIs enter Agent toolchain permission control.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="edge.html" data-zh="边缘 AI">Edge AI</a></td>
+                        <td data-zh="量子不替代边缘，反而是“云训 - 边调 - 端推”之外加一层 QPU 协处理（NVQLink 式紧耦合）。">
+                            Quantum does not replace edge; instead it adds a QPU coprocessing layer (NVQLink-style tight coupling) alongside cloud-train, edge-orchestrate, device-infer.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="green.html" data-zh="绿色 AI">Green AI</a></td>
+                        <td data-zh="量子理论上特定任务能效高，但稀释制冷机 + 控制电子功耗现在并不绿；真绿色要等容错 + 常温接口。">
+                            Quantum is theoretically energy-efficient for specific tasks, but dilution refrigerators and control electronics are not green today; true green waits for fault tolerance + room-temperature interfaces.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 六、2026 现状速览 -->
+    <section>
+        <h2 data-zh="2026 现状速览">2026 Status Snapshot</h2>
+
+        <div class="stats">
+            <div class="stat">
+                <strong>35.1%</strong>
+                <span data-zh="全球量子 AI 市场 CAGR（2026–2033）">Global quantum AI market CAGR (2026–2033)</span>
+            </div>
+            <div class="stat">
+                <strong>$5B+</strong>
+                <span data-zh="2033 年市场规模预测">2033 market size forecast</span>
+            </div>
+            <div class="stat">
+                <strong>-76%</strong>
+                <span data-zh="本源悟空十亿参数微调参数减少">Parameter reduction in Origin Wukong 1B fine-tuning</span>
+            </div>
+            <div class="stat">
+                <strong>+8.4%</strong>
+                <span data-zh="微调效果提升">Effect improvement</span>
+            </div>
+        </div>
+
+        <div class="cards" style="margin-top:26px;">
+            <article class="card">
+                <span class="emoji">🇨🇳</span>
+                <h3 data-zh="中国布局">China</h3>
+                <p data-zh="“十五五”把量子科技列未来产业；本源悟空真机上做十亿参数大模型微调；祖冲之 / 九章 / Quafu 平台并行。">
+                    The 15th Five-Year Plan lists quantum tech as a future industry; Origin Wukong runs 1B-parameter LLM fine-tuning on real hardware; Zuchongzhi, Jiuzhang and Quafu platforms operate in parallel.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🧩</span>
+                <h3 data-zh="架构词">Architecture Keywords</h3>
+                <p data-zh="“量子攻坚、经典兜底、统一调度”、以量子为中心的 HPC（IBM）、CUDA-Q / NVQLink 异构互联。">
+                    "Quantum attacks hard problems, classical covers the rest, unified scheduling"; quantum-centric HPC (IBM); CUDA-Q / NVQLink heterogeneous interconnect.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🛠️</span>
+                <h3 data-zh="最务实落地形态">Most Practical Deployment</h3>
+                <p data-zh="QPAT 式（训练用量子、推理回经典）+ AI4Q 控制层。">
+                    QPAT-style (quantum in training, classical in inference) + AI4Q control layer.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 七、任务路由模拟（交互） -->
+    <section>
+        <h2 data-zh="异构协同路由模拟">Heterogeneous Collaboration Router</h2>
+        <p data-zh="选择一个任务，查看当前最务实的算力落点与判断依据。">
+            Choose a task to see the most practical compute placement and rationale today.
+        </p>
+
+        <div class="lab-box">
+            <div class="lab-controls">
+                <label>
+                    <span data-zh="选择任务">Task</span>
+                    <select id="q-task">
+                        <option value="calib" data-zh="量子比特自动校准">Qubit Auto-calibration</option>
+                        <option value="qec" data-zh="量子纠错解码">QEC Decoding</option>
+                        <option value="chem" data-zh="化学分子模拟">Molecular Simulation</option>
+                        <option value="llm" data-zh="大模型训练加速">LLM Training Acceleration</option>
+                        <option value="agent" data-zh="Agent 多步规划优化">Agent Multi-step Planning</option>
+                        <option value="crypto" data-zh="加密与安全">Cryptography &amp; Security</option>
+                    </select>
+                </label>
+            </div>
+            <div class="lab-result" id="q-result"></div>
+        </div>
+    </section>
+
+    <!-- 八、核心判断 -->
+    <section>
+        <h2 data-zh="核心判断">Core Judgment</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">✅</span>
+                <h3 data-zh="AI4Q 已是生产力">AI4Q Is Productive</h3>
+                <p data-zh="校准 / 纠错 / 编译 / 生成电路已经在真机上产生价值。">
+                    Calibration, error correction, compilation and circuit generation already create value on real hardware.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">⏳</span>
+                <h3 data-zh="Q4AI 仍是期权">Q4AI Is Still an Option</h3>
+                <p data-zh="窄优化、核方法、训练期增强、Agent 路径搜索有信号，通用大模型加速无证据。">
+                        Narrow optimization, kernel methods, training-time augmentation and Agent path search show signals; general LLM acceleration has no evidence.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🔑</span>
+                <h3 data-zh="范式变革三件事">Three Prerequisites</h3>
+                <p data-zh="容错量子比特 + QRAM + 可证明量子优势，三件事同时到位才会发生真正范式变革，目前一件都没完全到位。">
+                    Fault-tolerant qubits + QRAM + provable quantum advantage must all arrive together for a true paradigm shift; none is fully here yet.
+                </p>
+            </article>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="收口">Closing</strong>
+            <p data-zh="未来十年不是“量子取代经典”，而是 CPU + GPU + QPU 异构协同。看清 Q4AI 与 AI4Q 的分野，才能不被叙事带偏。">
+                The next decade is not "quantum replacing classical" but CPU + GPU + QPU heterogeneous collaboration. Keeping Q4AI and AI4Q distinct prevents being misled by hype.
+            </p>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="future.html">
+                <span class="emoji">🔮</span>
+                <h3 data-zh="未来展望">Future</h3>
+                <p data-zh="回到未来展望，查看全部趋势入口。">Return to Future and see all trend entries.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="green.html">
+                <span class="emoji">🌍</span>
+                <h3 data-zh="绿色 AI">Green AI</h3>
+                <p data-zh="量子能耗现实：制冷机与控制电子并不绿。">Quantum energy reality: cryostats and control electronics are not green yet.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="edge.html">
+                <span class="emoji">📱</span>
+                <h3 data-zh="边缘 AI">Edge AI</h3>
+                <p data-zh="云训—边调—端推之外再加一层 QPU 协处理。">Adding a QPU coprocessing layer to cloud-train, edge-orchestrate, device-infer.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="quiz.html">
+                <span class="emoji">🎯</span>
+                <h3 data-zh="知识测试">Quiz</h3>
+                <p data-zh="用测验检验你对 AI 与量子计算的理解。">Test your understanding of AI and quantum computing.</p>
+                <span class="more" data-zh="测试 →">Test →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+
+<script>
+(function () {
+    const taskSelect = document.getElementById("q-task");
+    const result = document.getElementById("q-result");
+    if (!taskSelect || !result) return;
+
+    const data = {
+        calib: {
+            zh: {
+                title: "量子比特自动校准",
+                route: "AI4Q · 经典 AI 控制层（已落地）",
+                desc: "Agent 在线调节超导频率漂移与中性原子激光参数，属于已产生真实价值的 AI4Q 控制层。"
+            },
+            en: {
+                title: "Qubit Auto-calibration",
+                route: "AI4Q · Classical AI control layer (deployed)",
+                desc: "Agents tune superconducting frequency drift and neutral-atom laser parameters online—part of the AI4Q control layer already delivering value."
+            }
+        },
+        qec: {
+            zh: {
+                title: "量子纠错解码",
+                route: "AI4Q · Transformer 解码器（已验证）",
+                desc: "AlphaQubit 类模型在 Sycamore 上显著降低解码错误，属于 AI4Q 的核心生产力。"
+            },
+            en: {
+                title: "QEC Decoding",
+                route: "AI4Q · Transformer decoder (validated)",
+                desc: "AlphaQubit-style models significantly reduce decoding errors on Sycamore—core AI4Q productivity."
+            }
+        },
+        chem: {
+            zh: {
+                title: "化学分子模拟",
+                route: "Q4AI / 量子模拟 · 窄场景有信号",
+                desc: "分子基态、mRNA 折叠、蛋白质-配体模拟是量子+AI 最肥的土，但受限于硬件规模与噪声。"
+            },
+            en: {
+                title: "Molecular Simulation",
+                route: "Q4AI / Quantum simulation · narrow signals",
+                desc: "Molecular ground states, mRNA folding and protein–ligand simulation are the richest quantum + AI soil, limited by hardware scale and noise."
+            }
+        },
+        llm: {
+            zh: {
+                title: "大模型训练加速",
+                route: "Q4AI · 仍是期权，无端到端证据",
+                desc: "目前没有真机端到端证据支持“量子让大模型训练快上万倍”；更务实的是训练期量子先验 + 推理回经典（QPAT 式）。"
+            },
+            en: {
+                title: "LLM Training Acceleration",
+                route: "Q4AI · still an option, no end-to-end evidence",
+                desc: "There is no real-hardware end-to-end evidence for 'quantum makes LLM training 10,000× faster'; more practical is quantum priors in training + classical inference (QPAT-style)."
+            }
+        },
+        agent: {
+            zh: {
+                title: "Agent 多步规划优化",
+                route: "Q4AI · QUBO / 伊辛机求解（有信号）",
+                desc: "QART 类方法把多步推理转成 QUBO，由相干光伊辛机求解，在部分模型配对测试中平均提升 24%。"
+            },
+            en: {
+                title: "Agent Multi-step Planning",
+                route: "Q4AI · QUBO / Ising solving (signal)",
+                desc: "QART-like methods map multi-step reasoning to QUBO solved by coherent Ising machines, averaging +24% in some paired model tests."
+            }
+        },
+        crypto: {
+            zh: {
+                title: "加密与安全",
+                route: "治理与安全 · 后量子密码迁移",
+                desc: "Shor 算法威胁现有公钥密码，后量子密码迁移正在成为 AI 系统的新合规项；量子云 API 也进入 Agent 工具链权限管控。"
+            },
+            en: {
+                title: "Cryptography & Security",
+                route: "Governance & Safety · Post-quantum migration",
+                desc: "Shor's algorithm threatens current public-key cryptography; post-quantum migration is becoming a new AI compliance item, and quantum cloud APIs enter Agent toolchain permission control."
+            }
+        }
+    };
+
+    function render() {
+        const isZh = document.documentElement.lang === "zh-CN";
+        const item = data[taskSelect.value] ? (isZh ? data[taskSelect.value].zh : data[taskSelect.value].en) : null;
+        if (!item) return;
+
+        result.innerHTML = `
+            <h3>${item.title}</h3>
+            <p><strong>${isZh ? "算力落点" : "Placement"}:</strong> ${item.route}</p>
+            <p>${item.desc}</p>
+        `;
+    }
+
+    taskSelect.addEventListener("change", render);
+    document.addEventListener("langchange", render);
+    render();
+})();
+</script>
+</body>
+</html>

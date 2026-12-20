@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transportation AI | 交通人工智能</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" class="active" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="models.html" data-zh="模型选型">Models</a>
+            <a href="future.html" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">APPLICATION · 03 · TRANSPORTATION</span>
+    <h1 data-zh="交通与出行">Transportation</h1>
+    <p data-zh="从车端智驾、路网管控、铁路、港口、民航低空，到多式联运与安全监管：交通 AI 的核心是毫秒级感知、车路云协同与安全冗余。">
+        From vehicle intelligence, road-network control, railways, ports, aviation and low-altitude mobility to multimodal freight and safety supervision: transportation AI centers on millisecond perception, vehicle-road-cloud collaboration and safety redundancy.
+    </p>
+</section>
+
+<main>
+    <!-- 概览与指标 -->
+    <section>
+        <h2 data-zh="领域概述">Overview</h2>
+        <p data-zh="交通是典型的安全关键场景：自动驾驶感知与控制必须在车端闭环，路网级调度依赖边缘与云端协同，港口、铁路、民航与低空则强调多智能体调度、预测性维护与全流程安全监管。">
+            Transportation is safety-critical: autonomous perception and control must close the loop on-vehicle; road-network scheduling relies on edge-cloud collaboration; ports, railways, aviation and low-altitude operations emphasize multi-agent scheduling, predictive maintenance and end-to-end safety supervision.
+        </p>
+
+        <div class="stats">
+            <div class="stat">
+                <strong>7000+</strong>
+                <span data-zh="福州 L4 Robotaxi 月均人次">Fuzhou L4 Robotaxi monthly rides</span>
+            </div>
+            <div class="stat">
+                <strong>600+</strong>
+                <span data-zh="自动驾驶卡车测试示范车辆">Autonomous truck test vehicles</span>
+            </div>
+            <div class="stat">
+                <strong>9 分钟</strong>
+                <span data-zh="成宜高速事故处置时间">Chengdu-Yibin incident response</span>
+            </div>
+            <div class="stat">
+                <strong>&gt;95%</strong>
+                <span data-zh="养护病害识别准确率">Maintenance defect accuracy</span>
+            </div>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="核心定位">Core Position</strong>
+            <p data-zh="交通 AI 的关键不是单个模型，而是“车—路—云—网”协同闭环：车端负责毫秒级安全，路侧补齐感知盲区，云端做全局调度、仿真测评与监管。">
+                Transportation AI is not a single model but a vehicle–road–cloud–network closed loop: the vehicle handles millisecond safety, the roadside fills sensing blind spots, and the cloud handles global scheduling, simulation testing and supervision.
+            </p>
+        </div>
+    </section>
+
+    <!-- 一、智能驾驶 -->
+    <section>
+        <h2 data-zh="一、智能驾驶（车端 + 路侧）">1. Intelligent Driving (Vehicle + Roadside)</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🚕</span>
+                <h3 data-zh="乘用车 / Robotaxi">Passenger Cars / Robotaxi</h3>
+                <p data-zh="L4 无人出租已在武汉、福州、重庆落地；福州 973 个信控路口 100% 联网，L4 Robotaxi 月均 7000+ 人次。">
+                    L4 robotaxis operate in Wuhan, Fuzhou and Chongqing; Fuzhou has 973 signalized intersections 100% connected, with 7,000+ monthly L4 Robotaxi rides.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🚛</span>
+                <h3 data-zh="干线重卡编队">Trunk-line Truck Platooning</h3>
+                <p data-zh="高速 / 物流通道货车自动编队，车—站—电网协同补能；截至 2025-12，全国自动驾驶卡车测试示范超 600 辆。">
+                    Highway and logistics corridors use automatic truck platooning with vehicle-station-grid coordinated charging; by Dec 2025, over 600 autonomous trucks are in test/demonstration nationwide.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🏗️</span>
+                <h3 data-zh="封闭场景">Closed Scenarios</h3>
+                <p data-zh="港口无人集卡、园区接驳、矿区卡车，代表：青岛港、宁波舟山港、泸州港。">
+                    Port autonomous container trucks, campus shuttles and mining trucks—examples include Qingdao Port, Ningbo-Zhoushan Port and Luzhou Port.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🧪</span>
+                <h3 data-zh="测评体系">Testing &amp; Evaluation</h3>
+                <p data-zh="AI 生成极端长尾场景，形成“仿真—封闭场—实路”三级测评。">
+                    AI generates extreme long-tail scenarios, forming a three-level evaluation chain: simulation → closed test site → real road.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 二、智慧公路 -->
+    <section>
+        <h2 data-zh="二、智慧公路（路网级）">2. Smart Highways (Network-Level)</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="方向">Area</th>
+                        <th data-zh="落地能力与指标">Capabilities &amp; Metrics</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="运行监测">Operations Monitoring</td>
+                        <td data-zh="ETC + 视频 + 北斗多源融合，事故 / 逆行 / 抛洒物秒级识别；成宜高速 30 秒报警、9 分钟处置。">ETC + video + BeiDou fusion detects accidents, wrong-way driving and debris in seconds; Chengdu-Yibin Expressway alerts in 30 s and responds in 9 min.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="信号与主动管控">Signals &amp; Active Control</td>
+                        <td data-zh="上海 1200+ 路口 AI 调灯上下游联动；成都绕城高峰车速 +10%~18%，成宜事故 −60%。">Shanghai coordinates AI signal timing across 1,200+ intersections; Chengdu Ring Road peak speed +10–18%, Chengdu-Yibin incidents −60%.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="自由流收费">Free-flow Tolling</td>
+                        <td data-zh="多模态识别车辆 + 路径还原，无感通行、特情预判。">Multimodal vehicle recognition and path reconstruction enable free-flow passage and special-case prediction.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="养护巡检">Maintenance Inspection</td>
+                        <td data-zh="“问道”养护大模型，百公里图像识别从 2 天压到 20 分钟，病害准确率 &gt;95%。">"Wendao" maintenance LLM cuts 100 km image inspection from 2 days to 20 minutes, with defect accuracy &gt;95%.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 三、智能铁路 -->
+    <section>
+        <h2 data-zh="三、智能铁路">3. Smart Railways</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🚄</span>
+                <h3 data-zh="多智能体协同驾驶">Multi-Agent Train Operations</h3>
+                <p data-zh="列车群多智能体协同驾驶、行车计划动态优化，提升晚点恢复与运力利用。">
+                    Multi-agent coordinated train driving and dynamic timetable optimization improve delay recovery and capacity utilization.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="机器人巡检与数字孪生">Robotic Inspection &amp; Digital Twins</h3>
+                <p data-zh="接触网 / 轨道 / 隧道机器人巡检，数字孪生做预测性维护与故障亚健康预警。">
+                    Robots inspect catenary, track and tunnels; digital twins support predictive maintenance and early warning of sub-health states.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🏙️</span>
+                <h3 data-zh="枢纽客流与一体化">Hub Flow &amp; Integration</h3>
+                <p data-zh="枢纽客流智能分析，调度—通信—供电一体化协同。">
+                    Intelligent passenger-flow analysis with integrated scheduling, communications and power supply.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 四、智能航运与港口 -->
+    <section>
+        <h2 data-zh="四、智能航运与港口">4. Smart Shipping &amp; Ports</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">⚓</span>
+                <h3 data-zh="港口调度与自动化">Port Scheduling &amp; Automation</h3>
+                <p data-zh="泊位计划从 72 小时编制 1.5 小时压到 1 分钟（钦州港）；闸口无感、堆场集卡协同，外集卡等待 &lt;15 分钟（宁波舟山港）。">
+                    Berth planning cut from 72 h / 1.5 h manual prep to 1 minute (Qinzhou Port); gate-free passage and yard-truck coordination keep external truck waiting &lt;15 min (Ningbo-Zhoushan Port).
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🚢</span>
+                <h3 data-zh="内河 / 沿海智能航行">Inland &amp; Coastal Navigation</h3>
+                <p data-zh="船舶编队智能航行、智能避碰、航标移位 / 蚝排侵占识别、船闸多梯级联合调度。">
+                    Intelligent ship platooning, collision avoidance, buoy displacement/aquaculture intrusion detection and multi-stage lock scheduling.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🌱</span>
+                <h3 data-zh="绿色自动化码头">Green Automated Terminals</h3>
+                <p data-zh="青岛港自动化码头单箱能耗下降 15%。">
+                    Qingdao Port's automated terminal reduced energy per container by 15%.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 五、智慧民航与低空 -->
+    <section>
+        <h2 data-zh="五、智慧民航与低空">5. Smart Aviation &amp; Low-Altitude Mobility</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">✈️</span>
+                <h3 data-zh="机场全域数字感知">Airport Digital Perception</h3>
+                <p data-zh="跑道 / 廊桥预测性维护、“一脸通行”安检、行李视觉追踪。">
+                    Predictive maintenance for runways and jet bridges, face-based security checks and visual baggage tracking.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🚁</span>
+                <h3 data-zh="低空经济">Low-Altitude Economy</h3>
+                <p data-zh="eVTOL 航线规划、无人机山区物资配送、低空空域冲突预警、机巢自动巡检。">
+                    eVTOL route planning, drone delivery in mountainous areas, low-altitude airspace conflict warnings and automated drone-nest inspection.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 六、智慧邮政与货运 -->
+    <section>
+        <h2 data-zh="六、智慧邮政与货运">6. Smart Postal &amp; Freight</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">📦</span>
+                <h3 data-zh="智能分拣与单证">Sorting &amp; Documents</h3>
+                <p data-zh="快件智能分拣、单证智能审校、多式联运运力匹配。">
+                    Smart parcel sorting, automated document review and multimodal capacity matching.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🔗</span>
+                <h3 data-zh="铁水联运">Rail-Water Intermodal</h3>
+                <p data-zh="北部湾港铁水联运中转停留时间下降 20%+。">
+                    Beibu Gulf Port rail-water intermodal transfer dwell time reduced by 20%+.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 七、智能建养 -->
+    <section>
+        <h2 data-zh="七、智能建养（基础设施生命周期）">7. Smart Construction &amp; Maintenance</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🏗️</span>
+                <h3 data-zh="施工进度识别">Construction Progress Recognition</h3>
+                <p data-zh="视觉识别施工进度与现场状态，辅助项目管理。">
+                    Visual recognition of construction progress and site status supports project management.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🌉</span>
+                <h3 data-zh="无人机病害判读">Drone Defect Inspection</h3>
+                <p data-zh="桥梁危岩裂缝无人机判读、隧道拱顶病害标准化读图。">
+                    Drones inspect bridge cracks and dangerous rocks; tunnel crown defects are read with standardized imaging.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 八、智慧出行服务 -->
+    <section>
+        <h2 data-zh="八、智慧出行服务">8. Smart Mobility Services</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">📄</span>
+                <h3 data-zh="大件运输智能审批">Oversized Transport Approval</h3>
+                <p data-zh="审批从 7 天压到 24 小时，高频事项“秒批”，人工核验减少 70%。">
+                    Approval cut from 7 days to 24 hours; high-frequency items get instant approval and manual verification drops by 70%.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🚌</span>
+                <h3 data-zh="动态组线与接驳">Dynamic Routes &amp; Feeder</h3>
+                <p data-zh="跨城快巴动态组线、公交接驳城际；“车路云·听”把风险精准推送到车载屏。">
+                    Dynamic cross-city express bus routing and feeder connections; vehicle-road-cloud audio pushes risks precisely to in-car screens.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 九、智慧货运与多式联运 -->
+    <section>
+        <h2 data-zh="九、智慧货运与多式联运">9. Smart Freight &amp; Multimodal Transport</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🧠</span>
+                <h3 data-zh="综合枢纽智能体">Hub Agents</h3>
+                <p data-zh="上海 DIRS-Agent 做大客流研判，支撑枢纽协同调度。">
+                    Shanghai DIRS-Agent analyzes large passenger flows to support coordinated hub scheduling.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🚚</span>
+                <h3 data-zh="公铁水空数据融通">Mode Integration</h3>
+                <p data-zh="公铁水空数据融通、智能合约单证流转，减少换装与等待。">
+                    Road-rail-water-air data integration and smart-contract document flows reduce transshipment and waiting.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 十、智能安全监管 -->
+    <section>
+        <h2 data-zh="十、智能安全监管">10. Intelligent Safety Supervision</h2>
+
+        <ul class="feature-list">
+            <li>
+                <strong data-zh="疲劳 / 分心驾驶识别：">Fatigue / Distraction Detection:</strong>
+                <span data-zh="识别准确率 &gt;95%，主动预警与干预。">Detection accuracy &gt;95% with proactive alerts and intervention.</span>
+            </li>
+            <li>
+                <strong data-zh="数智化执法：">Digital Enforcement:</strong>
+                <span data-zh="潮汐车道护栏机器人、交管人形机器人劝导违法。">Tidal-lane barrier robots and humanoid traffic robots guide and warn violators.</span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 脉络咬合与收束 -->
+    <section>
+        <h2 data-zh="与整条脉络的咬合">Thread into the Knowledge Map</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="前序层">Layer</th>
+                        <th data-zh="交通里的影子">In Transportation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="multimodal.html" data-zh="多模态 AI">Multimodal AI</a></td>
+                        <td data-zh="摄像头 + 雷达 + 激光雷达 + 北斗 + ETC 的多源融合感知。">Fusion of cameras, radar, LiDAR, BeiDou and ETC.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="agents.html" data-zh="AI 代理">AI Agents</a></td>
+                        <td data-zh="列车群、港口泊位、枢纽调度与 DIRS-Agent 的多智能体协同。">Multi-agent coordination for trains, berths, hubs and DIRS-Agent.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="collaboration.html" data-zh="人机协作">Human-AI Collaboration</a></td>
+                        <td data-zh="远程安全员、智能审批人工兜底、监管机器人辅助执法。">Remote safety operators, human fallback in approvals and robotic enforcement assistance.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="edge.html" data-zh="边缘 AI">Edge AI</a></td>
+                        <td data-zh="车端毫秒级感知、路侧边缘盒、港口与厂区本地推理。">On-vehicle millisecond perception, roadside edge boxes and local port/factory inference.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="green.html" data-zh="绿色 AI">Green AI</a></td>
+                        <td data-zh="编队节油、车网协同补能、自动化码头单箱能耗下降。">Platooning fuel savings, vehicle-grid charging and lower energy per container.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="governance.html" data-zh="治理与安全">Governance &amp; Safety</a></td>
+                        <td data-zh="三级测评准入、责任划分、数据留存与 OTA 签名更新。">Three-level test approval, liability allocation, data retention and signed OTA updates.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="一句话收束">Closing Thought</strong>
+            <p data-zh="交通 AI 的终极考题不是“能不能无人”，而是“在极端长尾、跨系统协同和法律追责下，能不能持续安全地无人”。">
+                The ultimate test for transportation AI is not whether it can be driverless, but whether it can remain safely driverless under extreme long-tail cases, cross-system coordination and legal accountability.
+            </p>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="applications.html">
+                <span class="emoji">🗂️</span>
+                <h3 data-zh="全部应用">All Applications</h3>
+                <p data-zh="返回十二个领域总览。">Back to the overview.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="edge.html">
+                <span class="emoji">📱</span>
+                <h3 data-zh="边缘 AI">Edge AI</h3>
+                <p data-zh="为什么自动驾驶与路侧感知必须边缘闭环。">Why autonomous driving and roadside sensing must close the loop at the edge.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="governance.html">
+                <span class="emoji">🛡️</span>
+                <h3 data-zh="治理与安全">Governance &amp; Safety</h3>
+                <p data-zh="物理世界误动作、事故追责与 OTA 安全边界。">Physical misactions, accident liability and OTA security boundaries.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="quiz.html">
+                <span class="emoji">🎯</span>
+                <h3 data-zh="知识测试">Quiz</h3>
+                <p data-zh="检验你对智能交通的理解。">Test your understanding of smart transportation.</p>
+                <span class="more" data-zh="测试 →">Test →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security &amp; Misuse | 安全与滥用风险</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" data-zh="实际应用">Applications</a>
+            <a href="risks.html" class="active" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="models.html" data-zh="模型选型">Models</a>
+            <a href="future.html" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">RISKS · SECURITY &amp; MISUSE</span>
+    <h1 data-zh="安全与滥用">Security &amp; Misuse</h1>
+    <p data-zh="AI 被主动武器化——网络攻击平民化、生物武器 DIY 化、认知战自动化、物理破坏远程化，把前面所有风险从“意外”升级为“蓄意”，从“被动承受”升级为“主动打击”。">
+        AI is actively weaponized—cyberattacks democratized, bioweapons DIY-ized, cognitive warfare automated and physical destruction remote-enabled, upgrading all previous risks from "accidental" to "deliberate" and from "passive exposure" to "active attack".
+    </p>
+</section>
+
+<main>
+    <!-- 核心判断 -->
+    <section>
+        <h2 data-zh="核心判断">Core Judgment</h2>
+        <div class="callout warn">
+            <strong data-zh="安全与滥用怕的是">What Security &amp; Misuse Make Us Fear</strong>
+            <p data-zh="AI 被主动武器化——网络攻击平民化、生物武器 DIY 化、认知战自动化、物理破坏远程化，它把前面所有风险从“意外”升级为“蓄意”，从“被动承受”升级为“主动打击”。">
+                AI is actively weaponized—cyberattacks democratized, bioweapons DIY-ized, cognitive warfare automated and physical destruction remote-enabled. It upgrades all previous risks from "accidental" to "deliberate" and from "passive exposure" to "active attack".
+            </p>
+        </div>
+    </section>
+
+    <!-- 一、四大战场 -->
+    <section>
+        <h2 data-zh="一、安全与滥用的四大战场">1. Four Battlefields of Security &amp; Misuse</h2>
+
+        <h3 class="sub-title" data-zh="1. 网络安全：AI 降低攻击门槛">1. Cyber Security: AI Lowers the Attack Barrier</h3>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="攻击类型">Attack Type</th>
+                        <th data-zh="AI 在做什么">What AI Does</th>
+                        <th data-zh="危害">Harm</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="自动化漏洞挖掘">Automated Vulnerability Discovery</td>
+                        <td data-zh="AI 自动扫描代码、找 0day 漏洞，速度超人类百倍。">AI automatically scans code and finds 0-day vulnerabilities 100× faster than humans.</td>
+                        <td data-zh="大规模入侵。">Large-scale intrusions.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="钓鱼 / 社工攻击">Phishing / Social Engineering</td>
+                        <td data-zh="AI 生成高度个性化的钓鱼邮件 / 短信，语音克隆冒充老板 / 家人。">AI generates highly personalized phishing emails/SMS and clones voices to impersonate bosses/family.</td>
+                        <td data-zh="企业被骗转账、个人被盗号。">Corporate wire fraud and personal account theft.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="恶意代码生成">Malware Generation</td>
+                        <td data-zh="大模型辅助写病毒 / 勒索软件，降低犯罪技术门槛。">LLMs assist in writing viruses/ransomware, lowering technical barriers for crime.</td>
+                        <td data-zh="勒索攻击泛滥。">Rampant ransomware attacks.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="密码破解">Password Cracking</td>
+                        <td data-zh="AI 加速暴力破解、指纹 / 人脸伪造。">AI accelerates brute-force attacks and fingerprints/face forgery.</td>
+                        <td data-zh="账户沦陷。">Compromised accounts.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="DDoS 放大">DDoS Amplification</td>
+                        <td data-zh="AI 控制僵尸网络，智能调度攻击流量。">AI controls botnets and intelligently schedules attack traffic.</td>
+                        <td data-zh="服务瘫痪。">Service outages.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="关键变化">Key Shift</strong>
+            <p data-zh="过去需要资深黑客团队才能做的事，现在一个不懂代码的人用自然语言就能指挥 AI 完成。">
+                Tasks that once required a seasoned hacker team can now be directed in natural language by someone who cannot code.
+            </p>
+        </div>
+
+        <h3 class="sub-title" data-zh="2. 物理安全：从数字世界打到现实世界">2. Physical Security: From Digital to Real World</h3>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="场景">Scenario</th>
+                        <th data-zh="滥用方式">Abuse Mode</th>
+                        <th data-zh="后果">Consequence</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="自主武器">Autonomous Weapons</td>
+                        <td data-zh="无人机 + AI 目标识别，自主决定攻击谁。">Drones + AI target recognition decide whom to strike autonomously.</td>
+                        <td data-zh="无人类授权的致命打击。">Lethal strikes without human authorization.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="关键基础设施攻击">Critical Infrastructure Attacks</td>
+                        <td data-zh="AI 入侵电网 / 水厂 / 核电站控制系统。">AI intrudes into power grid, water plant and nuclear plant control systems.</td>
+                        <td data-zh="大面积停电 / 停水 / 核泄漏。">Widespread outages or nuclear leaks.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="制造 AI 被劫持">Hijacked Manufacturing AI</td>
+                        <td data-zh="黑客篡改 PLC 参数、质检模型。">Hackers tamper with PLC parameters and QA models.</td>
+                        <td data-zh="废批次、设备损毁、人身伤害。">Scrapped batches, equipment damage and injuries.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="交通 AI 被攻击">Attacked Transportation AI</td>
+                        <td data-zh="对抗样本欺骗自动驾驶感知系统（贴纸让停车标志变限速牌）。">Adversarial samples fool autonomous driving perception (stickers turn stop signs into speed signs).</td>
+                        <td data-zh="车祸。">Crashes.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="安防 AI 被绕过">Bypassed Security AI</td>
+                        <td data-zh="对抗样本让监控看不见人、人脸被误识。">Adversarial samples blind surveillance to people or misidentify faces.</td>
+                        <td data-zh="非法闯入。">Unauthorized entry.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3 class="sub-title" data-zh="3. 生物安全：AI4S 的双刃剑（双重用途）">3. Biosecurity: The Double-Edged Sword of AI4S</h3>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="滥用方向">Abuse Direction</th>
+                        <th data-zh="具体表现">Manifestation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="病原体设计">Pathogen Design</td>
+                        <td data-zh="AI 辅助设计更致命 / 更耐药 / 更易传播的病毒。">AI aids in designing more lethal, drug-resistant and transmissible viruses.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="生物武器平民化">Democratization of Bioweapons</td>
+                        <td data-zh="过去需要国家级实验室，现在个人 + AI + 合成生物学就能尝试。">What once needed national labs can now be attempted by individuals + AI + synthetic biology.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="基因编辑滥用">Gene Editing Abuse</td>
+                        <td data-zh="AI 设计 CRISPR 靶点，用于非治疗性增强（优生学）。">AI designs CRISPR targets for non-therapeutic enhancement (eugenics).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="毒素合成">Toxin Synthesis</td>
+                        <td data-zh="AI 逆向推导毒素分子结构，指导化学合成。">AI reverse-engineers toxin structures to guide chemical synthesis.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="最大潜在杀伤力">Highest Potential Lethality</strong>
+            <p data-zh="这是所有风险里潜在杀伤力最大的——一次成功滥用，代价是百万级生命。">
+                This carries the highest potential lethality of all risks—one successful abuse could cost millions of lives.
+            </p>
+        </div>
+
+        <h3 class="sub-title" data-zh="4. 社会安全：认知战与操控">4. Social Security: Cognitive Warfare &amp; Manipulation</h3>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="场景">Scenario</th>
+                        <th data-zh="滥用方式">Abuse Mode</th>
+                        <th data-zh="后果">Consequence</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="选举干预">Election Interference</td>
+                        <td data-zh="AI 批量生成虚假信息、深度伪造候选人视频 / 音频。">AI mass-produces misinformation and deepfakes of candidates.</td>
+                        <td data-zh="民主进程被操纵。">Manipulated democratic processes.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="社会分裂">Social Division</td>
+                        <td data-zh="AI 精准投放极端内容，放大群体对立。">AI precisely targets extreme content to amplify group polarization.</td>
+                        <td data-zh="骚乱、内战风险。">Riots and civil conflict risk.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="大规模监控">Mass Surveillance</td>
+                        <td data-zh="政府用 AI 做全民行为预测、社会信用评分。">Governments use AI for population behavior prediction and social credit scoring.</td>
+                        <td data-zh="极权化风险。">Totalitarian risk.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="心理操控">Psychological Manipulation</td>
+                        <td data-zh="AI 陪伴产品操控用户情绪、诱导消费 / 极端行为。">AI companion products manipulate emotions and induce spending/extreme behavior.</td>
+                        <td data-zh="心理健康危机。">Mental health crisis.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="儿童性虐待材料（CSAM）">CSAM</td>
+                        <td data-zh="AI 生成逼真儿童色情内容。">AI generates realistic child sexual abuse material.</td>
+                        <td data-zh="法律与道德双重灾难。">Legal and moral catastrophe.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 二、行业映射 -->
+    <section>
+        <h2 data-zh="二、安全与滥用在各行业的映射">2. Industry Mapping of Security &amp; Misuse</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="行业">Industry</th>
+                        <th data-zh="安全 / 滥用风险">Security / Misuse Risk</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="app-banking.html" data-zh="金融 AI">Finance AI</a></td>
+                        <td data-zh="AI 自动化高频交易被操纵 → 闪崩；AI 生成假财报 → 市场欺诈。">Manipulated AI high-frequency trading → flash crashes; AI-generated fake earnings → market fraud.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-healthcare.html" data-zh="医疗 AI">Healthcare AI</a></td>
+                        <td data-zh="篡改诊断模型 → 误诊；生成假处方 → 药物滥用。">Tampered diagnostic models → misdiagnosis; fake prescriptions → drug abuse.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-legal.html" data-zh="法律 AI">Legal AI</a></td>
+                        <td data-zh="提示注入让 AI 生成有利对方的文书；伪造证据。">Prompt injection makes AI generate documents favoring the opposing side; forged evidence.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-industry.html" data-zh="制造 AI">Manufacturing AI</a></td>
+                        <td data-zh="黑客劫持排产 / 质检模型 → 生产事故。">Hackers hijack scheduling/QA models → production accidents.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-agriculture.html" data-zh="农业 AI">Agriculture AI</a></td>
+                        <td data-zh="篡改气象预警 → 农民误判 → 绝收。">Tampered weather alerts → farmers misjudge → total crop loss.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-entertainment.html" data-zh="娱乐 AI">Entertainment AI</a></td>
+                        <td data-zh="深度伪造用于诈骗 / 勒索 / 政治抹黑。">Deepfakes used for fraud, extortion and political smearing.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-security.html" data-zh="安防 AI">Security AI</a></td>
+                        <td data-zh="对抗样本让监控失明；AI 被用于控制监控网络实施镇压。">Adversarial samples blind surveillance; AI used to control camera networks for repression.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-research.html" data-zh="科研 AI">Research AI</a></td>
+                        <td data-zh="数据投毒 → 模型输出被操控；研究成果被用于武器设计。">Data poisoning → manipulated model outputs; research repurposed for weapons.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-support.html" data-zh="客服 AI">Support AI</a></td>
+                        <td data-zh="语音克隆冒充客服骗走用户资金。">Voice cloning impersonates support agents to steal user funds.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="app-transport.html" data-zh="交通 AI">Transportation AI</a></td>
+                        <td data-zh="对抗攻击让自动驾驶“看不见”行人。">Adversarial attacks make autonomous vehicles "blind" to pedestrians.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 三、与前面所有风险的关系 -->
+    <section>
+        <h2 data-zh="三、安全与滥用 vs 前面所有风险的关系">3. Relationship to All Previous Risks</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="风险">Risk</th>
+                        <th data-zh="性质">Nature</th>
+                        <th data-zh="和“安全与滥用”的关系">Relation to Security &amp; Misuse</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="privacy.html" data-zh="数据隐私">Data Privacy</a></td>
+                        <td data-zh="被动泄露">Passive leakage</td>
+                        <td data-zh="被滥用者主动窃取。">Actively stolen by abusers.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="bias.html" data-zh="算法偏见">Algorithmic Bias</a></td>
+                        <td data-zh="系统性歧视">Systemic discrimination</td>
+                        <td data-zh="被滥用者故意植入偏见。">Bias deliberately injected by abusers.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="misinfo.html" data-zh="错误信息">Misinformation</a></td>
+                        <td data-zh="认知污染">Cognitive pollution</td>
+                        <td data-zh="被滥用者主动制造 + 规模化分发。">Actively manufactured and distributed at scale by abusers.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="dependence.html" data-zh="过度依赖">Over-reliance</a></td>
+                        <td data-zh="能力退化">Capability degradation</td>
+                        <td data-zh="被滥用者利用人的依赖实施攻击（如：AI 客服被劫持骗用户）。">Abusers exploit human dependence to attack (e.g., hijacked support AI defrauds users).</td>
+                    </tr>
+                    <tr>
+                        <td><a href="energy.html" data-zh="能耗与成本">Energy &amp; Cost</a></td>
+                        <td data-zh="资源透支">Resource depletion</td>
+                        <td data-zh="被滥用者劫持算力资源挖矿 / 攻击。">Compute hijacked by abusers for mining or attacks.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="武器化版本">Weaponized Version</strong>
+            <p data-zh="安全与滥用是前面所有风险的“武器化版本”：隐私泄露变成主动窃取，偏见变成定向歧视，错误信息变成认知战，过度依赖变成社会工程学攻击。">
+                Security &amp; misuse are the "weaponized versions" of all previous risks: privacy leaks become active theft, bias becomes targeted discrimination, misinformation becomes cognitive warfare and over-reliance becomes social engineering.
+            </p>
+        </div>
+    </section>
+
+    <!-- 四、与整条脉络的咬合 -->
+    <section>
+        <h2 data-zh="四、与整条脉络的咬合">4. Integration with the Tech Stack</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="前序层">Layer</th>
+                        <th data-zh="安全 / 滥用风险的影子">Security / Misuse Manifestation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="multimodal.html" data-zh="多模态 AI">Multimodal AI</a></td>
+                        <td data-zh="文生图 / 文生视频 / 语音克隆是深度伪造 + 社工攻击的技术底座。">Text-to-image/video and voice cloning are the technical foundation of deepfakes and social engineering.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="agents.html" data-zh="AI 代理">AI Agents</a></td>
+                        <td data-zh="Agent 自主执行 → 被劫持后自主攻击，速度和规模远超人类。">Autonomous Agents → once hijacked, attack autonomously at speeds and scales far beyond humans.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="science.html" data-zh="AI 与科学">AI4S</a></td>
+                        <td data-zh="科学发现双向赋能：既能设计新药也能设计病毒。">Two-way scientific enablement: can design new drugs as well as viruses.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="collaboration.html" data-zh="人机协作">Human-AI Collaboration</a></td>
+                        <td data-zh="人过度信任 AI → 被 AI 辅助的攻击骗过（如：伪造老板语音让财务转账）。">Excessive human trust in AI → fooled by AI-assisted attacks (e.g., fake boss voice ordering wire transfers).</td>
+                    </tr>
+                    <tr>
+                        <td><a href="governance.html" data-zh="治理与安全">Governance &amp; Safety</a></td>
+                        <td data-zh="红队测试、对抗训练、安全沙箱、模型水印、出口管制。">Red teaming, adversarial training, security sandboxes, model watermarks and export controls.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="edge.html" data-zh="边缘 AI">Edge AI</a></td>
+                        <td data-zh="端侧设备被劫持 → 僵尸网络；物理世界攻击入口。">Hijacked edge devices → botnets; entry points for physical-world attacks.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="green.html" data-zh="绿色 AI">Green AI</a></td>
+                        <td data-zh="劫持 AI 算力挖矿 → 能耗异常飙升。">Hijacked AI compute for crypto mining → abnormal spikes in energy use.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="quantum.html" data-zh="AI 与量子">AI &amp; Quantum</a></td>
+                        <td data-zh="远期：量子计算破解现有加密 → 所有 AI 安全体系重构。">Long-term: quantum computing breaks current encryption → entire AI security stack must be rebuilt.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 五、特殊性 -->
+    <section>
+        <h2 data-zh="五、安全与滥用的特殊性（为什么它是最紧迫的风险）">5. Why Security &amp; Misuse Are the Most Urgent Risks</h2>
+
+        <ul class="feature-list">
+            <li>
+                <strong data-zh="门槛骤降：">Barrier Collapse:</strong>
+                <span data-zh="不需要编程能力，自然语言就能指挥 AI 实施攻击。">No coding skills needed; natural language can direct AI to launch attacks.</span>
+            </li>
+            <li>
+                <strong data-zh="速度极快：">Extreme Speed:</strong>
+                <span data-zh="AI 自动化攻击可以在分钟级扫描全网、发起攻击，人类响应来不及。">Automated attacks can scan the entire web and launch strikes within minutes, faster than human response.</span>
+            </li>
+            <li>
+                <strong data-zh="溯源困难：">Hard to Trace:</strong>
+                <span data-zh="AI 生成的攻击代码 / 假内容难以追踪到真实攻击者。">AI-generated attack code and fake content are hard to trace to real attackers.</span>
+            </li>
+            <li>
+                <strong data-zh="军民两用模糊：">Dual-Use Ambiguity:</strong>
+                <span data-zh="同一套 AI 技术，今天用于医疗诊断，明天可以被武器化。">The same AI tech used for medical diagnosis today can be weaponized tomorrow.</span>
+            </li>
+            <li>
+                <strong data-zh="全球监管碎片化：">Fragmented Global Regulation:</strong>
+                <span data-zh="各国 AI 安全法规不一致，攻击者在监管洼地操作。">Inconsistent AI security laws across countries allow attackers to operate in regulatory havens.</span>
+            </li>
+            <li>
+                <strong data-zh="防御永远滞后：">Defense Always Lags:</strong>
+                <span data-zh="攻击方只需要找到一个漏洞，防御方要堵住所有漏洞。">Attackers only need one vulnerability; defenders must close them all.</span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 收束 -->
+    <section>
+        <h2 data-zh="一句话收束">Closing Thought</h2>
+        <div class="callout warn">
+            <p data-zh="安全与滥用把 AI 从“效率工具”变成“进攻性武器”：当攻击门槛被自然语言抹平、防御永远慢半拍，唯一可行的路径是把安全左移——对抗训练、红队测试、权限沙箱、内容溯源与国际协同，必须在部署之前就位，而不是出事之后补救。">
+                Security &amp; misuse turn AI from an efficiency tool into an offensive weapon. When natural language erases attack barriers and defense always lags, the only viable path is shifting security left—adversarial training, red teaming, permission sandboxes, provenance tracking and international coordination must be in place before deployment, not after incidents.
+            </p>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="risks.html">
+                <span class="emoji">⚖️</span>
+                <h3 data-zh="优点与风险">Pros &amp; Risks</h3>
+                <p data-zh="返回风险总览，查看隐私、偏见、错误信息、就业、依赖、能耗等议题。">Back to the risk overview for privacy, bias, misinformation, jobs, dependence and energy.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="governance.html">
+                <span class="emoji">🛡️</span>
+                <h3 data-zh="治理与安全">Governance &amp; Safety</h3>
+                <p data-zh="红队、护栏、沙箱、水印与合规框架如何防御滥用。">How red teaming, guardrails, sandboxes, watermarks and compliance defend against misuse.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="misinfo.html">
+                <span class="emoji">📰</span>
+                <h3 data-zh="错误信息">Misinformation</h3>
+                <p data-zh="深度伪造、信息操纵与认知战的另一面。">The other side of deepfakes, information manipulation and cognitive warfare.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="quiz.html">
+                <span class="emoji">🎯</span>
+                <h3 data-zh="知识测试">Quiz</h3>
+                <p data-zh="用测验检验你对 AI 安全与滥用风险的理解。">Test your understanding of AI security and misuse risks.</p>
+                <span class="more" data-zh="测试 →">Test →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthcare AI | 医疗健康人工智能</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" class="active" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="models.html" data-zh="模型选型">Models</a>
+            <a href="future.html" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">APPLICATION · 01 · HEALTHCARE</span>
+    <h1 data-zh="医疗健康">Healthcare</h1>
+    <p data-zh="AI 在医学影像与病理、临床决策支持、生成式病历、手术机器人、慢病管理、药物研发、医院管理与公共卫生中的落地。核心是“辅助而非替代”，医生双签与全程留痕是底线。">
+        AI across medical imaging and pathology, clinical decision support, generative records, surgical robotics, chronic care, drug discovery, hospital operations and public health. Core principle: assist rather than replace, with dual sign-off and audit trails.
+    </p>
+</section>
+
+<main>
+    <!-- 概览与关键指标 -->
+    <section>
+        <h2 data-zh="领域概述">Overview</h2>
+        <p data-zh="医疗是高价值、高风险、强证据链的场景。AI 主要承担初筛、圈重点、结构化、候选方案生成与流程提效，最终诊断、处方与法律责任仍由医生承担。">
+            Healthcare is high-value, high-risk and demands strong evidence chains. AI handles pre-screening, highlighting, structuring, candidate generation and workflow efficiency, while final diagnosis, prescriptions and legal responsibility remain with physicians.
+        </p>
+
+        <div class="stats">
+            <div class="stat">
+                <strong>130+</strong>
+                <span data-zh="AI 影像三类证数量（截至 2026 年中）">AI imaging Class III certificates (mid-2026)</span>
+            </div>
+            <div class="stat">
+                <strong>7–10 → 3–4 天</strong>
+                <span data-zh="病理报告等待时间压缩">Pathology report wait time cut</span>
+            </div>
+            <div class="stat">
+                <strong>35 → 18 分钟</strong>
+                <span data-zh="智能导诊缩短候诊">Smart triage cuts waiting</span>
+            </div>
+            <div class="stat">
+                <strong>110+</strong>
+                <span data-zh="协和专病智能体数量">PUMCH specialty agents</span>
+            </div>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="核心定位">Core Position</strong>
+            <p data-zh="多模态 AI 让影像、病理、检验、病历、基因联合分析；Agent 负责连续随访与多步推理；边缘 AI 让可穿戴与基层盒子离线可用；治理安全定谁签字、谁担责、数据出不出端。">
+                Multimodal AI unites imaging, pathology, labs, records and genomics; Agents handle follow-ups and multi-step reasoning; Edge AI keeps wearables and primary-care boxes working offline; Governance &amp; Safety decide who signs, who is accountable and whether data leaves the device.
+            </p>
+        </div>
+    </section>
+
+    <!-- 一、医学影像与病理 -->
+    <section>
+        <h2 data-zh="一、医学影像与病理（最成熟、三类证最密集）">1. Medical Imaging &amp; Pathology (Most Mature)</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🩻</span>
+                <h3 data-zh="影像辅助诊断">Imaging Assistance</h3>
+                <p data-zh="覆盖肺结节 CT、冠脉斑块、脑卒中分型、骨关节损伤，以及乳腺 / 眼底（糖网、青光眼、AMD）筛查。">
+                    Covers lung nodule CT, coronary plaque, stroke typing, musculoskeletal injury, and breast/fundus screening (DR, glaucoma, AMD).
+                </p>
+                <p data-zh="AI 做分割 + 分级 + 危急值预警，医生双签前先圈重点区。">
+                    AI performs segmentation, grading and critical-value alerts, highlighting key regions before physician dual sign-off.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🔬</span>
+                <h3 data-zh="病理大模型">Pathology Foundation Models</h3>
+                <p data-zh="瑞金 RuiPath 类系统数秒扫全片、标可疑区，覆盖常见癌种日常诊断任务，报告等待从 7–10 天压到 3–4 天；宫颈刮片阴性当日出。">
+                    Systems like Ruijin RuiPath scan whole slides in seconds and flag suspicious regions across common cancers, cutting report wait from 7–10 days to 3–4 days; negative Pap smears return same-day.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🩺</span>
+                <h3 data-zh="核医学与超声">Nuclear Medicine &amp; Ultrasound</h3>
+                <p data-zh="核医学分诊拿下首张三类证；产科 Ⅲ 级超声从 30 分钟压到 10 分钟；心超智能体已进入千余家机构。">
+                    Nuclear medicine triage obtained the first Class III certificate; level-III obstetric ultrasound dropped from 30 to 10 minutes; echocardiography agents are deployed in 1,000+ institutions.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 二、CDSS 与专科智能体 -->
+    <section>
+        <h2 data-zh="二、临床决策支持（CDSS）与专科智能体">2. Clinical Decision Support &amp; Specialty Agents</h2>
+
+        <p data-zh="多模态融合影像 + 病历 + 检验 + 基因，做风险分层、预后预测、用药冲突审查。专科 Agent 矩阵已在大型三甲落地：">
+            Multimodal fusion of imaging + records + labs + genomics enables risk stratification, prognosis and drug-interaction checks. Specialty Agent matrices are deployed in top hospitals:
+        </p>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="机构 / 场景">Institution / Scenario</th>
+                        <th data-zh="能力与指标">Capability &amp; Metrics</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="北京协和医院">PUMCH</td>
+                        <td data-zh="110+ 专病智能体（罕见病 / 心肺影像 / 放疗等）">110+ specialty Agents (rare diseases, cardiopulmonary imaging, radiotherapy, etc.)</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="北京天坛医院">Beijing Tiantan Hospital</td>
+                        <td data-zh="颅脑 CT 全病种覆盖 94 种病，准确率 87.8%">Cranial CT covers 94 diseases with 87.8% accuracy</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="北京安贞医院">Beijing Anzhen Hospital</td>
+                        <td data-zh="心超决策智能体，辅助超声诊断与风险评估">Echocardiography decision Agent for ultrasound diagnosis and risk assessment</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="急诊预判">Emergency Triage</td>
+                        <td data-zh="生命体征 + 病史实时预判急性心梗，缩短识别时间">Real-time vital signs + history predict acute MI and shorten recognition time</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 三、生成式病历与患者服务 -->
+    <section>
+        <h2 data-zh="三、生成式病历与患者服务（大模型主战场）">3. Generative Records &amp; Patient Services</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">📝</span>
+                <h3 data-zh="病历 / 护理记录生成">Record Generation</h3>
+                <p data-zh="语音问诊 → 结构化病历；护病对话 → 护理记录。台湾大学系实测每周 1500+ 病历摘要，CT/MRI 报告医师未修改率 96%。">
+                    Voice consultation → structured records; nurse-patient dialogue → nursing notes. NTU-affiliated systems produced 1,500+ summaries weekly with a 96% no-edit rate on CT/MRI reports.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🧑‍⚕️</span>
+                <h3 data-zh="数字人陪诊">Digital Patient Companion</h3>
+                <p data-zh="诊前预问诊、诊中云陪诊、诊后智能随访、报告解读（带置信度 + 人工审核提示）。">
+                    Pre-visit intake, in-visit cloud accompaniment, post-visit follow-up and report interpretation with confidence scores and human-review prompts.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🧭</span>
+                <h3 data-zh="智能导诊">Smart Triage</h3>
+                <p data-zh="把候诊时间从 35 分钟压缩到 18 分钟，优化分诊与检查预约。">
+                    Cuts waiting time from 35 to 18 minutes by optimizing triage and exam scheduling.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 四、手术与康复机器人 -->
+    <section>
+        <h2 data-zh="四、手术与康复机器人（人机协作的物理层）">4. Surgical &amp; Rehab Robotics (Physical Layer)</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="手术机器人">Surgical Robotics</h3>
+                <p data-zh="术前规划、术中导航、腔镜 / 骨科 / 神经外科机器人；5G + AI 远程指导基层手术。">
+                    Pre-op planning, intra-op navigation, laparoscopic/orthopedic/neurosurgical robots; 5G + AI remote guidance for primary hospitals.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🦿</span>
+                <h3 data-zh="康复机器人">Rehabilitation Robotics</h3>
+                <p data-zh="外骨骼步态分析，针灸 / 艾灸机器人（穴位识别 + 温控）。">
+                    Exoskeleton gait analysis and acupuncture/moxibustion robots with acupoint recognition and temperature control.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 五、慢病管理与可穿戴 -->
+    <section>
+        <h2 data-zh="五、慢病管理与可穿戴（边缘 AI 典型场景）">5. Chronic Care &amp; Wearables (Edge AI)</h2>
+
+        <p data-zh="血糖仪预测低血糖、远程心电识别房颤、手环血压 / 睡眠趋势、老年跌倒监测。模型跑在端侧或边缘盒，原始数据不出端。">
+            CGM predicts hypoglycemia, remote ECG detects AFib, bands track blood pressure/sleep trends, and fall detection protects seniors. Models run on-device or on edge boxes; raw data never leaves the device.
+        </p>
+
+        <div class="callout">
+            <strong data-zh="与前序话题咬合">Link to Edge AI &amp; Governance</strong>
+            <p data-zh="正好接“边缘 AI + 治理安全”那层：毫秒级感知与隐私闭环在端侧完成，上传的只是脱敏结果与告警。">
+                Directly connects to Edge AI + Governance: millisecond sensing and privacy loops stay on-device, uploading only de-identified results and alerts.
+            </p>
+        </div>
+    </section>
+
+    <!-- 六、药物研发与 AI4S -->
+    <section>
+        <h2 data-zh="六、药物研发与 AI4S">6. Drug Discovery &amp; AI for Science</h2>
+
+        <p data-zh="覆盖靶点发现、分子生成、亲和力 / 耐药预测、逆合成、临床试验入组匹配与不良反应监测。">
+            Covers target discovery, molecule generation, affinity/resistance prediction, retrosynthesis, clinical trial matching and adverse event monitoring.
+        </p>
+
+        <div class="steps">
+            <div class="step">
+                <span class="step-num">1</span>
+                <h3 data-zh="靶点与口袋">Target &amp; Pocket</h3>
+                <p data-zh="定位靶点结合口袋与关键位点。">Identify binding pockets and key sites.</p>
+            </div>
+            <div class="step">
+                <span class="step-num">2</span>
+                <h3 data-zh="位姿与亲和力">Pose &amp; Affinity</h3>
+                <p data-zh="预测分子结合位姿与亲和力 / 耐药性。">Predict binding pose, affinity and resistance.</p>
+            </div>
+            <div class="step">
+                <span class="step-num">3</span>
+                <h3 data-zh="反向筛选">Reverse Screening</h3>
+                <p data-zh="统一模型贯通“靶点—口袋—位姿—亲和—反向筛选”。">Unified models span target–pocket–pose–affinity–screening.</p>
+            </div>
+            <div class="step">
+                <span class="step-num">4</span>
+                <h3 data-zh="中试与临床">Pilot &amp; Clinical</h3>
+                <p data-zh="北京中试基地 33 条管线对接药企，淋巴瘤 I 期已完成。">Beijing pilot base links 33 pipelines to pharma; lymphoma Phase I completed.</p>
+            </div>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="基因与多组学">Genomics &amp; Multi-omics</strong>
+            <p data-zh="儿童急淋基因诊断进入临床决策系统，多组学分子分型辅助精准治疗。">
+                Pediatric ALL genetic diagnosis is integrated into clinical decision systems; multi-omics molecular typing supports precision therapy.
+            </p>
+        </div>
+    </section>
+
+    <!-- 七、医院管理与医保支付 -->
+    <section>
+        <h2 data-zh="七、医院管理与医保支付">7. Hospital Management &amp; Insurance</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="方向">Area</th>
+                        <th data-zh="落地内容">Deployment</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="运营管理">Operations</td>
+                        <td data-zh="床位预测、智能排班（候诊 −30%）、智慧药房（处方前置审核、调剂核对）、电子病历质控、耗材物流、财务审计预警。">Bed forecasting, smart scheduling (waiting −30%), smart pharmacy (pre-review, dispensing checks), EMR QA, supply logistics and financial audit alerts.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="医保支付破局">Insurance Breakthrough</td>
+                        <td data-zh="2026 年 AI 辅助诊断（肺结节、糖网、心电等 12 类）纳入医保乙类，三级医院先铺，基层后延——商业化从“自费采购”转“医保分担”。">In 2026, AI-assisted diagnosis (12 categories incl. lung nodules, DR, ECG) enters Class B insurance coverage, starting at tertiary hospitals and extending to primary care—shifting commercialization from self-funded to insurance-shared.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 八、公共卫生与基层公卫 -->
+    <section>
+        <h2 data-zh="八、公共卫生与基层公卫">8. Public Health &amp; Primary Care</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">📡</span>
+                <h3 data-zh="传染病多点触发预警">Outbreak Early Warning</h3>
+                <p data-zh="融合搜索、社交与门诊数据，流感 / 传染病预警可提前约 14 天。">
+                    Fuses search, social and clinic data to warn of flu/infectious disease outbreaks ~14 days earlier.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🧪</span>
+                <h3 data-zh="高危人群筛查">High-risk Screening</h3>
+                <p data-zh="慢病高危人群筛查、疫苗预约问答与区域医疗资源调度。">
+                    Chronic disease high-risk screening, vaccine appointment Q&amp;A and regional resource dispatch.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 九、监管红线 -->
+    <section>
+        <h2 data-zh="九、监管红线（治理安全层）">9. Regulatory Red Lines (Governance &amp; Safety)</h2>
+
+        <div class="paradigm-stack">
+            <div class="paradigm-item">
+                <strong data-zh="L1 信息 / 患教：备案宽松">L1 Information / Patient Education: Light Filing</strong>
+                <p data-zh="健康科普、导诊问答等低风险场景，备案要求相对宽松。">
+                    Low-risk scenarios such as health education and triage Q&amp;A have lighter filing requirements.
+                </p>
+            </div>
+            <div class="paradigm-item">
+                <strong data-zh="L2 辅助诊断 / 病历生成：省级卫健备案">L2 Assisted Diagnosis / Record Generation: Provincial Filing</strong>
+                <p data-zh="需要省级卫健部门备案，强调人工复核与责任边界。">
+                    Requires provincial health commission filing, emphasizing human review and liability boundaries.
+                </p>
+            </div>
+            <div class="paradigm-item fourth">
+                <strong data-zh="L3 独立诊断 / 治疗决策：NMPA 三类医疗器械">L3 Independent Diagnosis / Treatment: NMPA Class III</strong>
+                <p data-zh="按三类医疗器械走 NMPA 审批；截至 2026 年中，AI 影像三类证已 130+ 款。">
+                    Follows NMPA Class III medical device approval; by mid-2026, 130+ AI imaging Class III certificates have been issued.
+                </p>
+            </div>
+        </div>
+
+        <h3 class="sub-title" data-zh="硬约束">Hard Constraints</h3>
+        <ul class="feature-list">
+            <li><strong data-zh="数据脱敏 + 伦理审查：">De-identification + Ethics Review:</strong> <span data-zh="训练与部署均需通过伦理与隐私审查。">Both training and deployment require ethics and privacy review.</span></li>
+            <li><strong data-zh="幻觉率基准：">Hallucination Benchmark:</strong> <span data-zh="草案提出医疗场景幻觉率 &lt; 2%。">Draft proposals set a hallucination rate &lt; 2% for medical scenarios.</span></li>
+            <li><strong data-zh="置信度评分：">Confidence Scoring:</strong> <span data-zh="模型输出需附带置信度，低置信度必须提示人工复核。">Model outputs must include confidence; low confidence triggers human review.</span></li>
+            <li><strong data-zh="强制人工复核与医生最终签字：">Mandatory Human Review &amp; Final Sign-off:</strong> <span data-zh="高风险诊疗必须保留人工终审与医生签字。">High-risk diagnosis and treatment must retain human final review and physician sign-off.</span></li>
+            <li><strong data-zh="全程留痕：">Full Audit Trail:</strong> <span data-zh="输入、模型版本、输出与复核记录全程可追溯。">Inputs, model versions, outputs and review records must be fully traceable.</span></li>
+        </ul>
+    </section>
+
+    <!-- 十、一句话收束进知识地图 -->
+    <section>
+        <h2 data-zh="十、收束进知识地图">10. Thread into the Knowledge Map</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="技术层">Layer</th>
+                        <th data-zh="在医疗中的角色">Role in Healthcare</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="multimodal.html" data-zh="多模态 AI">Multimodal AI</a></td>
+                        <td data-zh="看片 + 听诊 + 读病历 + 读基因的输入能力。">Input capability to see scans, hear consultations, read records and read genomes.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="agents.html" data-zh="AI 代理">AI Agents</a></td>
+                        <td data-zh="连续随访 + 多步推理 + 工具调用的执行闭环。">Execution loops for continuous follow-up, multi-step reasoning and tool calls.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="science.html" data-zh="AI 与科学">AI for Science</a></td>
+                        <td data-zh="靶点、分子、亲和力与临床试验匹配。">Targets, molecules, affinity and clinical trial matching.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="edge.html" data-zh="边缘 AI">Edge AI</a></td>
+                        <td data-zh="可穿戴与基层盒子离线可用，原始数据不出端。">Wearables and primary-care boxes work offline; raw data stays on-device.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="green.html" data-zh="绿色 AI">Green AI</a></td>
+                        <td data-zh="管理推理能耗与单位智能成本。">Manages inference energy and cost per unit of intelligence.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="governance.html" data-zh="治理与安全">Governance &amp; Safety</a></td>
+                        <td data-zh="定谁签字、谁担责、数据出不出端、幻觉率与留痕。">Defines who signs, who is accountable, data residency, hallucination limits and audit trails.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="callout warn">
+            <strong data-zh="一句话收束">Closing Thought</strong>
+            <p data-zh="多模态给医疗 AI 看片 + 听诊 + 读基因的输入，Agent 给连续随访 + 多步推理的执行，边缘 AI 让可穿戴和基层盒子离线可用，绿色 AI 管推理能耗，治理安全定谁签字、谁担责、数据出不出端——医疗是这套栈“最不敢幻觉、最讲证据链”的考场。">
+                Multimodal AI provides input for scans, auscultation and genomics; Agents provide execution for follow-up and multi-step reasoning; Edge AI keeps wearables and primary-care boxes offline; Green AI manages inference energy; Governance &amp; Safety decide sign-off, liability, data residency—healthcare is the exam room where this stack can least afford hallucination and most demands an evidence chain.
+            </p>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="applications.html">
+                <span class="emoji">🗂️</span>
+                <h3 data-zh="全部应用">All Applications</h3>
+                <p data-zh="返回十二个典型领域总览。">Back to the overview of twelve fields.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="app-research.html">
+                <span class="emoji">🔬</span>
+                <h3 data-zh="科研">Scientific Research</h3>
+                <p data-zh="药物研发与生命科学的另一面。">Another angle on drug discovery and life sciences.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="governance.html">
+                <span class="emoji">🛡️</span>
+                <h3 data-zh="治理与安全">Governance &amp; Safety</h3>
+                <p data-zh="医疗 AI 的备案、三类证与责任边界。">Filing, Class III certificates and liability boundaries.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="edge.html">
+                <span class="emoji">📱</span>
+                <h3 data-zh="边缘 AI">Edge AI</h3>
+                <p data-zh="可穿戴与端侧慢病管理的技术底座。">Technical foundation for wearables and on-device chronic care.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

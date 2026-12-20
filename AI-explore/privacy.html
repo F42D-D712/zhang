@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Privacy Risks | 数据隐私风险</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" data-zh="实际应用">Applications</a>
+            <a href="risks.html" class="active" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="models.html" data-zh="模型选型">Models</a>
+            <a href="future.html" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">RISKS · DATA PRIVACY</span>
+    <h1 data-zh="数据隐私风险">Data Privacy Risks</h1>
+    <p data-zh="贯穿所有 AI 场景的底线防线：它不像幻觉那样立刻爆发灾难，但会悄无声息地流失个人尊严、商业机密与社会信任。">
+        A bottom-line defense across all AI scenarios: unlike hallucination, it does not erupt into immediate disaster, but quietly erodes personal dignity, trade secrets and social trust.
+    </p>
+</section>
+
+<main>
+    <!-- 总述 -->
+    <section>
+        <h2 data-zh="核心判断">Core Judgment</h2>
+        <div class="callout warn">
+            <strong data-zh="底线防线">Bottom-Line Defense</strong>
+            <p data-zh="数据隐私风险贯穿所有 AI 场景：它不像幻觉那样立刻爆发灾难，但会悄无声息地流失个人尊严、商业机密与社会信任，是所有行业 AI 落地必须守住的底线防线。">
+                Data privacy risks run through every AI scenario: unlike hallucination, they do not trigger immediate disasters, but they quietly erode personal dignity, trade secrets and social trust—a bottom line every industry must defend when deploying AI.
+            </p>
+        </div>
+    </section>
+
+    <!-- 一、全生命周期的数据隐私风险 -->
+    <section>
+        <h2 data-zh="一、全生命周期的数据隐私风险">1. Full-Lifecycle Data Privacy Risks</h2>
+
+        <div class="paradigm-stack">
+            <div class="paradigm-item">
+                <strong data-zh="1. 数据采集端：过度收集、隐蔽抓取、边界失守">1. Data Collection: Over-collection, Covert Scraping &amp; Blurred Boundaries</strong>
+                <p data-zh="超范围采集：APP、智能终端、摄像头、IoT 设备强制索取无关权限；人脸识别、声纹、位置、生物特征被悄悄采集，对应安防场景《人脸识别技术应用安全管理办法》红线——不得强制刷脸。">
+                    Excessive collection: apps, smart terminals, cameras and IoT devices demand unrelated permissions; faces, voiceprints, location and biometrics are quietly captured—echoing the rule that facial recognition must not be mandatory.
+                </p>
+                <p data-zh="无感采集泛滥：线下门店客流分析、智慧课堂情绪识别、农业无人机航拍、工厂设备传感器，用户在不知情状态下持续产出行为数据。">
+                    Pervasive unaware collection: store footfall analytics, classroom emotion recognition, agricultural drone imagery and factory sensors continuously generate behavioral data without users' knowledge.
+                </p>
+                <p data-zh="敏感数据无差别抓取：医疗病历、基因序列、金融账户、司法卷宗、未成年人信息属于高敏感数据，很多场景未做分级就直接流入 AI 系统。">
+                    Indiscriminate capture of sensitive data: medical records, genomes, financial accounts, case files and minors' information often enter AI systems without tiered classification.
+                </p>
+            </div>
+
+            <div class="paradigm-item">
+                <strong data-zh="2. 模型训练端：记忆泄露、数据投毒、隐性复用">2. Model Training: Memorization Leaks, Data Poisoning &amp; Hidden Reuse</strong>
+                <p data-zh="训练数据记忆与成员推断攻击：大模型会记住训练集里的个人隐私（手机号、住址、病历、合同文本），攻击者可以通过特定提问把原始隐私内容“套取”出来。">
+                    Training data memorization and membership inference: models may memorize personal data (phone numbers, addresses, medical records, contracts), and attackers can extract it via targeted prompts.
+                </p>
+                <p data-zh="数据未经授权复用：用互联网公开内容、用户对话、企业文档训练模型，存在权属争议；创意、法律、科研场景都反复提到训练数据版权与隐私双重争议。">
+                    Unauthorized reuse: training on public web content, user conversations and corporate documents raises ownership disputes—creative, legal and scientific domains all face dual copyright and privacy conflicts.
+                </p>
+                <p data-zh="数据投毒：恶意污染训练样本，既破坏模型效果，也可定向植入后门，窃取特定群体隐私。">
+                    Data poisoning: maliciously corrupted samples can degrade model performance or implant backdoors to exfiltrate specific groups' privacy.
+                </p>
+            </div>
+
+            <div class="paradigm-item">
+                <strong data-zh="3. 推理与交互端：提示注入、上下文泄露、跨会话溯源">3. Inference &amp; Interaction: Prompt Injection, Context Leaks &amp; Cross-session Tracing</strong>
+                <p data-zh="提示注入窃取隐私：在文档、聊天文本中埋藏隐藏指令，诱导 Agent 泄露系统内其他用户数据；法律卷宗场景已经把这类攻击列为重点风险。">
+                    Prompt injection: hidden instructions embedded in documents or chats can trick Agents into leaking other users' data; legal case files already treat this as a key risk.
+                </p>
+                <p data-zh="多轮对话上下文泄露：客服、陪伴类 AI 长期保存对话记录，一旦账号被盗、系统被攻破，完整隐私链条全部暴露。">
+                    Multi-turn context leakage: support and companion AI store long histories; account theft or system compromise exposes the entire privacy chain.
+                </p>
+                <p data-zh="多模态跨源关联：把图像、语音、文本、位置信息交叉匹配，拼凑出完整个人画像，实现“去标识化数据再识别”。">
+                    Multimodal cross-source linkage: combining images, speech, text and location reconstructs full personal profiles and enables re-identification of de-identified data.
+                </p>
+            </div>
+
+            <div class="paradigm-item">
+                <strong data-zh="4. 数据存储与流转：孤岛破壁带来的外泄风险">4. Storage &amp; Transfer: Leak Risks from Breaking Data Silos</strong>
+                <p data-zh="联邦学习、跨机构数据共享打破数据孤岛，但接口、传输通道存在泄露隐患；金融、医疗跨机构联合建模，一旦权限管控失效，大规模隐私批量外泄。">
+                    Federated learning and cross-institution sharing break silos, but APIs and transport channels remain leak-prone; in finance and healthcare joint modeling, control failures can cause mass leakage.
+                </p>
+                <p data-zh="公有云 AI 服务：很多机构把涉密卷宗、商业合同、患者信息直接上传第三方大模型，违反“数据不出域”要求。">
+                    Public cloud AI: many organizations upload confidential case files, contracts and patient data to third-party LLMs, violating data-residency requirements.
+                </p>
+                <p data-zh="模型文件本身携带隐私：开源模型权重中潜藏原始训练样本，下载模型即可间接还原个人隐私。">
+                    Model weights carry privacy: open-source weights may contain traces of training samples, letting downloaders indirectly recover personal data.
+                </p>
+            </div>
+
+            <div class="paradigm-item fourth">
+                <strong data-zh="5. 应用落地端：AI 放大传统隐私侵害">5. Deployment: AI Amplifies Traditional Privacy Harms</strong>
+                <p data-zh="医疗、金融、教育、娱乐、安防、法律等场景中，AI 把原本零散的隐私风险放大为系统性风险，见下表。">
+                    In healthcare, finance, education, entertainment, security and legal scenarios, AI turns scattered privacy risks into systemic ones (see table below).
+                </p>
+            </div>
+        </div>
+
+        <h3 class="sub-title" data-zh="应用落地端典型隐私风险">Typical Privacy Risks by Sector</h3>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="场景">Scenario</th>
+                        <th data-zh="典型隐私风险">Typical Privacy Risk</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="医疗 AI">Healthcare AI</td>
+                        <td data-zh="病历、影像、基因数据泄露；辅助诊断模型反向还原患者身份。">Leakage of records, imaging and genomic data; diagnostic models can re-identify patients.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="金融 AI">Finance AI</td>
+                        <td data-zh="信贷行为、消费流水、资产信息被过度分析，算法歧视叠加隐私泄露。">Over-analysis of credit behavior, transaction flows and assets; algorithmic discrimination compounds privacy leaks.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="教育 AI">Education AI</td>
+                        <td data-zh="学习行为、心理测评、未成年人信息滥用，形成长期数字档案。">Misuse of learning behavior, psychological assessments and minors' data creates long-term digital dossiers.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="娱乐 / 社交 AI">Entertainment / Social AI</td>
+                        <td data-zh="AI 陪伴留存私密聊天，深度伪造利用人脸、声音数据实施诈骗。">Companion AI retains intimate chats; deepfakes use face and voice data for fraud.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="安防 AI">Security AI</td>
+                        <td data-zh="轨迹、人脸、行为数据被超范围留存、非法调取。">Trajectories, faces and behavior data retained beyond scope or illegally accessed.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="法律 AI">Legal AI</td>
+                        <td data-zh="案件卷宗、当事人信息、商业秘密在 AI 流转中泄密。">Case files, party information and trade secrets leak during AI workflows.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 二、AI 时代独有的新型隐私威胁 -->
+    <section>
+        <h2 data-zh="二、AI 时代独有的新型隐私威胁">2. New Privacy Threats Unique to the AI Era</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🎭</span>
+                <h3 data-zh="深度伪造驱动的隐私侵害">Deepfake-driven Privacy Violations</h3>
+                <p data-zh="利用窃取的面部、声音数据生成虚假视频、音频，用于敲诈、诈骗、造谣，眼见不再为实，取证与追责难度陡增。">
+                    Stolen faces and voices generate fake videos/audio for extortion, fraud and defamation; seeing is no longer believing, and evidence/tracing becomes much harder.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">📊</span>
+                <h3 data-zh="算法画像与自动化决策歧视">Algorithmic Profiling &amp; Automated Discrimination</h3>
+                <p data-zh="基于隐私数据给用户打标签，在信贷、招聘、保险、司法场景进行隐性区别对待，用户甚至不知道自己被如何评判。">
+                    Privacy data is used to tag users and quietly discriminate in credit, hiring, insurance and justice—users may not even know how they were judged.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🧪</span>
+                <h3 data-zh="合成数据并非绝对安全">Synthetic Data Is Not Absolutely Safe</h3>
+                <p data-zh="很多机构用合成数据规避隐私风险，但高质量合成数据依然可以通过交叉比对，反推真实个体信息。">
+                    Organizations use synthetic data to avoid privacy risk, but high-quality synthetic data can still be cross-matched to infer real individuals.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🕷️</span>
+                <h3 data-zh="AI 自动化规模化窃取">Automated, Scaled Data Theft by AI</h3>
+                <p data-zh="爬虫 + 大模型自动抓取全网公开信息，聚合分散的个人碎片，拼凑完整隐私档案，效率远超人工。">
+                    Crawlers + LLMs automatically scrape public web data, aggregate scattered fragments and assemble full privacy profiles far faster than humans.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 三、和整条脉络的咬合 -->
+    <section>
+        <h2 data-zh="三、和整条脉络的咬合">3. Integration with the Tech Stack</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="前序层">Layer</th>
+                        <th data-zh="隐私风险体现">Privacy Risk Manifestation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="multimodal.html" data-zh="多模态 AI">Multimodal AI</a></td>
+                        <td data-zh="视频、语音、图像、文本跨模态关联，极易完成个人身份还原。">Cross-modal linkage of video, voice, images and text easily re-identifies individuals.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="agents.html" data-zh="AI 代理">AI Agents</a></td>
+                        <td data-zh="智能体跨系统调用数据，权限边界模糊，容易出现越权读取隐私。">Agents call data across systems with blurred permission boundaries, risking over-privileged privacy access.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="collaboration.html" data-zh="人机协作">Human-AI Collaboration</a></td>
+                        <td data-zh="人把敏感材料交给 AI 处理，责任界定模糊：泄露算人还是算模型？">Humans hand sensitive materials to AI; liability is unclear—does a leak count as the human's or the model's fault?</td>
+                    </tr>
+                    <tr>
+                        <td><a href="governance.html" data-zh="治理与安全">Governance &amp; Safety</a></td>
+                        <td data-zh="隐私保护是治理安全最核心子命题，合规框架分散在个保法、数安法、行业专项规范。">Privacy is the core sub-topic of governance; compliance spans PIPL, Data Security Law and sector rules.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="edge.html" data-zh="边缘 AI">Edge AI</a></td>
+                        <td data-zh="端侧推理降低传输泄露风险，但终端设备本地存储容易丢失、被物理窃取。">On-device inference reduces transmission leaks, but local storage can be lost or physically stolen.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="green.html" data-zh="绿色 AI">Green AI</a></td>
+                        <td data-zh="模型压缩、蒸馏过程中，不当操作会加剧隐私残留。">Improper compression and distillation can amplify residual privacy traces.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="quantum.html" data-zh="AI 与量子">AI &amp; Quantum</a></td>
+                        <td data-zh="远期量子计算威胁现有加密体系，海量已存储的隐私数据面临“先窃取、后解密”风险。">Long-term quantum computing threatens current encryption, exposing stored private data to "harvest now, decrypt later" risks.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 四、核心矛盾 -->
+    <section>
+        <h2 data-zh="四、核心矛盾">4. Core Contradictions</h2>
+
+        <ul class="feature-list">
+            <li>
+                <strong data-zh="数据供给 vs 隐私保护：">Data Supply vs. Privacy Protection:</strong>
+                <span data-zh="AI 性能依赖数据，但数据越多，隐私暴露面越大，二者存在天然张力。">AI performance depends on data, but more data widens privacy exposure—a natural tension.</span>
+            </li>
+            <li>
+                <strong data-zh="效用与最小化原则冲突：">Utility vs. Data Minimization:</strong>
+                <span data-zh="业务追求全量数据，法律要求“最小必要采集”，落地经常失衡。">Businesses want full data while laws require minimum necessary collection, creating constant imbalance.</span>
+            </li>
+            <li>
+                <strong data-zh="黑箱加剧审计困难：">Black Boxes Hinder Auditing:</strong>
+                <span data-zh="模型内部如何存储、调用隐私无法直观观测，事后溯源成本高。">How models store and use privacy internally is opaque, making post-hoc tracing costly.</span>
+            </li>
+            <li>
+                <strong data-zh="跨境数据流动难题：">Cross-border Data Flows:</strong>
+                <span data-zh="全球大模型训练需要跨国数据流转，各国隐私法规标准不一。">Global training requires cross-border flows, while privacy regulations vary widely across countries.</span>
+            </li>
+            <li>
+                <strong data-zh="责任界定模糊：">Blurred Liability:</strong>
+                <span data-zh="AI 输出泄露隐私，责任归属开发者、部署方、使用者难以划分。">When AI output leaks privacy, responsibility among developers, deployers and users is hard to divide.</span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 收束 -->
+    <section>
+        <h2 data-zh="一句话收束">Closing Thought</h2>
+        <div class="callout warn">
+            <p data-zh="AI 越强，越要把“最小必要、数据不出域、可审计、可追责”写进系统默认值——隐私不是事后补丁，而是设计前提。">
+                The stronger AI becomes, the more "minimum necessary, data residency, auditability and accountability" must be built into system defaults—privacy is not a post-hoc patch, but a design premise.
+            </p>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="risks.html">
+                <span class="emoji">⚖️</span>
+                <h3 data-zh="优点与风险">Pros &amp; Risks</h3>
+                <p data-zh="返回风险总览，查看偏见、幻觉与责任等议题。">Back to the risk overview for bias, hallucination and accountability.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="governance.html">
+                <span class="emoji">🛡️</span>
+                <h3 data-zh="治理与安全">Governance &amp; Safety</h3>
+                <p data-zh="合规框架、技术安全栈与企业全生命周期清单。">Compliance frameworks, security stacks and enterprise lifecycle checklists.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="edge.html">
+                <span class="emoji">📱</span>
+                <h3 data-zh="边缘 AI">Edge AI</h3>
+                <p data-zh="端侧推理如何缓解传输泄露并控制本地存储风险。">How on-device inference mitigates transmission leaks and controls local storage risks.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="quiz.html">
+                <span class="emoji">🎯</span>
+                <h3 data-zh="知识测试">Quiz</h3>
+                <p data-zh="用测验检验你对 AI 隐私与风险的理解。">Test your understanding of AI privacy and risks.</p>
+                <span class="more" data-zh="测试 →">Test →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

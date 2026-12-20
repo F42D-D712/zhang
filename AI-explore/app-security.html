@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security AI | 安防与公共安全人工智能</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" class="active" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="models.html" data-zh="模型选型">Models</a>
+            <a href="future.html" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">APPLICATION · 09 · SECURITY</span>
+    <h1 data-zh="安防与公共安全">Security</h1>
+    <p data-zh="从视频结构化、身份通行、行为预警、低空安防到安防 Agent 与边缘盒子：安防 AI 的核心是低误报、强合规与“AI 初筛告警、人终审担责”的留痕闭环。">
+        From video structuring, identity access, behavior alerts, low-altitude security to security Agents and edge boxes: security AI centers on low false alarms, strong compliance and an audited loop where AI pre-screens and humans take final responsibility.
+    </p>
+</section>
+
+<main>
+    <!-- 概览与指标 -->
+    <section>
+        <h2 data-zh="领域概述">Overview</h2>
+        <p data-zh="安防是 AI 落地最早、规模最大的领域之一，但误报代价极高、隐私极其敏感。技术重点已从“看得清”转向“看得懂、少误报、能研判”，架构上则普遍采用前端 NPU 摄像机 + 边缘盒 + 云端调度的云边分工。">
+            Security is one of the earliest and largest AI deployments, but false alarms are costly and privacy is highly sensitive. The focus has shifted from "seeing clearly" to "understanding, minimizing false alarms and reasoning", typically using front-end NPU cameras + edge boxes + cloud orchestration.
+        </p>
+
+        <div class="stats">
+            <div class="stat">
+                <strong>60×</strong>
+                <span data-zh="武汉襄阳大厦 AI 巡检效率提升">AI patrol efficiency gain at Wuhan Xiangyang Tower</span>
+            </div>
+            <div class="stat">
+                <strong>2 分钟</strong>
+                <span data-zh="58 层楼 AI 巡检（人工 2 小时）">58-floor AI patrol (2 hours manually)</span>
+            </div>
+            <div class="stat">
+                <strong>90%</strong>
+                <span data-zh="边缘盒方案带宽存储下降">Bandwidth &amp; storage reduction with edge boxes</span>
+            </div>
+            <div class="stat">
+                <strong>百毫秒级</strong>
+                <span data-zh="端侧多模态大模型告警响应">On-device multimodal LLM alert response</span>
+            </div>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="核心定位">Core Position</strong>
+            <p data-zh="安防 AI 不是“替换保安”，而是“多模态感知 + 边缘初筛 + Agent 研判 + 人工终审”。谁派单、谁签字、谁担责，必须通过审计留痕明确。">
+                Security AI does not replace guards; it combines multimodal sensing, edge pre-screening, Agent reasoning and human final review. Who dispatches, who signs and who is accountable must be clear via audit trails.
+            </p>
+        </div>
+    </section>
+
+    <!-- 一、视频结构化与多模态感知 -->
+    <section>
+        <h2 data-zh="一、视频结构化与多模态感知（底座）">1. Video Structuring &amp; Multimodal Perception (Foundation)</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🎞️</span>
+                <h3 data-zh="视频结构化">Video Structuring</h3>
+                <p data-zh="自动抽取人脸、车牌、人体属性、非机动车、遗留物、烟火、安全帽等，把非结构化视频转为可检索数据。">
+                    Automatically extracts faces, plates, human attributes, non-motor vehicles, abandoned objects, fire/smoke and helmets, turning unstructured video into searchable data.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">📡</span>
+                <h3 data-zh="雷视融合">Radar–Vision Fusion</h3>
+                <p data-zh="视频 + 毫米波雷达融合，解决草木晃动、小动物误报，周界精准度大幅提升。">
+                    Fuses video + millimeter-wave radar to eliminate false alarms from swaying vegetation and small animals, sharply improving perimeter accuracy.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🌙</span>
+                <h3 data-zh="AI-ISP 成像增强">AI-ISP Enhancement</h3>
+                <p data-zh="暗光 / 逆光成像增强，保证全时段可用。">
+                    Enhances low-light and backlit imaging for 24/7 usability.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🧩</span>
+                <h3 data-zh="多模态复合语义">Multimodal Composite Semantics</h3>
+                <p data-zh="视频 + 音频 + 红外 + 雷达联合理解“老人倒地 + 呼救声 + 长时间静止”这类复合语义。">
+                    Jointly understands composite events such as "elderly fall + cry for help + prolonged stillness" using video, audio, infrared and radar.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 二、身份与通行 -->
+    <section>
+        <h2 data-zh="二、身份与通行（最成熟也最敏感）">2. Identity &amp; Access (Most Mature, Most Sensitive)</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🚪</span>
+                <h3 data-zh="通行与核验">Access &amp; Verification</h3>
+                <p data-zh="人脸门禁、人证核验、车牌道闸、刷脸支付活体检测（RGB + 深度 + 红外 + 超声多通道防翻拍 / 面具）。">
+                    Face access control, ID verification, license plate barriers and payment liveness detection (RGB + depth + infrared + ultrasound against replay/masks).
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">⚖️</span>
+                <h3 data-zh="合规硬约束">Compliance Constraints</h3>
+                <p data-zh="2025《人脸识别技术应用安全管理办法》——不得强制刷脸、须单独同意 + 显著告知 + 留替代方式。">
+                    The 2025 Measures for the Security Management of Face Recognition Applications: no mandatory facial recognition, separate consent + prominent notice + alternative methods required.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 三、行为分析与异常预警 -->
+    <section>
+        <h2 data-zh="三、行为分析与异常预警（主动安防核心）">3. Behavior Analytics &amp; Anomaly Alerts (Active Security Core)</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🚨</span>
+                <h3 data-zh="异常行为识别">Anomaly Detection</h3>
+                <p data-zh="区域入侵、越界、徘徊、聚集、跌倒、打架、遗留物、高空抛物、消防通道占用、电动车进电梯、离岗、抽烟、未戴安全帽 / 反光服。">
+                    Intrusion, line crossing, loitering, gathering, falls, fights, abandoned objects, high-rise throwing, fire-lane obstruction, e-bikes in elevators, absence from post, smoking, missing helmets/reflective vests.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🗣️</span>
+                <h3 data-zh="自然语言配规则">Natural-Language Rules</h3>
+                <p data-zh="端侧多模态大模型摄像机支持自然语言配置告警规则（“老人长时间不动就报”），百毫秒级响应。">
+                    On-device multimodal LLM cameras support natural-language alert rules ("alert if an elderly person stays still too long") with millisecond response.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🏢</span>
+                <h3 data-zh="标杆案例">Benchmark Case</h3>
+                <p data-zh="武汉襄阳大厦接入“灵石”平台，2 分钟巡完 58 层楼（人工 2 小时），效率提升 60 倍，30+ 场景自动派单。">
+                    Wuhan Xiangyang Tower's "Lingshi" platform patrols 58 floors in 2 minutes (vs. 2 hours manually), a 60× efficiency gain with auto-dispatch across 30+ scenarios.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 四、周界与低空安防 -->
+    <section>
+        <h2 data-zh="四、周界与低空安防（新增长极）">4. Perimeter &amp; Low-Altitude Security (New Growth)</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🚧</span>
+                <h3 data-zh="周界防护">Perimeter Defense</h3>
+                <p data-zh="园区 / 电厂 / 矿区 / 边境：电子围栏 + 雷视 + 热成像，越界即联动声光、广播、无人机复核。">
+                    Parks, power plants, mines and borders use electronic fences + radar-vision + thermal imaging; intrusion triggers lights, sirens, broadcasts and drone verification.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🛸</span>
+                <h3 data-zh="低空安防">Low-Altitude Security</h3>
+                <p data-zh="反“黑飞”无人机、低空物流航线监控、地空一体防控，2026 年被列入“十五五”新赛道。">
+                    Counter-UAS against unauthorized drones, low-altitude logistics corridor monitoring and ground-air integrated defense, listed as a 15th Five-Year Plan track in 2026.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 五、城市与行业场景化落地 -->
+    <section>
+        <h2 data-zh="五、城市与行业场景化落地">5. City &amp; Industry Scenario Deployment</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="场景">Scenario</th>
+                        <th data-zh="落地内容">Deployment</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="智慧城市 / 雪亮工程">Smart City / Safe City</td>
+                        <td data-zh="跨摄像头 ReID 轨迹、以文搜图、重点人群管控、占道 / 违建 / 垃圾暴露城管巡检。">Cross-camera ReID trajectories, text-to-image search, key-person management and urban inspection for road occupation, illegal construction and exposed garbage.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="园区 / 楼宇">Parks / Buildings</td>
+                        <td data-zh="人车物事全要素，访客 + 梯控 + 违停 + 周界一体。">All-element people/vehicle/object/event management integrating visitors, elevator control, illegal parking and perimeter security.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="社区 / 养老">Communities / Elderly Care</td>
+                        <td data-zh="独居老人异常、高空抛物、消防通道、陌生人徘徊。">Living-alone elderly anomalies, high-rise throwing, fire-lane obstruction and stranger loitering.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="工地 / 工厂">Construction Sites / Factories</td>
+                        <td data-zh="安全帽 / 反光衣 / 安全带、危险区闯入、塔吊违规、明厨亮灶（口罩 / 抽烟 / 鼠患 / 健康证）。">Helmets, reflective vests, safety belts, hazardous-area intrusion, crane violations and transparent kitchens (masks, smoking, rodents, health certificates).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="交通路口">Traffic Intersections</td>
+                        <td data-zh="机非人分类、违停逆行、事故检测、流量统计，喂给信号灯配时（接交通 AI 层）。">Motor/non-motor/pedestrian classification, illegal parking/wrong-way detection, accident detection and flow statistics feeding signal timing (linking to Transportation AI).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="零售 / 物流">Retail / Logistics</td>
+                        <td data-zh="防损行为分析、客流热力、异常拿取。">Loss-prevention behavior analytics, foot-traffic heatmaps and abnormal picking.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 六、安防 Agent 与研判平台 -->
+    <section>
+        <h2 data-zh="六、安防 Agent 与研判平台（2026 新形态）">6. Security Agents &amp; Investigation Platforms (2026)</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🧠</span>
+                <h3 data-zh="从识别到研判">From Detection to Investigation</h3>
+                <p data-zh="大模型做跨时空轨迹推理、案件线索自然语言检索、自动出处置工单。">
+                    LLMs perform spatio-temporal trajectory reasoning, natural-language case-clue search and automatic dispatch work orders.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="三位一体安全智能体">Trinity Security Agent</h3>
+                <p data-zh="“感知—推理—交互”三位一体：自主拆解任务，调用门禁、广播、无人机与工单系统。">
+                    "Perceive–Reason–Interact" agent autonomously decomposes tasks and calls access control, broadcasts, drones and ticketing systems.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">☁️</span>
+                <h3 data-zh="云边分工">Cloud–Edge Division</h3>
+                <p data-zh="端侧做实时识别，边缘盒做本地研判，云端做全局调度与模型迭代。">
+                    Edge devices perform real-time detection, edge boxes do local reasoning, and the cloud handles global orchestration and model iteration.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 七、边缘 AI 盒子 -->
+    <section>
+        <h2 data-zh="七、边缘 AI 盒子（存量改造主力）">7. Edge AI Boxes (Main Force for Retrofit)</h2>
+
+        <div class="callout">
+            <strong data-zh="存量改造逻辑">Retrofit Logic</strong>
+            <p data-zh="16 / 32 路盒子接入老旧摄像头，本地跑结构化，只传告警 + 脱敏特征，带宽与存储需求下降 90%，断网也能跑。政企与金融“数据不出域”刚需下，边缘盒子成为替代纯云方案的主力。">
+                16/32-channel boxes connect legacy cameras, run local structuring and upload only alerts + de-identified features, cutting bandwidth and storage by 90% and working offline. Under strict data-residency requirements in government and finance, edge boxes replace pure-cloud solutions.
+            </p>
+        </div>
+    </section>
+
+    <!-- 八、治理安全 -->
+    <section>
+        <h2 data-zh="八、治理安全（治理安全层的安防镜像）">8. Governance &amp; Safety (Mirror Layer)</h2>
+
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🎭</span>
+                <h3 data-zh="深伪反制">Deepfake Countermeasures</h3>
+                <p data-zh="AI 换脸 / 拟声盗刷已有判例（杭州、长沙案），必须采用多因素验证（人脸 + 密码 + 设备指纹 + 异常交易监测）。">
+                    AI face-swap and voice-cloning fraud already have court precedents (Hangzhou, Changsha); multi-factor verification (face + password + device fingerprint + anomaly transaction monitoring) is required.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">🔐</span>
+                <h3 data-zh="合规三件套">Three Compliance Pillars</h3>
+                <p data-zh="数据脱敏、权限分级、调阅审计留痕；遵循等保、个保法与《公共安全视频图像信息系统管理条例》。">
+                    Data de-identification, tiered permissions and access audit trails; comply with MLPS, PIPL and the Regulations on Public Security Video Image Information Systems.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="emoji">📦</span>
+                <h3 data-zh="商业模式转型">Business Model Shift</h3>
+                <p data-zh="从卖硬件转向订阅制 / 安防即服务（Security-as-a-Service），合规能力成为投标硬门槛。">
+                    Shifting from hardware sales to subscription / Security-as-a-Service, with compliance capability becoming a hard bidding requirement.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 与整条脉络的咬合 -->
+    <section>
+        <h2 data-zh="与整条脉络的咬合">Thread into the Knowledge Map</h2>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="前序层">Layer</th>
+                        <th data-zh="安防里的影子">In Security</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="multimodal.html" data-zh="多模态 AI">Multimodal AI</a></td>
+                        <td data-zh="视频 + 雷达 + 红外 + 音频 + 自然语言规则。">Video + radar + infrared + audio + natural-language rules.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="agents.html" data-zh="AI 代理">AI Agents</a></td>
+                        <td data-zh="研判体、派单体、跨摄像头追查体。">Investigation, dispatch and cross-camera tracking agents.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="collaboration.html" data-zh="人机协作">Human-AI Collaboration</a></td>
+                        <td data-zh="AI 初筛告警，安保 / 民警终审处置。">AI pre-screens alerts; security staff/police make final decisions.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="edge.html" data-zh="边缘 AI">Edge AI</a></td>
+                        <td data-zh="前端 NPU 摄像机、16 / 32 路边缘盒、断网闭环。">Front-end NPU cameras, 16/32-channel edge boxes and offline loops.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="governance.html" data-zh="治理与安全">Governance &amp; Safety</a></td>
+                        <td data-zh="人脸非强制、深伪反制、数据不出域、审计留痕。">Non-mandatory facial recognition, deepfake countermeasures, data residency and audit trails.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="green.html" data-zh="绿色 AI">Green AI</a></td>
+                        <td data-zh="AI 智能编码只留前景高清、背景压缩，存储降本即降碳。">AI smart encoding keeps foreground HD and compresses background—storage savings equal carbon savings.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="quantum.html" data-zh="AI 与量子">AI &amp; Quantum</a></td>
+                        <td data-zh="远期：轨迹组合优化 / QUBO（接 QART 层）。">Long-term: trajectory combinatorial optimization / QUBO (linking to QART).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 九、安防 AI 的特殊性 -->
+    <section>
+        <h2 data-zh="九、安防 AI 的特殊性">9. What Makes Security AI Special</h2>
+
+        <ul class="feature-list">
+            <li>
+                <strong data-zh="误报代价高：">High Cost of False Alarms:</strong>
+                <span data-zh="草木晃一下派警 = 信任崩塌，所以雷视融合 + 多模态复核是标配。">Dispatching police for a swaying bush destroys trust, so radar-vision fusion + multimodal review is standard.</span>
+            </li>
+            <li>
+                <strong data-zh="隐私即红线：">Privacy Is a Red Line:</strong>
+                <span data-zh="人脸 / 轨迹属敏感个人信息，采集边界比精度更重要。">Faces and trajectories are sensitive personal information; collection boundaries matter more than accuracy.</span>
+            </li>
+            <li>
+                <strong data-zh="深伪攻防升级：">Deepfake Arms Race:</strong>
+                <span data-zh="“眼见为实”失效，活体检测要从 2D 翻拍升到 3D 面具 + 超声姿态。">"Seeing is believing" is broken; liveness must rise from 2D replay defense to 3D masks + ultrasonic pose detection.</span>
+            </li>
+            <li>
+                <strong data-zh="存量改造 &gt; 新建：">Retrofit &gt; New Build:</strong>
+                <span data-zh="中国安防万亿盘子，增量在“老摄像头 + 边缘盒”而非全换设备。">In China's trillion-yuan security market, growth is in "legacy cameras + edge boxes" rather than full replacement.</span>
+            </li>
+            <li>
+                <strong data-zh="谁派单谁担责：">Who Dispatches, Who Is Accountable:</strong>
+                <span data-zh="AI 出告警，人签字处置，责任链必须留痕。">AI raises alerts, humans sign off on handling; the chain of responsibility must be auditable.</span>
+            </li>
+        </ul>
+
+        <div class="callout warn">
+            <strong data-zh="一句话收束">Closing Thought</strong>
+            <p data-zh="安防 AI 的目标不是“无所不拍”，而是用多模态感知、低误报研判和严格合规，在保护安全的同时守住隐私边界——技术决定能不能看见，制度决定该不该看、能不能用。">
+                Security AI is not about "recording everything", but using multimodal sensing, low-false-alarm reasoning and strict compliance to protect safety while guarding privacy boundaries—technology decides what can be seen, institutions decide what should be seen and used.
+            </p>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="applications.html">
+                <span class="emoji">🗂️</span>
+                <h3 data-zh="全部应用">All Applications</h3>
+                <p data-zh="返回十二个领域总览。">Back to the overview.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="governance.html">
+                <span class="emoji">🛡️</span>
+                <h3 data-zh="治理与安全">Governance &amp; Safety</h3>
+                <p data-zh="安防 AI 的合规边界、深伪反制与审计要求。">Compliance boundaries, deepfake countermeasures and audit requirements.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="edge.html">
+                <span class="emoji">📱</span>
+                <h3 data-zh="边缘 AI">Edge AI</h3>
+                <p data-zh="前端 NPU 摄像机与 16/32 路边缘盒的本地闭环。">Local loops with front-end NPU cameras and 16/32-channel edge boxes.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="quiz.html">
+                <span class="emoji">🎯</span>
+                <h3 data-zh="知识测试">Quiz</h3>
+                <p data-zh="检验你对安防 AI 的理解。">Test your understanding of security AI.</p>
+                <span class="more" data-zh="测试 →">Test →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

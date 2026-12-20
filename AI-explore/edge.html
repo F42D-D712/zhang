@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edge AI | 边缘 AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="future.html" class="active" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">FUTURE · COMPUTE LAYER</span>
+    <h1 data-zh="边缘 AI">Edge AI</h1>
+    <p data-zh="数据在哪产生，智能就在哪运行。把模型推理放在靠近数据源的设备或边缘节点上完成，而不是全部回传云端数据中心。">
+        Intelligence runs where data is generated. Model inference is performed on devices or edge nodes close to the data source instead of sending everything back to cloud data centers.
+    </p>
+</section>
+
+<main>
+    <!-- 一、定义与边界 -->
+    <section>
+        <h2 data-zh="定义与边界">Definition &amp; Scope</h2>
+        <p data-zh="边缘 AI = 把模型推理（有时含轻量微调）放在靠近数据源的设备 / 边缘节点上完成，而不是全部回传云端数据中心。">
+            Edge AI = running model inference (sometimes with lightweight fine-tuning) on devices or edge nodes close to the data source rather than sending everything back to the cloud.
+        </p>
+
+        <div class="callout">
+            <strong data-zh="核心判据">Core Criterion</strong>
+            <p data-zh="不是“全本地”，而是“推理全部或部分发生在本地”——所以端云协同也算边缘 AI。">
+                Not "everything local", but "all or part of inference happens locally"—so device-cloud collaboration also counts as Edge AI.
+            </p>
+        </div>
+
+        <h3 class="sub-title" data-zh="载体与范围">Carriers &amp; Scope</h3>
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">📱</span>
+                <h3 data-zh="手机 / AI PC">Phones / AI PCs</h3>
+                <p data-zh="端侧 NPU 推理，离线语音、实时字幕、本地 RAG。">On-device NPU inference for offline voice, live captions and local RAG.</p>
+            </article>
+            <article class="card">
+                <span class="emoji">🚗</span>
+                <h3 data-zh="车机">In-vehicle Systems</h3>
+                <p data-zh="感知与决策在车上闭环，毫秒级响应。">Perception and decision-making close the loop in the vehicle with millisecond response.</p>
+            </article>
+            <article class="card">
+                <span class="emoji">📷</span>
+                <h3 data-zh="摄像头 / 网关">Cameras / Gateways</h3>
+                <p data-zh="只回传事件与脱敏结果，不回传原始视频流。">Only events and sanitized results are uploaded, not raw video streams.</p>
+            </article>
+            <article class="card">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="机器人 / MCU">Robots / MCUs</h3>
+                <p data-zh="TinyML 常驻感知，工业控制与具身智能小脑。">TinyML always-on sensing, industrial control and embodied "cerebellum".</p>
+            </article>
+        </div>
+
+        <div class="table-wrap" style="margin-top:24px;">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="概念">Concept</th>
+                        <th data-zh="侧重范围">Focus</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="端侧 AI">On-device AI</td>
+                        <td data-zh="强调在终端本体（手机 / PC / 车机 / MCU）。">Emphasizes the terminal device itself (phone / PC / car / MCU).</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="边缘 AI">Edge AI</td>
+                        <td data-zh="范围更大，含基站侧、工厂边缘盒子、园区服务器。">Broader scope, including base stations, factory edge boxes and campus servers.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 二、为什么必须下沉 -->
+    <section>
+        <h2 data-zh="为什么必须下沉（云 AI 的四道裂缝）">Why It Must Move Down (Four Cracks in Cloud AI)</h2>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="裂缝">Crack</th>
+                        <th data-zh="云 AI 的硬伤">Cloud AI Pain Point</th>
+                        <th data-zh="边缘 AI 的解法">Edge AI Solution</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-zh="延迟物理边界">Physical Latency Limit</td>
+                        <td data-zh="采集 → 传输 → 排队 → 推理 → 回传，RTT 100–500ms；自动驾驶要 10–50ms，工业控制百 ms 就出事。">Collect → transmit → queue → infer → return: 100–500 ms RTT; autonomous driving needs 10–50 ms, and industrial control fails at hundreds of ms.</td>
+                        <td data-zh="本地毫秒级闭环。">Local millisecond-level closed loop.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="隐私合规">Privacy &amp; Compliance</td>
+                        <td data-zh="人脸、病历、工艺参数、座舱数据出设备 = 合规雷区（GDPR / 中国数安法 / 欧盟 AI Act）。">Faces, medical records, process parameters and cabin data leaving the device = compliance minefield (GDPR / China Data Security Law / EU AI Act).</td>
+                        <td data-zh="原始数据不出端，只传脱敏结果。">Raw data stays on-device; only sanitized results are transmitted.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="成本非线性">Nonlinear Cost</td>
+                        <td data-zh="多轮 Agent、长上下文、多模态，Token 费爆炸。">Multi-turn Agents, long context and multimodality make token costs explode.</td>
+                        <td data-zh="硬件一次买断，边际成本 ≈ 电费。">One-time hardware purchase; marginal cost ≈ electricity.</td>
+                    </tr>
+                    <tr>
+                        <td data-zh="离线可用性">Offline Availability</td>
+                        <td data-zh="断网即死。">Dies when the network drops.</td>
+                        <td data-zh="无网也能跑。">Works even without a network.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 三、技术栈四层 -->
+    <section>
+        <h2 data-zh="技术栈四层">Four-Layer Tech Stack</h2>
+        <div class="edge-stack">
+            <div class="edge-layer">
+                <span class="layer-num">01</span>
+                <h3 data-zh="感知输入">Sensing Input</h3>
+                <p data-zh="摄像头、麦克风、振动传感器等，数据源直接接入。">Cameras, microphones, vibration sensors and other data sources connect directly.</p>
+            </div>
+            <div class="edge-arrow">▼</div>
+            <div class="edge-layer">
+                <span class="layer-num">02</span>
+                <h3 data-zh="边缘计算">Edge Compute</h3>
+                <p data-zh="NPU / MCU / Jetson 等异构算力承载推理与轻量微调。">Heterogeneous compute such as NPU / MCU / Jetson handles inference and lightweight fine-tuning.</p>
+            </div>
+            <div class="edge-arrow">▼</div>
+            <div class="edge-layer">
+                <span class="layer-num">03</span>
+                <h3 data-zh="端侧模型">On-device Model</h3>
+                <p data-zh="量化小模型、SLM、TinyML、多模态端模型。">Quantized small models, SLMs, TinyML and multimodal on-device models.</p>
+            </div>
+            <div class="edge-arrow">▼</div>
+            <div class="edge-layer highlight">
+                <span class="layer-num">04</span>
+                <h3 data-zh="智能应用">Intelligent Application</h3>
+                <p data-zh="Agent、控制回路、实时交互与本地隐私闭环。">Agents, control loops, real-time interaction and local privacy loops.</p>
+            </div>
+        </div>
+
+        <h3 class="sub-title" data-zh="关键技术模块（点击切换）">Key Technical Modules (Click to Switch)</h3>
+        <div class="lab-box">
+            <div class="lab-controls">
+                <label>
+                    <span data-zh="技术方向">Module</span>
+                    <select id="edge-module">
+                        <option value="compress" data-zh="模型压缩">Model Compression</option>
+                        <option value="hardware" data-zh="硬件">Hardware</option>
+                        <option value="runtime" data-zh="运行时与协同">Runtime &amp; Collaboration</option>
+                        <option value="mlops" data-zh="边缘 MLOps">Edge MLOps</option>
+                    </select>
+                </label>
+            </div>
+            <div class="lab-result" id="edge-module-result"></div>
+        </div>
+    </section>
+
+    <!-- 四、典型场景（交互式） -->
+    <section>
+        <h2 data-zh="典型场景与延迟预算">Typical Scenarios &amp; Latency Budget</h2>
+        <p data-zh="选择应用场景，查看典型延迟要求、部署位置与核心约束。">
+            Choose a scenario to see typical latency requirements, deployment location and key constraints.
+        </p>
+
+        <div class="lab-box">
+            <div class="lab-controls">
+                <label>
+                    <span data-zh="选择场景">Scenario</span>
+                    <select id="edge-scenario">
+                        <option value="auto" data-zh="自动驾驶 / 智驾">Autonomous Driving</option>
+                        <option value="robot" data-zh="工业机器人 / AMR">Industrial Robots / AMR</option>
+                        <option value="pc" data-zh="AI PC / 手机">AI PC / Phone</option>
+                        <option value="camera" data-zh="智能摄像头">Smart Camera</option>
+                        <option value="wearable" data-zh="可穿戴 / 医疗">Wearable / Medical</option>
+                        <option value="iot" data-zh="农业 / IoT">Agriculture / IoT</option>
+                        <option value="embodied" data-zh="具身智能">Embodied AI</option>
+                    </select>
+                </label>
+            </div>
+            <div class="lab-result" id="edge-scenario-result"></div>
+        </div>
+    </section>
+
+    <!-- 五、与前几个话题的咬合 -->
+    <section>
+        <h2 data-zh="与前几个话题的咬合">Integration with Previous Topics</h2>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="话题">Topic</th>
+                        <th data-zh="与边缘 AI 的关系">Relation to Edge AI</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="multimodal.html" data-zh="多模态 AI">Multimodal AI</a></td>
+                        <td data-zh="端侧多模态（视觉 + 语音 + IMU 融合）是机器人 / 车机的刚需，但内存带宽是死穴。">On-device multimodality (vision + speech + IMU fusion) is essential for robots and vehicles, but memory bandwidth is the bottleneck.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="agents.html" data-zh="AI Agent">AI Agents</a></td>
+                        <td data-zh="Agent 持续运行、频繁碰物理世界 → 天然适合边缘节点常驻（每个边缘盒挂十几个垂直 Agent）。">Agents run continuously and touch the physical world frequently → naturally suited to edge nodes (a dozen vertical Agents per edge box).</td>
+                    </tr>
+                    <tr>
+                        <td><a href="science.html" data-zh="AI 与科学">AI for Science</a></td>
+                        <td data-zh="实验仪器边缘推理、自驱动实验室的本地控制环。">Edge inference in lab instruments and local control loops for self-driving labs.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="collaboration.html" data-zh="人机协作">Human-AI Collaboration</a></td>
+                        <td data-zh="端侧让“意图级协作”离线可用、零数据外泄。">On-device execution makes intent-level collaboration available offline with zero data leakage.</td>
+                    </tr>
+                    <tr>
+                        <td><a href="governance.html" data-zh="治理与安全">Governance &amp; Safety</a></td>
+                        <td data-zh="边缘缓解数据出境合规，但新增固件投毒、OTA 劫持、模型篡改、物理世界误动作风险 → 安全边界扩到“设备信任根 + 签名更新”。">Edge mitigates cross-border data compliance but adds firmware poisoning, OTA hijacking, model tampering and physical misaction risks → security extends to device root of trust + signed updates.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 六、2026 现状与趋势 -->
+    <section>
+        <h2 data-zh="2026 现状与趋势">2026 Status &amp; Trends</h2>
+
+        <div class="stats">
+            <div class="stat">
+                <strong>+45%</strong>
+                <span data-zh="端侧 / 边缘 AI 芯片出货同比增速">YoY growth in edge AI chip shipments</span>
+            </div>
+            <div class="stat">
+                <strong>55%+</strong>
+                <span data-zh="AI PC 渗透率">AI PC penetration</span>
+            </div>
+            <div class="stat">
+                <strong>38 tok/s</strong>
+                <span data-zh="70B 量化版笔电推理速度">70B quantized laptop inference speed</span>
+            </div>
+            <div class="stat">
+                <strong>TOPS/W</strong>
+                <span data-zh="新竞争标尺">New competitive metric</span>
+            </div>
+        </div>
+
+        <div class="cards" style="margin-top:28px;">
+            <article class="card">
+                <span class="emoji">⚙️</span>
+                <h3 data-zh="竞争标尺转换">Metric Shift</h3>
+                <p data-zh="从峰值 TOPS 换成 TOPS/W + 每瓦 Token 数 + 内存带宽。">
+                    From peak TOPS to TOPS/W + tokens per watt + memory bandwidth.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🧠</span>
+                <h3 data-zh="端侧大模型规模化">Scaled On-device LLMs</h3>
+                <p data-zh="70B 量化版跑笔电 38 tok/s，3B 离线 Siri 类交互落地。">
+                    70B quantized models run at 38 tok/s on laptops; 3B offline Siri-like interaction ships.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🔬</span>
+                <h3 data-zh="TinyML 生成式化">Generative TinyML</h3>
+                <p data-zh="MCU 上跑小扩散 + 小语言模型，ExecuTorch 1.0 上 Cortex-M。">
+                    Small diffusion and language models on MCUs; ExecuTorch 1.0 on Cortex-M.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🧱</span>
+                <h3 data-zh="三条硬件路线">Three Hardware Paths</h3>
+                <p data-zh="存算一体 / Chiplet / RISC-V 并进。">
+                    Compute-in-memory, Chiplet and RISC-V advance together.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">☁️</span>
+                <h3 data-zh="Edge-as-a-Service">Edge-as-a-Service</h3>
+                <p data-zh="订阅式“算力 + AI + 安全”一体交付。">
+                    Subscription delivery bundling compute + AI + security.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">📜</span>
+                <h3 data-zh="中国政策端">China Policy</h3>
+                <p data-zh="《智能体规范应用实施意见》《智能体终端设备进网管理》把端侧 Agent 纳入进网升级管理。">
+                    Agent application guidelines and terminal network access rules bring on-device Agents under upgraded network management.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 七、核心挑战 -->
+    <section>
+        <h2 data-zh="核心挑战">Core Challenges</h2>
+        <ul class="feature-list">
+            <li>
+                <strong data-zh="内存墙 > 算力墙：">Memory Wall &gt; Compute Wall:</strong>
+                <span data-zh="端侧 LLM 卡在 KV Cache、激活值、带宽，不是 TOPS 不够。">
+                    On-device LLMs are limited by KV cache, activations and bandwidth, not TOPS.
+                </span>
+            </li>
+            <li>
+                <strong data-zh="功耗散热：">Power &amp; Thermals:</strong>
+                <span data-zh="被动散热设备持续推理直接撞温控墙。">
+                    Passively cooled devices hit thermal limits during continuous inference.
+                </span>
+            </li>
+            <li>
+                <strong data-zh="硬件碎片化：">Hardware Fragmentation:</strong>
+                <span data-zh="同一模型要适配 NPU / MCU / Jetson 多套算子库，迁移成本高。">
+                    One model must adapt to multiple operator libraries across NPU / MCU / Jetson, raising migration cost.
+                </span>
+            </li>
+            <li>
+                <strong data-zh="安全更新：">Security Updates:</strong>
+                <span data-zh="万级设备 OTA 签名、漏洞 24h 上报（EU CRA 已强制）。">
+                    Signed OTA at ten-thousand-device scale and 24h vulnerability reporting (mandated by the EU CRA).
+                </span>
+            </li>
+            <li>
+                <strong data-zh="精度 - 速度 - 功耗三角：">Accuracy–Speed–Power Triangle:</strong>
+                <span data-zh="量化越狠漂移越大，工业场景不敢全压 INT4。">
+                    Aggressive quantization increases drift; industrial scenarios hesitate to fully commit to INT4.
+                </span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 八、三级协同收束 -->
+    <section>
+        <h2 data-zh="云训、边调、端推：三级协同">Cloud-Train, Edge-Orchestrate, Device-Infer</h2>
+        <p data-zh="2026 年的共识已经不是“云 vs 端”，而是云训、边调、端推的三级协同。">
+            The 2026 consensus is no longer "cloud vs. device", but a three-tier collaboration: cloud training, edge orchestration and device inference.
+        </p>
+
+        <div class="triad-grid">
+            <div class="triad-card">
+                <span class="emoji">☁️</span>
+                <h3 data-zh="云 · 训练">Cloud · Train</h3>
+                <p data-zh="全局训练与知识沉淀。">Global training and knowledge accumulation.</p>
+            </div>
+            <div class="triad-card">
+                <span class="emoji">🛰️</span>
+                <h3 data-zh="边 · 调度">Edge · Orchestrate</h3>
+                <p data-zh="区域调度与确定性时延。">Regional orchestration and deterministic latency.</p>
+            </div>
+            <div class="triad-card highlight">
+                <span class="emoji">📱</span>
+                <h3 data-zh="端 · 推理">Device · Infer</h3>
+                <p data-zh="毫秒感知与隐私闭环。">Millisecond perception and privacy closed loop.</p>
+            </div>
+        </div>
+
+        <div class="callout">
+            <strong data-zh="整条脉络">Whole Thread</strong>
+            <p data-zh="多模态给边缘 AI 输入能力，Agent 给边缘 AI 执行闭环，AI4S 和人机协作是场景，治理安全是护栏——而边缘 AI 决定的是：这套智能到底跑在云上，还是跑在你手边那块芯片上。">
+                Multimodal AI gives Edge AI input capability, Agents give it an execution loop, AI4S and Human-AI Collaboration are scenarios, Governance &amp; Safety are guardrails—and Edge AI decides whether this intelligence runs in the cloud or on the chip by your side.
+            </p>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="future.html">
+                <span class="emoji">🔮</span>
+                <h3 data-zh="未来展望">Future</h3>
+                <p data-zh="回到未来展望，查看全部趋势入口。">Return to Future and see all trend entries.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="agents.html">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="AI 代理">AI Agents</h3>
+                <p data-zh="边缘节点常驻 Agent 的执行闭环。">Execution loops for Agents residing on edge nodes.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="governance.html">
+                <span class="emoji">🛡️</span>
+                <h3 data-zh="治理与安全">Governance &amp; Safety</h3>
+                <p data-zh="设备信任根、签名更新与物理安全边界。">Device root of trust, signed updates and physical security boundaries.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="quiz.html">
+                <span class="emoji">🎯</span>
+                <h3 data-zh="知识测试">Quiz</h3>
+                <p data-zh="用测验检验你对边缘 AI 的理解。">Test your understanding of Edge AI.</p>
+                <span class="more" data-zh="测试 →">Test →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+
+<script>
+(function () {
+    /* ===== 技术模块交互 ===== */
+    const moduleSelect = document.getElementById("edge-module");
+    const moduleResult = document.getElementById("edge-module-result");
+
+    const moduleData = {
+        compress: {
+            zh: {
+                title: "模型压缩（让大模型塞进端侧）",
+                items: [
+                    "量化：FP16 → INT8 / INT4 / 混合精度（INT4 / FP8 保 98% 精度、显存压到 1/5）",
+                    "剪枝：结构化剪掉冗余权重",
+                    "蒸馏：大模型教小模型（如 SmolVLM2 学生模型）",
+                    "轻量架构：MobileNet、YOLO 变体、MoE 稀疏激活、0.8B–9B 级 SLM（Qwen3.5 小模型系、Phi、Gemma、Llama-3.2-3B）",
+                    "KV Cache / 近存计算：端侧 LLM 第一约束是内存带宽，不是 TOPS"
+                ]
+            },
+            en: {
+                title: "Model Compression (Fitting LLMs on-device)",
+                items: [
+                    "Quantization: FP16 → INT8 / INT4 / mixed precision (INT4/FP8 keeps 98% accuracy and cuts memory to 1/5)",
+                    "Pruning: structured removal of redundant weights",
+                    "Distillation: large models teach small models (e.g. SmolVLM2 student)",
+                    "Lightweight architectures: MobileNet, YOLO variants, sparse MoE, 0.8B–9B SLMs (Qwen3.5 small models, Phi, Gemma, Llama-3.2-3B)",
+                    "KV Cache / near-memory computing: the first constraint for on-device LLMs is memory bandwidth, not TOPS"
+                ]
+            }
+        },
+        hardware: {
+            zh: {
+                title: "硬件",
+                items: [
+                    "手机 / PC NPU：Hexagon、Apple Neural Engine、Copilot+ PC NPU（40+ TOPS）",
+                    "嵌入式模组：NVIDIA Jetson Orin / Thor（机器人、无人机、工业视觉）",
+                    "MCU + NPU（TinyML）：STM32N6、Ethos-U85、TI TinyEngine NPU（推理延迟降 90×、能耗降 120×）、Cortex-M55/M85",
+                    "新架构：存算一体（忆阻器 PIM，SK 海力士 21.3 TOPS/W）、RISC-V 自定义向量扩展（国产替代路径）"
+                ]
+            },
+            en: {
+                title: "Hardware",
+                items: [
+                    "Phone / PC NPUs: Hexagon, Apple Neural Engine, Copilot+ PC NPU (40+ TOPS)",
+                    "Embedded modules: NVIDIA Jetson Orin / Thor (robots, drones, industrial vision)",
+                    "MCU + NPU (TinyML): STM32N6, Ethos-U85, TI TinyEngine NPU (90× lower inference latency, 120× lower energy), Cortex-M55/M85",
+                    "New architectures: compute-in-memory (memristor PIM, SK Hynix 21.3 TOPS/W), RISC-V custom vector extensions (domestic alternative path)"
+                ]
+            }
+        },
+        runtime: {
+            zh: {
+                title: "运行时与协同",
+                items: [
+                    "推理引擎：ONNX Runtime、Core ML、LiteRT（TFLite）、llama.cpp、ExecuTorch、TensorRT",
+                    "端云路由：端侧置信度低 → 自动回退云端；网恢复后同步增量（Edge-AI Protocol 类标准在推）",
+                    "联邦学习：端上微调，只传参数不传原始数据"
+                ]
+            },
+            en: {
+                title: "Runtime & Collaboration",
+                items: [
+                    "Inference engines: ONNX Runtime, Core ML, LiteRT (TFLite), llama.cpp, ExecuTorch, TensorRT",
+                    "Device-cloud routing: low on-device confidence → automatic cloud fallback; sync increments after network recovery (Edge-AI Protocol standards in progress)",
+                    "Federated learning: fine-tune on-device and transmit only parameters, never raw data"
+                ]
+            }
+        },
+        mlops: {
+            zh: {
+                title: "MLOps for Edge",
+                items: [
+                    "签名 OTA 升级、灰度回滚、设备级漂移监控、模型版本台账",
+                    "“跑通一块板子是 demo，跑稳一万台才是产品”"
+                ]
+            },
+            en: {
+                title: "MLOps for Edge",
+                items: [
+                    "Signed OTA upgrades, canary rollback, device-level drift monitoring and model version registry",
+                    "\"Getting one board working is a demo; keeping ten thousand devices stable is a product\""
+                ]
+            }
+        }
+    };
+
+    function renderModule() {
+        if (!moduleSelect || !moduleResult) return;
+        const isZh = document.documentElement.lang === "zh-CN";
+        const item = moduleData[moduleSelect.value] ? (isZh ? moduleData[moduleSelect.value].zh : moduleData[moduleSelect.value].en) : null;
+        if (!item) return;
+
+        moduleResult.innerHTML = `
+            <h3>${item.title}</h3>
+            <ul class="feature-list">
+                ${item.items.map(x => `<li>${x}</li>`).join("")}
+            </ul>
+        `;
+    }
+
+    /* ===== 场景交互 ===== */
+    const scenarioSelect = document.getElementById("edge-scenario");
+    const scenarioResult = document.getElementById("edge-scenario-result");
+
+    const scenarioData = {
+        auto: {
+            zh: { title: "自动驾驶 / 智驾", latency: "10–50 ms", where: "车机 / 域控制器", points: "感知必须车上闭环；VLA 类模型端侧跑；安全冗余要求极高。" },
+            en: { title: "Autonomous Driving", latency: "10–50 ms", where: "In-vehicle / domain controller", points: "Perception must close the loop in the vehicle; VLA models run on-device; very high safety redundancy." }
+        },
+        robot: {
+            zh: { title: "工业机器人 / AMR", latency: "2–几十 ms", where: "产线边缘盒 / 控制器", points: "视觉质检 2ms 级、产线分拣几十 ms 窗口。" },
+            en: { title: "Industrial Robots / AMR", latency: "2–tens of ms", where: "Production-line edge box / controller", points: "Visual inspection at ~2 ms; sorting windows of tens of milliseconds." }
+        },
+        pc: {
+            zh: { title: "AI PC / 手机", latency: "交互级（数十–数百 ms）", where: "端侧 NPU", points: "离线 Siri、实时字幕、本地 RAG 助手、端侧 Agent。" },
+            en: { title: "AI PC / Phone", latency: "Interactive (tens–hundreds of ms)", where: "On-device NPU", points: "Offline Siri, live captions, local RAG assistant and on-device Agents." }
+        },
+        camera: {
+            zh: { title: "智能摄像头", latency: "实时事件级", where: "摄像头 / 边缘网关", points: "人车包检测不出视频流，只回事件。" },
+            en: { title: "Smart Camera", latency: "Real-time event level", where: "Camera / edge gateway", points: "Detects people, vehicles and packages locally; uploads only events, not video streams." }
+        },
+        wearable: {
+            zh: { title: "可穿戴 / 医疗", latency: "常驻感知", where: "MCU / 低功耗芯片", points: "心律失常本地识别、跌倒检测、毫瓦级常驻感知。" },
+            en: { title: "Wearable / Medical", latency: "Always-on sensing", where: "MCU / low-power chip", points: "Local arrhythmia detection, fall detection and milliwatt-level always-on sensing." }
+        },
+        iot: {
+            zh: { title: "农业 / IoT", latency: "周期性上报", where: "土壤 / 虫情传感器", points: "电池跑几个月–几年。" },
+            en: { title: "Agriculture / IoT", latency: "Periodic reporting", where: "Soil / pest sensors", points: "Battery life of months to years." }
+        },
+        embodied: {
+            zh: { title: "具身智能", latency: "毫秒级小脑回路", where: "机器人本体 + 边缘算力", points: "机器人“小脑”在端，语言大模型可端可云分层。" },
+            en: { title: "Embodied AI", latency: "Millisecond cerebellum loop", where: "Robot body + edge compute", points: "The robot's 'cerebellum' runs on-device; the language model can be tiered across device and cloud." }
+        }
+    };
+
+    function renderScenario() {
+        if (!scenarioSelect || !scenarioResult) return;
+        const isZh = document.documentElement.lang === "zh-CN";
+        const item = scenarioData[scenarioSelect.value] ? (isZh ? scenarioData[scenarioSelect.value].zh : scenarioData[scenarioSelect.value].en) : null;
+        if (!item) return;
+
+        const lLabel = isZh ? "延迟预算" : "Latency Budget";
+        const wLabel = isZh ? "部署位置" : "Deployment";
+        const pLabel = isZh ? "核心特点" : "Key Points";
+
+        scenarioResult.innerHTML = `
+            <h3>${item.title}</h3>
+            <p><strong>${lLabel}:</strong> ${item.latency}</p>
+            <p><strong>${wLabel}:</strong> ${item.where}</p>
+            <p><strong>${pLabel}:</strong> ${item.points}</p>
+        `;
+    }
+
+    if (moduleSelect) moduleSelect.addEventListener("change", renderModule);
+    if (scenarioSelect) scenarioSelect.addEventListener("change", renderScenario);
+    document.addEventListener("langchange", () => {
+        renderModule();
+        renderScenario();
+    });
+
+    renderModule();
+    renderScenario();
+})();
+</script>
+</body>
+</html>

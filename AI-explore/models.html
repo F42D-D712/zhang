@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LLM Selection Guide | 主流大模型选型指南</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a class="logo" href="index.html">AI Explorer</a>
+        <div class="nav-links">
+            <a href="index.html" data-zh="首页">Home</a>
+            <a href="about.html" data-zh="认识AI">About AI</a>
+            <a href="history.html" data-zh="发展历史">History</a>
+            <a href="applications.html" data-zh="实际应用">Applications</a>
+            <a href="risks.html" data-zh="优点与风险">Pros &amp; Risks</a>
+            <a href="models.html" class="active" data-zh="模型选型">Models</a>
+            <a href="future.html" data-zh="未来展望">Future</a>
+            <a href="quiz.html" data-zh="知识测试">Quiz</a>
+            <a href="faq.html" data-zh="常见问题">FAQ</a>
+        </div>
+        <button id="language">中文</button>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">MODEL LANDSCAPE</span>
+    <h1 data-zh="主流大模型选型指南">LLM Selection Guide</h1>
+    <p data-zh="没有绝对最好的模型，只有最适合当前任务、成本与部署条件的模型。先按场景定档位，再按维度做验证。">
+        There is no absolute best model—only the one that best fits your task, budget and deployment constraints. Pick the tier by scenario first, then validate across key dimensions.
+    </p>
+</section>
+
+<main>
+    <!-- 一、选型哲学 -->
+    <section>
+        <h2 data-zh="先定框架，再看型号">Framework First, Models Second</h2>
+        <div class="callout">
+            <strong data-zh="核心原则">Core Principle</strong>
+            <p data-zh="模型名称和版本迭代很快，但“旗舰推理 / 均衡生产 / 轻量高并发 / 开源自部署”四档分层是稳定的。不要只追版本号，先明确你需要哪一档。">
+                Model names and versions change quickly, but the four tiers—flagship reasoning, balanced production, lightweight high-concurrency and open-source self-hosting—remain stable. Don't chase version numbers; define the tier you need first.
+            </p>
+        </div>
+
+        <div class="stats">
+            <div class="stat">
+                <strong>4 档</strong>
+                <span data-zh="旗舰 / 均衡 / 轻量 / 开源">Flagship / Balanced / Light / Open</span>
+            </div>
+            <div class="stat">
+                <strong>5 维</strong>
+                <span data-zh="能力 · 成本 · 上下文 · 部署 · 生态">Capability · Cost · Context · Deployment · Ecosystem</span>
+            </div>
+            <div class="stat">
+                <strong>多模态</strong>
+                <span data-zh="文本/图像/音频/视频理解与生成">Text / Image / Audio / Video</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 二、按任务快速选型 -->
+    <section>
+        <h2 data-zh="按任务快速选型">Quick Selection by Task</h2>
+        <p data-zh="选择你最关心的任务场景，查看推荐的模型方向、理由与备选方案。">
+            Choose the task you care about most to see recommended models, rationale and fallbacks.
+        </p>
+
+        <div class="lab-box">
+            <div class="lab-controls">
+                <label>
+                    <span data-zh="任务场景">Task</span>
+                    <select id="model-task">
+                        <option value="coding" data-zh="编程与代码 Agent">Coding &amp; Code Agents</option>
+                        <option value="writing" data-zh="写作、编辑与长文档">Writing, Editing &amp; Long Docs</option>
+                        <option value="reasoning" data-zh="复杂推理与研究分析">Complex Reasoning &amp; Research</option>
+                        <option value="multimodal" data-zh="多模态理解与生成">Multimodal Understanding &amp; Generation</option>
+                        <option value="cheap" data-zh="高频摘要 / 分类 / 客服">High-frequency Summarization / Classification</option>
+                        <option value="private" data-zh="私有化与开源可控">Private Deployment &amp; Open-source Control</option>
+                        <option value="longctx" data-zh="超长上下文文档">Ultra-long Context Documents</option>
+                        <option value="chinese" data-zh="中文办公与政企场景">Chinese Office &amp; Enterprise</option>
+                    </select>
+                </label>
+            </div>
+            <div class="lab-result" id="model-result"></div>
+        </div>
+    </section>
+
+    <!-- 三、四档定位 -->
+    <section>
+        <h2 data-zh="四档定位速览">Four Tiers at a Glance</h2>
+        <div class="paradigm-stack">
+            <div class="paradigm-item fourth">
+                <strong data-zh="旗舰推理档（Flagship）">Flagship Tier</strong>
+                <p data-zh="最强推理、代码、多模态与长上下文，价格高但适合复杂任务。代表方向：OpenAI GPT 旗舰、Claude Opus/Sonnet、Gemini Pro/Ultra、DeepSeek 推理版、GLM 旗舰。">
+                    Strongest reasoning, coding, multimodality and long context—expensive but suited to complex tasks. Examples: OpenAI GPT flagship, Claude Opus/Sonnet, Gemini Pro/Ultra, DeepSeek reasoning, GLM flagship.
+                </p>
+            </div>
+            <div class="paradigm-item">
+                <strong data-zh="均衡生产档（Balanced）">Balanced Tier</strong>
+                <p data-zh="日常主力：能力与成本平衡，适合通用问答、写作、分析、RAG 与企业工作流。代表方向：GPT 标准版、Claude Sonnet/Haiku、Gemini Flash、Qwen Plus、DeepSeek 标准版。">
+                    Daily workhorse: balanced capability and cost for Q&amp;A, writing, analysis, RAG and enterprise workflows. Examples: GPT standard, Claude Sonnet/Haiku, Gemini Flash, Qwen Plus, DeepSeek standard.
+                </p>
+            </div>
+            <div class="paradigm-item">
+                <strong data-zh="轻量高并发档（Light）">Lightweight High-Concurrency Tier</strong>
+                <p data-zh="低延迟、低单价，适合分类、摘要、抽取、客服与路由前置筛选。代表方向：GPT mini/nano、Gemini Flash-Lite、Qwen Turbo、豆包轻量版、GLM Flash。">
+                    Low latency and low unit price for classification, summarization, extraction, support and routing. Examples: GPT mini/nano, Gemini Flash-Lite, Qwen Turbo, Doubao Lite, GLM Flash.
+                </p>
+            </div>
+            <div class="paradigm-item">
+                <strong data-zh="开源自部署档（Open）">Open-source Self-hosted Tier</strong>
+                <p data-zh="权重可控、数据不出域、可微调，适合私有化与强合规场景。代表方向：Llama、Qwen 开源系列、DeepSeek 开源版、GLM 开源版、Mistral。">
+                    Controllable weights, data residency and fine-tuning for private and compliance-heavy scenarios. Examples: Llama, Qwen open series, DeepSeek open, GLM open, Mistral.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 四、国际主流模型 -->
+    <section>
+        <h2 data-zh="国际主流模型">International Models</h2>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="模型系列">Model Family</th>
+                        <th data-zh="定位">Positioning</th>
+                        <th data-zh="特点与长板">Strengths</th>
+                        <th data-zh="最适合">Best For</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>OpenAI GPT 系列</td>
+                        <td data-zh="通用旗舰 + 工具生态">General flagship + tool ecosystem</td>
+                        <td data-zh="推理、工具调用、多模态与产品整合成熟；API 与生态覆盖最广。">Mature reasoning, tool calling, multimodality and product integration; broadest API and ecosystem coverage.</td>
+                        <td data-zh="通用助手、Agent 工作流、复杂多工具任务、快速上线。">General assistant, Agent workflows, complex multi-tool tasks, fast launch.</td>
+                    </tr>
+                    <tr>
+                        <td>Anthropic Claude 系列</td>
+                        <td data-zh="代码 / 长文档 / 严谨写作">Code, long docs &amp; rigorous writing</td>
+                        <td data-zh="代码审查与 Agent 执行稳定，长文档理解强，写作与审阅体验突出。">Stable code review and Agent execution, strong long-document understanding, strong writing and review experience.</td>
+                        <td data-zh="代码审查、长文档分析、严谨写作、企业级 Agent。">Code review, long-document analysis, rigorous writing, enterprise Agents.</td>
+                    </tr>
+                    <tr>
+                        <td>Google Gemini 系列</td>
+                        <td data-zh="原生多模态 + 超长上下文">Native multimodal + ultra-long context</td>
+                        <td data-zh="多模态理解与超长上下文突出，与 Google 生态结合紧密。">Strong multimodal understanding and ultra-long context, tightly integrated with Google ecosystem.</td>
+                        <td data-zh="视频/图像理解、超长文档、多模态 Agent、办公协作。">Video/image understanding, ultra-long docs, multimodal Agents, office collaboration.</td>
+                    </tr>
+                    <tr>
+                        <td>Meta Llama 系列</td>
+                        <td data-zh="开源可定制">Open-source &amp; customizable</td>
+                        <td data-zh="开放权重、社区生态大，可私有化微调与端侧/边缘部署。">Open weights, large community, private fine-tuning and edge deployment.</td>
+                        <td data-zh="私有化部署、研究微调、成本可控的规模化推理。">Private deployment, research fine-tuning, cost-controlled scaled inference.</td>
+                    </tr>
+                    <tr>
+                        <td>Mistral 系列</td>
+                        <td data-zh="欧洲开源 + 轻量高效">European open-source + efficient</td>
+                        <td data-zh="小尺寸模型效率高，适合欧洲合规与本地部署场景。">Efficient small models suited to European compliance and local deployment.</td>
+                        <td data-zh="端侧/边缘、私有云、对数据主权要求高的场景。">Edge, private cloud and data-sovereignty-sensitive scenarios.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 五、国产主流模型 -->
+    <section>
+        <h2 data-zh="国产主流模型">Chinese Models</h2>
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th data-zh="模型系列">Model Family</th>
+                        <th data-zh="定位">Positioning</th>
+                        <th data-zh="特点与长板">Strengths</th>
+                        <th data-zh="最适合">Best For</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>DeepSeek 系列</td>
+                        <td data-zh="开源 + 强推理 + 高性价比">Open-source + strong reasoning + cost-effective</td>
+                        <td data-zh="代码、数学与推理能力突出，API 与开源自部署兼顾。">Strong code, math and reasoning, covering both API and open-source self-hosting.</td>
+                        <td data-zh="技术推理、代码任务、预算敏感型应用。">Technical reasoning, coding tasks, budget-sensitive applications.</td>
+                    </tr>
+                    <tr>
+                        <td>通义千问 Qwen 系列</td>
+                        <td data-zh="开源矩阵 + 企业办公">Open-source matrix + enterprise office</td>
+                        <td data-zh="尺寸齐全、多模态与微调工具完整，中文办公与文档解析强。">Full size range, complete multimodal and fine-tuning tooling, strong Chinese office and document parsing.</td>
+                        <td data-zh="企业私有化、开发者基座、文档/表格/PPT 工作流。">Enterprise privatization, developer base, document/spreadsheet/PPT workflows.</td>
+                    </tr>
+                    <tr>
+                        <td>智谱 GLM 系列</td>
+                        <td data-zh="Agent 与政企合规">Agents &amp; enterprise compliance</td>
+                        <td data-zh="Agent 任务、长程规划和中文企业场景表现稳，支持私有化与安全审计。">Stable on Agent tasks, long-horizon planning and Chinese enterprise scenarios, with privatization and security audit support.</td>
+                        <td data-zh="复杂多轮规划、政企应用、代码库重构。">Complex multi-round planning, government/enterprise apps, codebase refactoring.</td>
+                    </tr>
+                    <tr>
+                        <td>Kimi（月之暗面）</td>
+                        <td data-zh="超长上下文 + 研报阅读">Ultra-long context + research reading</td>
+                        <td data-zh="超长文档解析与跨领域研报生成体验好，中文长文阅读口碑强。">Great ultra-long document parsing and cross-domain research report generation, strong reputation in Chinese long-form reading.</td>
+                        <td data-zh="法律/科研长文阅读、研报生成、资料归纳。">Legal/research long-doc reading, report generation, material synthesis.</td>
+                    </tr>
+                    <tr>
+                        <td>豆包 Doubao（字节）</td>
+                        <td data-zh="C 端多模态 + 内容生产">C-end multimodal + content production</td>
+                        <td data-zh="多模态与语音能力强，免费/低价额度大，内容创作生态完善。">Strong multimodal and voice, generous free/low-cost quota, rich content creation ecosystem.</td>
+                        <td data-zh="短视频、图像/语音应用、C 端产品与快速原型。">Short video, image/voice apps, C-end products and rapid prototyping.</td>
+                    </tr>
+                    <tr>
+                        <td>文心 / 混元 / 星火等</td>
+                        <td data-zh="行业与云生态整合">Industry &amp; cloud ecosystem integration</td>
+                        <td data-zh="与各自云平台和行业方案结合紧密，适合国内政企采购与集成。">Tightly integrated with their cloud platforms and industry solutions, suited to domestic enterprise procurement and integration.</td>
+                        <td data-zh="国内云上业务、行业解决方案、合规集成项目。">Domestic cloud business, industry solutions, compliance integration projects.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 六、选型五维度 -->
+    <section>
+        <h2 data-zh="选型五维度">Five Selection Dimensions</h2>
+        <ul class="feature-list">
+            <li>
+                <strong data-zh="能力匹配：">Capability Fit:</strong>
+                <span data-zh="先看任务级基准（代码、推理、多模态、中文），不要只看综合榜。">Use task-level benchmarks (code, reasoning, multimodal, Chinese), not just overall leaderboards.</span>
+            </li>
+            <li>
+                <strong data-zh="上下文与输入长度：">Context &amp; Input Length:</strong>
+                <span data-zh="常规对话 8K–32K 足够；文档问答 64K–128K；大型代码库与超长资料需要 200K–1M 级。">8K–32K for normal chat; 64K–128K for document Q&amp;A; 200K–1M for large codebases and very long materials.</span>
+            </li>
+            <li>
+                <strong data-zh="成本结构：">Cost Structure:</strong>
+                <span data-zh="除了单价，还要算输入/输出比例、缓存命中、重试、Agent 工具调用次数和 tokenizer 差异。">Beyond unit price, account for input/output ratio, cache hits, retries, Agent tool calls and tokenizer differences.</span>
+            </li>
+            <li>
+                <strong data-zh="部署与合规：">Deployment &amp; Compliance:</strong>
+                <span data-zh="是否需要私有化、开源权重、数据不出境、行业备案和审计日志。">Whether you need private deployment, open weights, data residency, sector filing and audit logs.</span>
+            </li>
+            <li>
+                <strong data-zh="生态与可迁移性：">Ecosystem &amp; Portability:</strong>
+                <span data-zh="SDK、Agent 框架、工具调用协议、多云迁移能力，避免单一供应商锁定。">SDK, Agent frameworks, tool-calling protocols and multi-cloud portability to avoid vendor lock-in.</span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 七、给浏览者的建议 -->
+    <section>
+        <h2 data-zh="给浏览者的实用建议">Practical Advice for Visitors</h2>
+        <div class="cards">
+            <article class="card">
+                <span class="emoji">🧪</span>
+                <h3 data-zh="用真实数据做 A/B">A/B With Real Data</h3>
+                <p data-zh="上线前用你自己的业务样本测成功率、P95 延迟和单任务成本，不要只看宣传榜。">
+                    Before launch, test success rate, P95 latency and cost per task on your own business samples—not marketing benchmarks.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🔀</span>
+                <h3 data-zh="级联路由，不要只用一个模型">Cascade Routing</h3>
+                <p data-zh="简单请求走轻量模型，复杂请求升级到旗舰模型，通常能显著降低成本。">
+                    Send simple requests to lightweight models and escalate complex ones to flagships to cut costs significantly.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">📌</span>
+                <h3 data-zh="锁定版本与快照">Pin Versions &amp; Snapshots</h3>
+                <p data-zh="生产环境锁定具体版本或快照，记录测试日期与价格页，避免升级后行为漂移。">
+                    Pin specific versions or snapshots in production and record test dates and pricing pages to avoid behavior drift after upgrades.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🧯</span>
+                <h3 data-zh="准备备选与回退">Keep a Fallback</h3>
+                <p data-zh="至少准备一个备选模型，避免单一供应商限流、涨价或故障时业务停摆。">
+                    Keep at least one fallback model so rate limits, price hikes or outages don't halt your business.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">🔐</span>
+                <h3 data-zh="敏感数据先脱敏">Sanitize Before Sending</h3>
+                <p data-zh="涉及隐私或商业机密时，先脱敏再调用；高敏场景优先私有化或开源部署。">
+                    Sanitize private or confidential data before calling APIs; prefer private or open-source deployment for highly sensitive scenarios.
+                </p>
+            </article>
+            <article class="card">
+                <span class="emoji">📊</span>
+                <h3 data-zh="把评估做成持续流程">Make Evaluation Continuous</h3>
+                <p data-zh="模型每月都在变，建立固定评测集，定期回归，而不是一次性选型。">
+                    Models change monthly; build a fixed evaluation set and run periodic regressions instead of one-time selection.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <section class="related">
+        <h2 data-zh="继续探索">Keep Exploring</h2>
+        <div class="cards">
+            <a class="card link-card" href="index.html">
+                <span class="emoji">🏠</span>
+                <h3 data-zh="首页导览">Home</h3>
+                <p data-zh="回到首页，选择其他主题板块。">Return to home and explore other topics.</p>
+                <span class="more" data-zh="返回 →">Back →</span>
+            </a>
+            <a class="card link-card" href="about.html">
+                <span class="emoji">🧠</span>
+                <h3 data-zh="认识 AI">About AI</h3>
+                <p data-zh="复习大模型背后的机器学习与多模态基础。">Review ML and multimodal fundamentals behind LLMs.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="agents.html">
+                <span class="emoji">🤖</span>
+                <h3 data-zh="AI 代理">AI Agents</h3>
+                <p data-zh="模型选型如何影响 Agent 的工具调用与长程执行。">How model choice affects Agent tool use and long-horizon execution.</p>
+                <span class="more" data-zh="阅读 →">Read →</span>
+            </a>
+            <a class="card link-card" href="quiz.html">
+                <span class="emoji">🎯</span>
+                <h3 data-zh="知识测试">Quiz</h3>
+                <p data-zh="用测验巩固你对 AI 与大模型的理解。">Consolidate your understanding of AI and LLMs with the quiz.</p>
+                <span class="more" data-zh="测试 →">Test →</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 AI Explorer | Student Project</p>
+    <p data-zh="期末作业 · 人工智能科普网站">Final Project · AI Educational Website</p>
+</footer>
+
+<button id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+
+<script>
+(function () {
+    const taskSelect = document.getElementById("model-task");
+    const result = document.getElementById("model-result");
+    if (!taskSelect || !result) return;
+
+    const data = {
+        coding: {
+            zh: {
+                title: "编程与代码 Agent",
+                pick: "Claude 系列 / DeepSeek 系列",
+                why: "Claude 在代码审查、长文件理解和稳定 Agent 执行上口碑好；DeepSeek 在代码、推理和性价比上非常突出。",
+                fallback: "GPT 旗舰 / GLM / Qwen Coder 开源"
+            },
+            en: {
+                title: "Coding & Code Agents",
+                pick: "Claude series / DeepSeek series",
+                why: "Claude is strong in code review, long-file understanding and stable Agent execution; DeepSeek excels in coding, reasoning and cost-performance.",
+                fallback: "GPT flagship / GLM / Qwen Coder open-source"
+            }
+        },
+        writing: {
+            zh: {
+                title: "写作、编辑与长文档",
+                pick: "Claude 系列",
+                why: "写作与修订体验细腻，长文档一致性好，适合审阅、改写和结构优化。",
+                fallback: "GPT 旗舰 / Kimi 长文"
+            },
+            en: {
+                title: "Writing, Editing & Long Docs",
+                pick: "Claude series",
+                why: "Refined writing and revision experience with strong long-document consistency, suited to review, rewriting and structure optimization.",
+                fallback: "GPT flagship / Kimi long-form"
+            }
+        },
+        reasoning: {
+            zh: {
+                title: "复杂推理与研究分析",
+                pick: "OpenAI GPT 旗舰推理版 / DeepSeek 推理版 / GLM 旗舰",
+                why: "多步推理、数学与复杂约束任务表现强；中文政企场景可优先看 GLM。",
+                fallback: "Claude Opus 级 / Gemini Pro"
+            },
+            en: {
+                title: "Complex Reasoning & Research",
+                pick: "OpenAI GPT flagship reasoning / DeepSeek reasoning / GLM flagship",
+                why: "Strong on multi-step reasoning, math and complex constraints; for Chinese enterprise scenarios consider GLM.",
+                fallback: "Claude Opus tier / Gemini Pro"
+            }
+        },
+        multimodal: {
+            zh: {
+                title: "多模态理解与生成",
+                pick: "Google Gemini 系列 / 豆包 / GPT 多模态版",
+                why: "Gemini 在视频/图像与超长上下文多模态理解上强；豆包在中文内容生产与语音/图像应用上性价比高。",
+                fallback: "Qwen 多模态 / Claude 视觉版"
+            },
+            en: {
+                title: "Multimodal Understanding & Generation",
+                pick: "Google Gemini series / Doubao / GPT multimodal",
+                why: "Gemini is strong in video/image and ultra-long-context multimodal understanding; Doubao is cost-effective for Chinese content production and voice/image apps.",
+                fallback: "Qwen multimodal / Claude vision"
+            }
+        },
+        cheap: {
+            zh: {
+                title: "高频摘要 / 分类 / 客服",
+                pick: "Qwen Turbo / Gemini Flash / 豆包轻量 / GPT mini",
+                why: "低延迟、低单价，适合高并发常规任务；复杂请求再级联升级到旗舰模型。",
+                fallback: "GLM Flash / DeepSeek 轻量版"
+            },
+            en: {
+                title: "High-frequency Summarization / Classification",
+                pick: "Qwen Turbo / Gemini Flash / Doubao Lite / GPT mini",
+                why: "Low latency and low unit price for high-concurrency routine tasks; escalate complex requests to flagships in a cascade.",
+                fallback: "GLM Flash / DeepSeek Lite"
+            }
+        },
+        private: {
+            zh: {
+                title: "私有化与开源可控",
+                pick: "Qwen 开源系列 / DeepSeek 开源 / Llama / GLM 开源",
+                why: "Qwen 尺寸矩阵最全、部署工具成熟；DeepSeek 推理性价比高；Llama 生态大；Mistral 适合轻量本地部署。",
+                fallback: "Kimi / 混元 / 文心私有化方案"
+            },
+            en: {
+                title: "Private Deployment & Open-source Control",
+                pick: "Qwen open series / DeepSeek open / Llama / GLM open",
+                why: "Qwen has the most complete size matrix and mature tooling; DeepSeek offers strong reasoning cost-performance; Llama has a large ecosystem; Mistral suits lightweight local deployment.",
+                fallback: "Kimi / Hunyuan / Ernie private solutions"
+            }
+        },
+        longctx: {
+            zh: {
+                title: "超长上下文文档",
+                pick: "Kimi / Gemini / Claude / Llama 长上下文版",
+                why: "Kimi 中文长文与研报阅读体验突出；Gemini、Claude 提供超长上下文；开源自部署可选 Llama 长上下文版本。",
+                fallback: "Qwen 长上下文 / DeepSeek"
+            },
+            en: {
+                title: "Ultra-long Context Documents",
+                pick: "Kimi / Gemini / Claude / Llama long-context",
+                why: "Kimi excels in Chinese long-form and research reading; Gemini and Claude offer ultra-long context; for self-hosting choose Llama long-context variants.",
+                fallback: "Qwen long-context / DeepSeek"
+            }
+        },
+        chinese: {
+            zh: {
+                title: "中文办公与政企场景",
+                pick: "通义千问 Qwen / 智谱 GLM / 文心 / 混元 / 豆包",
+                why: "中文语境、国内云生态、私有化与合规适配更顺畅，适合文档、表格、PPT、客服和政企项目。",
+                fallback: "DeepSeek / Kimi / 开源 Qwen"
+            },
+            en: {
+                title: "Chinese Office & Enterprise",
+                pick: "Qwen / GLM / Ernie / Hunyuan / Doubao",
+                why: "Better Chinese context, domestic cloud ecosystem, privatization and compliance fit for documents, spreadsheets, PPT, support and enterprise projects.",
+                fallback: "DeepSeek / Kimi / open-source Qwen"
+            }
+        }
+    };
+
+    function render() {
+        const isZh = document.documentElement.lang === "zh-CN";
+        const item = data[taskSelect.value] ? (isZh ? data[taskSelect.value].zh : data[taskSelect.value].en) : null;
+        if (!item) return;
+
+        const pickLabel = isZh ? "推荐方向" : "Recommended";
+        const whyLabel = isZh ? "理由" : "Why";
+        const fbLabel = isZh ? "备选" : "Fallback";
+
+        result.innerHTML = `
+            <h3>${item.title}</h3>
+            <p><strong>${pickLabel}:</strong> ${item.pick}</p>
+            <p><strong>${whyLabel}:</strong> ${item.why}</p>
+            <p><strong>${fbLabel}:</strong> ${item.fallback}</p>
+        `;
+    }
+
+    taskSelect.addEventListener("change", render);
+    document.addEventListener("langchange", render);
+    render();
+})();
+</script>
+</body>
+</html>
